@@ -1,0 +1,140 @@
+Ahorro de energía
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca de los tipos de energía renovable (hidroeléctrica, eólica, solar, biomasa), niveles de iluminación, concepto de lumen y lux, tabla de luminiscencia e iluminancia estándar, tipos de iluminación de centro docente, residencia y oficina. 
+¿Qué es la Energía eólica?
+Energía eólica
+La energía eólica es una fuente de energía renovable que se obtiene aprovechando la fuerza del viento para generar electricidad, utilizando aerogeneradores que transforman la energía cinética del viento en energía eléctrica.
+
+¿Cómo funciona la energía eólica?
+La energía eólica se aprovecha del viento: el viento, que es una corriente de aire en movimiento, se utiliza para mover las palas de un aerogenerador.
+Transformación de energía: las palas, al girar, accionan un rotor que a su vez mueve un generador eléctrico.
+Generación de electricidad: el generador convierte la energía mecánica del rotor en energía, que luego se puede distribuir a través de redes eléctricas. 
+Se dividen en dos tipos:
+Eólica terrestre: se genera a través de aerogeneradores ubicados en tierra. 
+Eólica marina: Se genera a través de aerogeneradores ubicados en el mar, que suelen tener mayor capacidad de generación 
+
+¿Qué es la energía solar?
+Energía solar
+La energía solar como su nombre lo dice, es la energía que aprovecha la energía proporcionada por el sol en forma de radiación solar incluyendo luz visible, luz ultravioleta e infrarroja.
+Esta energía se puede aprovechar de muchas maneras tanto para los humanos como para el medio ambiente; en el caso del medio ambiente es fundamental para diversos procesos bioquímicos dentro de las plantas, animales, o hábitats; y para los humanos la aprovechamos para transformarla en energía, mediante diversos procesos y materiales.
+
+
+
+¿Cómo se obtiene la energía solar?
+Los paneles solares son el intermediario que hace que la luz solar nos sirva en forma de energía eléctrica, actualmente ya se puede instalar en una empresa, edificio, negocio o simplemente en una casa 
+Su funcionamiento es un fenómeno físico que consiste en la emisión de fotoelectrones por un material cuando este recibe energía lumínica. Los materiales que están hechos estos paneles solares son:
+Paneles monocristalinos: su apariencia es negra y con esquinas recortadas destacan por su rendimiento y por su eficiencia, su proceso de producción es muy complejo y caro. Su rendimiento es del 17%.
+Paneles policristalinos: presentan un color azul en varias tonalidades y sus esquinas acaban en ángulo recto. Su coste en menor que el de los paneles monocristalinos debido a que el proceso de obtención de este tipo de células es también mas económico, su rendimiento puede estimarse entre 11% y el 15%.
+Paneles solares de silicio: tienen una estructura amorfa, su coste de fabricación es muy inferior, por lo que su rendimiento ronda entre 6-8%.
+
+¿Qué es la biomasa?
+Biomasa
+La biomasa es una fuente de energía renovable que procede de materia orgánica de materiales muy diversos, de origen agrícola, forestal, ganadero, hasta de residuos urbanos.
+También es llamada bioenergía y se caracteriza por tener un alto contenido en oxígeno y compuestos volátiles y un bajo contenido de carbono.
+La producción de biomasa es renovable porque usa la energía solar de forma natural. La energía química que se almacena puede convertirse en electricidad, combustible y calor. Es una alternativa energética ecológica a los combustibles fósiles.
+
+¿Cuáles son los tipos de biomasa?
+Tipos de biomasa
+Biomasa residual: Los residuos orgánicos producidos a partir de la actividad del hombre, por ejemplo, los restos de las podas, el serrín, las cáscaras de frutos secos, los residuos ganaderos, los aceites residuales domésticos, etc. En este grupo también incluimos los excedentes agrícolas. Los granos que no fueron utilizados como alimento para animales o personas se usan como biocombustibles o para la generación de electricidad. Algunos excedentes que se utilizan son cáscaras de almendras o huesos animales.
+Biomasa natural: No interviene el ser humano, se produce en la naturaleza, por ejemplo, la caída de las hojas en los bosques, ramas, la leña, etc.
+Biomasa producida por cultivos energéticos: Plantaciones diseñadas especialmente para producir biomasa. Estos cultivos se caracterizan por su resistencia y por su gran capacidad de adaptación a terrenos inhóspitos. En este grupo se encuentran el sorgo, la caña de azúcar, los cereales, la pataca y la cynara, entre otros.
+¿Cómo se puede utilizar la biomasa?
+La biomasa puede ser utilizada mediante procesos como:
+Quema: Este proceso se lleva adelante en plantas de energía para generar calor o electricidad.
+Digestión: Las encargadas de este proceso son determinadas bacterias que producen gases.
+Fermentación: Se fermentan ciertos restos orgánicos para la generación de combustibles.
+Calentamiento o gasificado: Se utiliza para generar electricidad o productos de distinto orden.
+
+¿Qué es la energía hidroeléctrica?
+Energía hidroeléctrica
+La energía hidroeléctrica es la electricidad generada aprovechando la energía de agua en movimiento. Como puede ser: la lluvia, agua de deshielo, agua de colinas, montañas que crean arroyos y ríos.
+
+¿Como se genera la energía hidroeléctrica?
+
+Este tipo de energía se genera en plantas generadoras conocidas como centrales hidroeléctricas. En estas, básicamente, la fuerza ejercida por un caudal de agua cae sobre las hélices de una turbina para hacer girar un generador que va acoplado a ella, produciendo de esta manera electricidad.
+Una central hidroeléctrica convierte la fuerza potencial del agua almacenada en energía eléctrica a través de una serie de trasformaciones. La hidroelectricidad no contamina al agua y tampoco a la atmosfera.
+
+
+
+¿Qué son los niveles de iluminación?
+Niveles de iluminación 
+Evaluar los niveles de iluminación correctos para poder establecer unos requerimientos óptimos en todas t cada una de las áreas en los centros de trabajo es obligación de las empresas o patrones, y esta recogido en la normativa vigente NOM 025-STPS-2008 de la Secretaria del Trabajo.
+
+¿Qué es un Lumen? 
+Lumen (Lm): Es unidad del sistema internacional para medir el flujo luminoso. La medida de la potencia luminosa emitida en un ángulo determinado por una fuente, es decir, la unidad que indica la cantidad total de luz que percibimos en un ángulo determinado.
+
+¿Qué es un Lux?
+Luxes (Lux): Es la unidad derivada del Sistema Internacional de Unidades para el nivel de iluminación. Es la sensación de luminosidad. Su equivalencia es de un lumen/m2. Se usa en fotometría como medida tomando en cuenta las diferentes longitudes de onda según la función de luminosidad, un modelo estándar de la sensibilidad a la luz del ojo humano. 
+
+¿Cuál es la Tabla de luminiscencia estándar?
++------------+-----------------+------------+------------+------------------+-----------------------+------------------+-------+-----------------+
+| 8500k      | 6000k           | 4000k      | 3000k      | 2800k            | 2700k                 | 2000k            | 1900k | 1800k           |
++------------+-----------------+------------+------------+------------------+-----------------------+------------------+-------+-----------------+
+| Cielo azul | Luz día natural | Luz blanca | Luz cálida | Sol al atardecer | Lampara incandescente | Lampara de sodio | Vela  | Sol al amanecer |
++------------+-----------------+------------+------------+------------------+-----------------------+------------------+-------+-----------------+
+
+
+¿Cuál es la tabla de Iluminancia estándar?
+
++----------------------+-------------------+
+| Condición            | Iluminancia (Lux) |
++----------------------+-------------------+
+| Luz de sol           | 107,527           |
++----------------------+-------------------+
+| Plena luz del día    | 10,752            |
++----------------------+-------------------+
+| Dia nublado          | 1,075             |
++----------------------+-------------------+
+| Dia oscuro           | 107               |
++----------------------+-------------------+
+| Crepúsculo           | 10.8              |
++----------------------+-------------------+
+| Crepúsculo profundo  | 1.08              |
++----------------------+-------------------+
+| Luna llena           | .108              |
++----------------------+-------------------+
+| Luna creciente       | .0108             |
++----------------------+-------------------+
+| Luz de las estrellas | .0011             |
++----------------------+-------------------+
+| Noche nublada        | .0001             |
++----------------------+-------------------+
+
+
+¿Qué tipo de iluminación debe de tener una residencia?
+LED Residencial 
+Estancias: 
+Cocina: Iluminación general 300 lux y en la zona de cortar y de preparado 500-600
+Baño: iluminación general 200 lux, para maquillarse o afeitarse: 300-500.
+Dormitorio: Iluminación general 100-200 lux y 500 si se lee. 
+ Cuarto de los niños: Iluminación general 200-300 lux, 500-750 donde hagan trabajos manuales.
+Sala de estar: Iluminación general 100 lux, para ver la tele 50-70 y para leer 500.
+Escaleras: Iluminación general mínimo 100 lux.
+
+¿Qué tipo de iluminación debe tener un centro docente?
+ LED Centros Docentes 
+Los centros docentes tienen unos requisitos específicos de iluminación, entre otras cosas por el tipo de actividades que en ellos se realizan. Una deficiente iluminación de las instalaciones de un centro docente, y en especial de las aulas y espacios destinados a impartir clases, aprendizaje y estudio, puede ocasionar fatiga visual, lesiones en la vista e incluso podría ser causa del incremento del índice de fracaso escolar por bajo rendimiento de los alumnos. 
+Alumbrado General en aulas: de 350 a 1000 lux. 
+Alumbrado General en aulas de plástica y técnicas: de 500 a 1000 lux
+Gimnasios: de 250 a 500 lux
+Laboratorios: de 250 a 1000 lux.
+Pizarras: de 300 a 700 lux.
+Salas de conferencias: entre 200 y 1000 lux.
+Zonas de paso: entre 150 y 700 lux.
+Vestuarios, lavabos: entre 50 y 300 lux.
+Bibliotecas y salas de estudio: entre 300 y 750 lux. 
+¿Qué tipo de iluminación debe tener una oficina?
+LED Oficinas
+Para conseguir un buen nivel de confort visual se debe conseguir un equilibrio entre la cantidad, la calidad y la estabilidad de la luz, de tal forma que se consiga una ausencia de reflejos y de parpadeo, uniformidad en la iluminación, ausencia de excesivos contrastes, etc. Todo ello, en función tanto de las exigencias visuales del trabajo como de las características personales de cada persona. Una iluminación incorrecta puede ser causa, además, de posturas inadecuadas que generan a la larga alteraciones musculoesqueléticas.
+Mesas de dibujo, diseño: de 600 a 1500 lux.
+Salas de reuniones, juntas (iluminación general): de 200 a 350 lux.
+Salas de reuniones, juntas (sobre la mesa): 400 a 700 lux.
+Archivos: de 100 a 400 lux
+Zonas de paso: de 150 a 500 lux 
+Mesas de trabajo, administrativo: 400 a 700 lux.
+
+
+
+
+
+

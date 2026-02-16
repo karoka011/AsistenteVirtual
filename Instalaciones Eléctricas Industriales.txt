@@ -1,0 +1,162 @@
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca del objetivo y concepto de una instalación eléctrica industrial, sus elementos, descripción (partes que contiene), canalizaciones, tipos de tubos, cajas y ductos, charolas
+
+¿Cuál es la introducción de la unidad Instalaciones Eléctricas Industriales?
+La electricidad es una forma de energía indispensable en la vida cotidiana.
+En la industria, la electricidad se utiliza para el funcionamiento de equipos eléctricos en los procesos de producción.
+Es necesario diseñar instalaciones eléctricas que cumplan con los requisitos y normativas de seguridad vigentes.
+
+¿Qué elementos constituyen una instalación eléctrica industrial?
+ELEMENTOS Y DISPOSITIVOS QUE CONSTITUYEN UNA INSTALACIÓN ELÉCTRICA INDUSTRIAL.
+Los sistemas eléctricos industriales tienen como finalidad principal distribuir la energía eléctrica en el punto requerido por la carga, con los valores de voltaje necesarios (127V, 220V o 440V).
+Deben estar bien diseñados para brindar protección y seguridad al personal que los utiliza, además de asegurar que los elementos de protección de cada circuito funcionen correctamente.
+
+¿Cuál es la finalidad de una instalación eléctrica industrial?
+FINALIDAD DE UNA INSTALACIÓN ELÉCTRICA.
+Suministrar el voltaje en la cantidad necesaria.
+Distribuir el voltaje en el punto requerido.
+El sistema electrico debe ser: Eficiente, económico y seguro.
+
+¿Cuál es la descripción de una instalación eléctrica industrial?
+DESCRIPCIÓN DE UNA INSTALACIÓN ELÉCTRICA INDUSTRIAL
+
+Acometida: Es el conjunto de conductores que provienen de la red de la compañía suministradora de energía eléctrica hacia el usuario. Es decir, la acometida es la fuente de energía que proporciona el voltaje para alimentar la carga.
+La acometida se clasifica en:
+Por su voltaje: Media tensión y baja tensión.
+Por la red de alimentación: Subterranea (media y baja) y aerea (baja tension).
+Número de fases: Monofásica, bifásica o trifásica. 
+
+Equipos de medición: Es un instrumento proporcionado por la compañía suministradora de energía, que sirve para indicar la cantidad de watts consumidos durante un periodo determinado. A este equipo se le conoce como kilowatthorímetro o medidor de energía eléctrica (kWh).
+
+Subestación eléctrica: Es el conjunto de elementos integrados que transforman, distribuyen, controlan y miden la energía eléctrica proveniente de las plantas eléctricas, líneas de transformación o líneas de distribución.
+Se clasifica:
+Por servicio.
+Servicio interior
+Servicio en intemperie.
+Por su construcción.
+Compactas.
+Convencionales.
+Tablero general de distribución: Componente central en una instalación eléctrica que recibe la energía principal y la distribuye a varios circuitos dentro de un edificio o instalación. Su función principal es dividir la energía en diferentes circuitos, cada uno con su propia protección (fusibles o disyuntores), para garantizar la seguridad y el funcionamiento correcto de la instalación.
+
+Tablero de alumbrado: Se utiliza para distribuir energía a los sistemas de iluminación de una instalación.
+
+Tablero de fuerza: Se encarga de distribuir la energía eléctrica a diferentes circuitos y equipos dentro de una instalación. Su función principal es recibir la energía desde la fuente principal (transformador, por ejemplo) y distribuirla de manera segura y eficiente a través de interruptores, fusibles y otros dispositivos de protección.
+
+Centro de control de motores: Es un tablero que tiene como funciones principales las de alimentar, controlar y proteger circuitos cuyas cargas, generalmente, son motores.
+
+Cargas por alimentar: Cantidad total de energía eléctrica que se consume o requiere para alimentar una serie de dispositivos o sistemas eléctricos.
+
+¿Cuáles son las protecciones comunes en las instalaciones eléctricas industriales?
+Cuchillas de paso, interruptor y apartarrayos.
+
+¿Qué son las cuchillas de paso?
+CUCHILLAS DE PASO
+Son dispositivos que aíslan por completo el sistema eléctrico proveniente de la acometida cuando se encuentran en posición abierta. Su función principal es permitir realizar reparaciones o mantenimiento a los elementos de la subestación de manera segura.
+
+¿Qué es un interruptor?
+INTERRUPTORES EN M.T
+Este equipo tiene dos funciones principales:
+Proteger al sistema contra fallas por cortocircuito y sobrecarga.
+Abrir y cerrar el sistema eléctrico cuando sea necesario.
+
+¿Qué es un apartarrayos?
+APARTARAYOS.
+Es un elemento de protección cuya función es desviar a tierra las descargas atmosféricas (rayos) que puedan presentarse. Se instala uno por cada línea de alimentación.
+Su propósito principal es proteger los dispositivos de la subestación eléctrica contra sobretensiones ocasionadas por tormentas eléctricas u otras descargas.
+
+¿Qué es un transformador?
+TRANSFORMADOR.
+El transformador es un dispositivo que convierte la energía eléctrica alterna de un determinado nivel de tensión a otro nivel de tensión, utilizando el principio de la inducción electromagnética.
+Está constituido por dos o más bobinas de material conductor, denominadas devanados, enrolladas sobre un núcleo cerrado de material ferromagnético. Estas bobinas están aisladas eléctricamente entre sí.
+La única conexión entre los devanados es el flujo magnético común que se establece en el núcleo.
+Partes principales del transformador:
+Tanque.
+Tubos radiadores.
+Núcleo.
+Devanado.
+Relevador de protección Buchholz.
+Tanque de recolección.
+Indicador de aceite.
+Tubo de escape en caso de explosión.
+Boquilla o aislador de potencia.
+Termómetro.
+Conexión de los tubos radiadores al tanque.
+Tornillos opresores para dar rigidez al núcleo.
+Base de volar.
+Refrigerante.
+
+¿Qué son las canalizaciones eléctricas?
+CANALIZACIONES ELECTRICAS.
+Se entiende por canalizaciones eléctricas a los dispositivos que se emplean en las instalaciones eléctricas para contener a los conductores de manera que queden protegidos contra deterioro mecánico y contaminación, y que además protejan a las instalaciones contra incendios por arcos eléctricos que se presentan en condiciones de cortocircuito.
+Los medios de canalización mas comunes en las instalaciones eléctricas son: 
+Tubos conduit.(de pared gruesa, metálico, flexible, plástico y no metálicos)
+Cajas (condulet)
+Ductos. (electroducto)
+Charola. (tipo canal y escalera)
+
+¿Qué son los tubos Conduit?
+TUBOS CONDUIT.
+ El tubo conduit es usado para contener y proteger los conductores eléctricos usados de las instalaciones. Estos tubos pueden ser de aluminio, acero o aleaciones especiales. Los tubos de acero a su vez se fabrican en los tipos pesado, semipesado y ligero, distinguiéndose uno de otro por el espesor de la pared.
+
+¿Qué son los tubos Conduit pared gruesa?
+TUBOS CONDUIT PARED GRUESA.
+Estos tubos conduit se encuentran en el mercado ya sea en forma galvanizada o bien con recubrimiento negro esmaltado, normalmente en tramos de 3.05 m de longitud con rosca en ambos extremos. Se usan como conectores para este tipo de tubos llamados coplees corto y largo, asi como nipples cerrados o de rosca corrida.
+
+¿Qué son los tubos Conduit de metálico de pared gruesa?
+TUBOS CONDUIT METALICO DE PARED GRUESA.
+Se le conoce también como tubo metálico rígido ligero.
+Su uso está permitido en instalaciones ocultas o visibles, ya sea en concreto o mampostería, en lugares con ambiente seco, no expuestos a la humedad ni a ambientes corrosivos.
+
+¿Qué son los tubos Conduit Flexible de Acero?
+TUBOS CONDUIT FLEXIBLE DE ACERO.
+En esta designación se conoce al tubo flexible comun fabricado con cinta engargolada (en forma helicoidal), sin ningún tipo de recubrimiento. Se recomienda su uso en lugares secos y donde no se encuentre expuesto a corrosivos o daño mecánico. Puede instalarse en muro o ladrillo así como en ranuras.
+
+¿Qué son los tubos Conduit de plástico rígido?
+TUBOS CONDUIT DE PLASTICO RIGIDO.
+Este tubo debe de ser auto extinguible, resistente a la compresión, a la humedad y a ciertos agentes químicos.
+Su uso se permite en instalaciones ocultas, instalaciones visibles donde el tubo no se encuentre expuesto a daños.
+
+¿Qué son los tubos Conduit no metálicos?
+TUBOS CONDUIT NO METALICOS.
+Tubos diseñados para proteger y canalizar cables eléctricos, pero a diferencia de los tubos metálicos, están hechos de materiales como PVC, plástico corrugado o fibra de vidrio. Estos tubos ofrecen protección contra la abrasión, la humedad, la corrosión y otros elementos ambientales, permitiendo que los cables eléctricos se instalen de manera segura y organizada.
+Recomendaciones de uso:
+Instalaciones ocultas.
+Instalaciones visibles.
+Areas humedas.
+En lugares expuestos a los agentes químicos.
+
+¿Qué son las cajas y accesorios para canalización con tubo Conduit?
+CAJAS Y ACCESORIOS PARA CANALIZACION CON TUBO CONDUIT.
+Todas las Conexiones son uniones entre conductores deberán ser realizadas dentro de cajas de conexión diseñadas y aprobadas para este fin. Estas cajas deberán estar instaladas en lugares en los que resulten accesibles para poder realizar cambios y modificaciones en el cableado.
+Estas cajas se construyen de metal o de plástico, según su uso. Las cajas metálicas se fabrican con acero galvanizado en cuatro formas: cuadrada, octagonales, rectangulares y circulares. Las hay en varios anchos y profundidades Con perforaciones que faciliten el acceso a las tuberías.
+
+
+¿Qué son las cajas tipo Condulet?
+CAJAS TIPO CONDULET.
+Estas cajas se utilizan en instalaciones visibles, tienen una o varias salidas para acoplamiento con las tuberías, así como una tapa removible para realizar las Conexiones. Su denominación depende del número o tipo de salidas que tenga.
+Se clasifican por:
+Fabricación:
+Ordinario.
+A prueba de polvo y vapor.
+A prueba de explosión.
+Tipo de tapa:
+De paso: tapa ciega.
+De cople exterior: tapa con niple macho.
+De contacto: tapa de contacto doble, sencilla o salida especial.
+
+¿Qué son los ductos?
+DUCTOS.
+Los ductos ofrecen ventajas en comparación con los tubos conduit, debido a que ofrecen mayor espacio para alojar a los conductores y es más fácil alambrar, teniendo un mejor aprovechamiento de la capacidad conductiva de los conductores al hacer una malla disipadora de calor.
+
+¿Qué es un electroducto?
+BUS DUCTO O ELECTRODUCTO.
+Es un elemento prefabricado de barras o buses conductoras, aisladores y una canalización metálica empleado para la distribución de la energía eléctrica en instalaciones de alta concentración de carga. Se encuentran disponibles en diferentes tipos de arreglos y capacidades de conducción de la corriente eléctrica, con una longitud estándar de 3.05 m.
+
+¿Qué es una charola tipo de escalera?
+CHAROLA TIPO ESCALERA.
+Son escalerillas metálicas de acero o el aluminio, los cuales se utilizan para transportar conductores de diámetro considerable. Se emplean principalmente en instalaciones industriales visibles, se recomienda alinear a los conductores de manera que guarden siempre una misma posición en todo su trayecto, es importante para realizar amarres en los conductores para una mejor instalación.
+Son de construcción muy sencilla, se fabrican en anchos estándar de 15, 22, 30, 45, 60 y 75 centímetros.
+
+¿Qué es una charola tipo canal?
+CHAROLA TIPO CANAL.
+Están construidas de una sección de canal ventiladas, se utilizan por lo general para soportar cables de gran calibre o para una gran cantidad de conductores de menor calibre, se fabrican de acero o aluminio, con un estándar de 7.5 y 10 centímetros.

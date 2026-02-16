@@ -1,0 +1,549 @@
+GENERADORES Y TRANSFORMADORES.
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca del concepto de generador eléctrico, partes de un generador eléctrico, tipos de generación de energía (maremotriz, geotérmica, termoeléctrica, solar, nuclear, eólica, hidroeléctrica, biomasa), concepto de transformadores, tipos de transformadores, partes del transformador, tipos de conexiones y tipos de fallas.
+¿Qué es un generador eléctrico?
+Un generador es una máquina eléctrica rotativa que transforma energía mecánica en energía eléctrica. Lo consigue gracias a la interacción de los dos elementos principales que lo componen: la parte móvil llamada rotor, y la parte estática que se denomina estator.
+
+¿Cuáles son las partes de un generador eléctrico?
+Partes del generador eléctrico
+Motor – Es la parte más importante porque es la fuente de la fuerza mecánica inicial.
+Alternador – Es el encargado de la producción de la salida eléctrica y de entrada mecánica en los generadores eléctricos.
+A su vez, alternador está formado por:
+Estator: La parte fija exterior de la máquina en la que se encuentran las bobinas inducidas que producen la corriente eléctrica. El estator se coloca sobre una carcasa metálica que le sirve de soporte.
+Rotor: Se trata del componente móvil que gira dentro del estator y que provoca el campo magnético inductor que genera el bobinado inducido.
+
+¿Qué es la energía maremotriz?
+Plantas Generadoras
+ENERGÍA MAREMOTRIZ
+La energía mareomotriz se define como aquella energía sostenible que aprovecha el movimiento que se produce en el agua debida al viento y a las fuerzas gravitacionales que ejercen el Sol y la Luna y que provoca las mareas, la energía se obtiene mediante el acoplamiento de una turbina que genera electricidad proveniente de este movimiento natural. 
+Otras formas de extraer energía del mar son: las olas (energía undimotriz) de la diferencia de temperatura entre la superficie y las aguas profundas del océano, el gradiente térmico oceánico; de la salinidad, de las corrientes marinas o la energía eólica marina. 
+Una planta podría atender al consumo doméstico anual de unos 2500 hogares.
+FUNCIONAMIENTO 
+El funcionamiento de una planta mareomotriz es cuando se eleva la marea y se abren las compuertas del dique la cual ingresa en el embalse. Después cuando llega a su nivel máximo el embalse, se cierran las compuertas, cuando la marea desciende por debajo del nivel del embalse alcanzando su amplitud máxima entre este y el mar, se abren las compuertas dejando pasar el agua por las turbinas a través de los estrechos conductos. 
+Actualmente, la electricidad se transporta mediante cables en islas artificiales, en las que hay más turbinas.
+
+¿Qué son las presas de marea?
+Métodos de generación 
+Presas de marea
+Las presas de marea hacen uso de la energía potencial que existe en la diferencia de altura (o pérdida de carga) entre las mareas altas y bajas. Las presas son esencialmente los diques en todo el ancho de un estuario, y sufren los altos costes de la infraestructura civil, la escasez mundial de sitios viables y las cuestiones ambientales.
+
+¿Qué es un generador de corriente de marea?
+Generador de la corriente de marea 
+Métodos de generación 
+Los generadores de corriente de marea tidal stream generators (o TSG por sus iniciales inglés) hacen uso de la energía cinética del agua en movimiento a las turbinas de la energía, de manera similar al viento (aire en movimiento) que utilizan las turbinas eólicas. Este método está ganando popularidad debido a costos más bajos.
+
+¿Qué es la energía maremotriz?
+Métodos de generación 
+Energía MAREMOTRIZ DINÁMICA 
+La energía mareomotriz dinámica es una tecnología de generación teórica que explota la interacción entre las energías cinética y potencial en las corrientes de marea. Se propone que las presas muy largas (30 a 50nbsp; km de longitud) se construyan desde las costas hacia afuera en mar o el océano, sin encerrar un área. Se introducen por la presa diferencias de fase de mareas, lo que lleva a un diferencial de nivel de agua importante (por lo menos 2.3 metros) en aguas marinas ribereñas poco profundas con corrientes de mareas que oscilan paralelas a la costa, como el Reino Unido, China y Corea del Sur.
+
+¿Qué es la energía geotérmica?
+Métodos de generación 
+ENERGÍA GEOTÉRMICA 
+Es aquella energía obtenida a partir del aprovechamiento del calor interior de la tierra, generando energía eléctrica de forma ecológica. Este calor es liberado naturalmente por los procesos de descomposición nuclear de los elementos radiactivos dentro del núcleo, el manto y la corteza terrestre.
+Se trata de una energía considerada limpia, renovable y altamente eficiente, aplicable tanto en edificios, en viviendas La energía geotérmica a baja temperatura (50 a 100°C) se utiliza principalmente para calefacción, a través de redes de calor, y de manera más marginal para la calefacción de invernaderos o para la acuicultura.
+Los recursos geotérmicos de alta temperatura (superiores a los 100-150ºC) se aprovechan principalmente para la producción de electricidad. Cuando la temperatura del yacimiento no es suficiente para producir energía eléctrica, sus principales aplicaciones son térmicas en los sectores industrial, servicios y residencial
+Puede considerarse que hay tres tipos de yacimientos geotérmicos, que se podrían llamar:
+De agua caliente
+Secos
+Géiseres
+Energía geotérmica de alta temperatura. Existe en las zonas activas de la corteza. Esta temperatura está comprendida entre 150 y 400 °C, se produce vapor en la superficie y mediante una turbina, genera electricidad.
+Energía geotérmica de temperaturas medias. Es aquella en que los fluidos de los acuíferos están a temperaturas menos elevadas, normalmente entre 70 y 150 °C. 
+Energía geotérmica de muy baja temperatura. La energía geotérmica de muy baja temperatura se considera cuando los fluidos se calientan a temperaturas comprendidas entre 20 y 50 °C.
+
+¿QUE ES LA ENERGIA TERMOELECTRICA?
+Se denomina energía termoeléctrica a la forma de energía que resulta de liberar el agua por medio de un combustible para mover un alternador y producir energía eléctrica. 
+
+¿CÓMO SE PRODUCE LA ENERGÍA TERMOELÉCTRICA?
+Este tipo de energía es producida a través del calor originando por la quema de los combustibles fósiles puestos en una caldera que calienta el agua y el vapor mueve las turbinas, que a su vez, están conectados a los generadores de la energía eléctrica y transportada por medio de líneas de transmisión a la población.
+
+¿Cuáles son las ventajas y desventajas de la energía termoeléctrica?
+VENTAJAS Y DESVENTAJAS DE LA ENERGÍA TERMOELÉCTRICA
+VENTAJAS 
+-Son las centrales más baratas de construir.
+-Las centrales de ciclo combinado de gas natural son mucho más eficientes que una termoeléctrica convencional, aumentando la energía eléctrica generada.
+DESVENTAJAS
+DESVENTAJAS
+DESVENTAJAS
+-El uso de combustibles fósiles genera emisiones de gases de efecto invernadero y de lluvia ácida a la atmósfera, junto a partículas volantes que pueden contener metales pesados.
+-Al ser los combustibles fósiles una fuente de energía finita, su uso está limitado a la duración de las reservas y/o su rentabilidad económica.
+-Afectan negativamente a los ecosistemas fluviales debido a los vertidos de agua caliente en estos.
+-Sus emisiones térmicas y de vapor pueden alterar el microclima local.
+
+
+¿Qué es la energía solar?
+ENERGÍA SOLAR
+El término energía solar se refiere al aprovechamiento de la energía que proviene del Sol. Se trata de un tipo de energía renovable ya la energía contenida en el Sol es tan abundante que se considera inagotable. El Sol lleva 5 mil millones de años emitiendo radiación solar y se calcula que todavía no ha llegado al 50% de su existencia.
+La energía solar es la energía contenida en la radiación solar que es transformada mediante los correspondientes dispositivos, en forma térmica o eléctrica, para su consumo posterior allá donde se necesite. El elemento encargado de captar la radiación solar y transformarla en energía útil es el panel solar.
+¿Dónde se puede emplear la energía solar?
+La calefacción e iluminación de edificios
+Calentamiento de agua en piscinas
+Suministro de agua caliente sanitaria en los sectores domésticos, servicios, industria y agricultura.
+¿Qué es la energía nuclear?
+ENERGÍA NUCLEAR
+Una central o planta nucleares es una instalación industrial empleada para la generación de energía eléctrica a partir de energía nuclear. Se caracteriza por el empleo de combustible nuclear compuesto básicamente de material fisionable que mediante reacciones nucleares proporcionan calor que a su vez es empleado a través de un ciclo termodinámico convencional para producir el movimiento de alternadores que transforman el trabajo mecánico en energía eléctrica. 
+Es aquella energía que se obtiene a partir de reacciones nucleares, es decir a partir de reacciones de partículas y núcleos atómicos.
+Cuando nos referimos a la energía nuclear, hablamos de la energía que se produce en el núcleo de un átomo. Como ya sabemos, un átomo es la partícula más pequeña en el que se divide la materia. Dentro de cada átomo existe un núcleo y dentro de este núcleo existen dos tipos de partículas, neutrones y protones. Estas dos partículas se mantienen unidas dentro del núcleo, la energía que mantiene esas dos partículas unidas es la energía nuclear.
+Para poder liberar esta energía se puede utilizar dos métodos:
+La Fusión Nuclear
+En la fusión nuclear, la energía se libera cuando los núcleos de los átomos se combinan o se fusionan entre sí para formar un núcleo más grande. Así es como el sol produce energía. En la fisión nuclear, los núcleos se separan para formar núcleos más pequeños, liberando energía.
+
+
+¿CÓMO SE PRODUCE LA ENERGÍA NUCLEAR?
+La desigualdad de materia en el momento de producirse la reacción entre los elementos es la que produce la energía.
+Por lo tanto, una pequeña cantidad de masa puede proporcionar mucha energía, poniendo un ejemplo la cantidad de energía que puede producir 1 kg de uranio es equivalente a la energía que proporciona 200 toneladas de carbón.
+
+la masa original, además de que posee dos o tres neutrones más. Al separarse, se libera la energía que mantiene los neutrones y los protones unidos. Cuando ocurre una reacción en cadena, debido a que una de las partes, se una a otros neutrones, se produce una vez más una fisión nuclear, volviendo a liberar energía.
+
+Para que se realice la fusión nuclear, es necesario que haya una temperatura muy elevada que haga que los átomos se separen de los electrones y se aproximen a otros, venciendo las fuerzas de repulsión electrostáticas.
+
+
+
+
+
+
+
+ENERGIA EÓLICA
+la energía eólica es una energía renovable, se obtiene de la fuerza del viento y esto se hace gracias a los aerogeneradores que transforman la fuerza del viento en electricidad.
+esta a su vez transforma la fuerza del viento en electricidad, y se da a través de un equipo llamado aerogeneradores.
+
+¿Cómo funciona la energía eólica?
+Con palas de viento que transforman la energía cinética producida por el viento en energía mecánica, luego un generador la transforma en energía electica.
+Las placas están conectadas a un generador o rotor, que a su vez está conectado a un “eje”.
+Existen varios tipos de turbinas y de cuchillas que va dependiendo del tamaño de eje.
+
+¿Cuáles son las ventajas e inconvenientes de la energía eólica?
+VENTAJAS E INCONVENIENTES 
+
+VENTAJAS
+
+Fuente inagotable.
+Ocupa poco espacio
+No contamina
+
+INCONVENIENTES
+
+El viento no esta garantizado.
+
+¿Cuál es la historia de la energía eólica?
+HISTORIA DE LA ENERGÍA EÓLICA 
+
+en 1802 lord kelvin tuvo la idea de acoplar un generador eléctrico 
+a un molino para aprovechar la fuerza del viento 
+en 1850 se inventa el dinamo 
+1888 charles f. bruch crea la primera turbina eléctrica 
+en 1970 se incrementa el interés por la energía eólica por los escases de petróleo 
+en 1980 aparecen los primeros aerogeneradores comerciales que generaban 55 Kw
+
+¿Qué es la energía hidroeléctrica?
+ENERGIA HIDROELECTRICA
+Se obtiene del aprovechamiento de la fuerza que tiene la corriente del agua.
+La fuerza del agua mueve las turbinas que se encuentran dentro de las represas transformándose en energía mecánica después esta pasa por unos generadores que a su vez la transforman en energía eléctrica.
+
+¿Cómo se produce la energía hidroeléctrica?
+Se produce por el agua almacenada en embalses de gran altura, llamadas también represas. Las represas contienen el agua que luego cae a un nivel inferior, generando energía cinética que luego es convertida en energía eléctrica. Esta forma de energía es renovable, es decir inagotable.
+
+¿Cuál es la historia de la energía hidroeléctrica?
+Historia de la energía hidroeléctrica 
+En el siglo XIX se empezó a ocupar para generar energía eléctrica con la aparición de las ruedas hidráulicas 
+La primera central hidroeléctrica se creo en 1980 en la ciudad de Northumberland en gran Bretaña 
+En 1920 las compresas hidroeléctricas formaban parte importante de la generación de la electricidad en varias ciudades 
+La represa Asuán se encuentra en el rio Nilo es una  de las represas mas importantes construida entre 1902 y 1970 con capacidad de generas hasta 2.100 megavatios 
+
+¿Qué se necesita la energía hidroeléctrica?
+Para poder transformar el agua en energía hidroeléctrica es necesaria la utilización de centrales hidroeléctricas.
+
+¿Qué es una central hidroeléctrica?
+Una central hidroeléctrica es aquella en la que la energía potencial del agua almacenada en un embalse se transforma en la energía cinética necesaria para mover el rotor de un generador, y posteriormente transformarse en energía eléctrica.
+
+¿Cuáles son las ventajas y desventajas de la energía hidroeléctrica?
+VENTAJAS
+Es una energía que produce un elevado rendimiento energético.
+ Su disponibilidad es inagotable.
+ Es una energía que no genera emisiones tóxicas durante su puesta en marcha.
+
+DESVENTAJAS
+la edificación de plantas hidroeléctricas requiere de la instalación de grandes tendidos eléctricos, por lo que resulta sumamente costoso.
+ Las represas tienden a generar pérdidas de suelo productivo y fauna silvestre, producto de la inundación del terreno designado para ello.
+
+¿Qué es la biomasa?
+BIOMASA
+
+La biomasa es la utilización de la materia orgánica como fuente energética. Por su amplia definición, la biomasa abarca un amplio conjunto de materias orgánicas que se caracteriza por su heterogeneidad, tanto por su origen como por su naturaleza. 
+
+En el contexto energético, la biomasa puede considerarse como la materia orgánica originada en un proceso biológico, espontáneo o provocado, utilizable como fuente de energía. Estos recursos biomásicos pueden agruparse de forma general en agrícolas y forestales. También se considera biomasa la materia orgánica de las aguas residuales y los lodos de depuradora, así como la fracción orgánica de los residuos sólidos urbanos (FORSU), y otros residuos derivados de las industrias. 
+
+La valoración de la biomasa puede hacerse a través de cuatro procesos básicos mediante los que puede transformarse en calor y electricidad: combustión, digestión anaerobia, gasificación y pirolisis. 
+
+Es la que aprovecha residuos orgánicos de origen vegetal o animal obtenidos en procesos naturales o industriales, lo que se conoce como biomasa. La energía que contiene la biomasa es energía solar almacenada gracias al proceso de fotosíntesis de las plantas, que después es recuperada por combustión directa (obteniendo energía térmica o eléctrica) o transformando esa materia en biocombustible.
+
+Puede ser: natural, la que produce la naturaleza; residual, la que genera la actividad humana; o producida, que es aquella cultivada con el propósito de obtener biomasa con fines energéticos. Ejemplos de fuentes de biomasa los residuos agrarios y alimentarios; los residuos animales (estiércol, restos de mataderos, etc.); los residuos industriales (madera, papel, etc.) y hasta los residuos sólidos urbanos.
+
+La biomasa es similar al de cualquier otra, queman combustible, pero en este caso se trata de biomasa.
+
+El calor que se genera durante esta combustión se trasmite al circuito de agua de la estufa, con lo que se obtiene agua caliente para el sistema de calefacción o para el agua caliente
+Su instalación es relativamente sencilla, pero necesita un espacio para la propia caldera y otro para el almacenamiento de biomasa, además es necesario un mantenimiento anual. 
+
+Para obtener energía biomasa es necesaria la combustión de diversos materiales que abarcan desde la leña hasta los combustibles biológicos modernos muy complejos producidos a partir de biomasa cultivada con este fin. Los deshechos agrícolas (como los residuos de origen animal) también pueden ser combustibles de biomasa. 
+
+También se pueden utilizar vegetales como árboles de crecimiento rápido, cereales, aceites vegetales, residuos agrícolas o, como en el caso de Brasil, la caña de azúcar.
+
+¿Cuáles son las ventajas de la BIOMASA?
+VENTAJAS:
+Permite eliminar residuos orgánicos e inorgánicos, al tiempo que les da una utilidad.
+Es una fuente de energía renovable.
+Es una fuente de energía no contaminante.
+Disminución de las emisiones de CO2.
+No emite contaminantes sulfurados o nitrogenados, ni apenas partículas sólidas.
+Si se utilizan residuos de otras actividades como biomasa, esto se traduce en un reciclaje y disminución de residuos.
+Los cultivos energéticos sustituirán a cultivos excedentarios en el mercado de alimentos. Eso puede ofrecer una nueva oportunidad al sector agrícola.
+Disminuye la dependencia externa del abastecimiento de combustibles.
+
+DESVENTAJAS:
+La incineración puede resultar peligrosa, al producir la emisión de sustancias tóxicas. Por ello se deben utilizar filtros y realizar la combustión a temperaturas mayores a los 900 ºC.
+No existen demasiados lugares idóneos para su aprovechamiento ventajoso. 
+
+
+¿Qué es un transformador?
+TRASFORMADORES
+Se denomina transformador a un dispositivo electromagnético (eléctrico y magnético) que permite aumentar o disminuir el voltaje y la intensidad de una corriente alterna de forma tal que su producto permanezca constante (ya que la potencia que se entrega a la entrada de un transformador ideal, esto es, sin pérdidas, tiene que ser igual a la que se obtiene a la salida). 
+
+¿Qué es la tensión primaria?
+Tensión primaria
+Es la tensión a la cual se debe alimentar el transformador, dicho en otras palabras, la tensión nominal de su bobinado primario. En algunos transformadores hay más de un bobinado primario, existiendo en consecuencia, más de una tensión primaria.
+
+¿Qué es la tensión máxima de servicio?
+Tensión máxima de servicio
+Es la máxima tensión a la que puede funcionar el transformador de manera permanente.
+
+¿Qué es la tensión secundaria?
+Tensión secundaria
+Si la tensión primaria es la tensión nominal del bobinado primario del transformador, la tensión secundaria es la tensión nominal del bobinado secundario. Este parámetro debe ser un valor da baja tensión, normalmente 400 V entre fases.
+
+¿Qué es la potencia nominal?
+Potencia nominal
+Es la potencia aparente máxima que puede suministrar el bobinado secundario del transformador. Este valor se mide en kilovoltio amperios (KVA), siendo las más usuales de 63,100, 200, 400 y 630 KVA.
+
+¿Qué es la intensidad nominal?
+Intensidad Nominal
+Es la intensidad que circula por el bobinado primario, cuando se está suministrando la potencia nominal del transformador. Dicho en otras palabras, es la intensidad máxima a la que puede trabajar el bobinado primario del transformador.
+
+¿Cuáles son las partes de un transformador?
+Partes de un Transformador
+Núcleo de hierro. Este está construido de láminas de hierro que sirve para transmitir el flujo magnético de un lugar a otro (devanado primario al secundario).
+
+Bobinados:
+Los bobinados están hechos de alambre de cobre que está recubierto de un esmalte aislante resistente a altas temperaturas, el cual, está enrollado en forma de espiral en el núcleo del transformador, el objetivo de la bobina es crear un campo magnético que es inducido por medio del núcleo a una bobina secundaria, en la cual en sus terminales se genera una tensión.
+
+Partes Auxiliares
+Tanque:
+Es la carcasa del transformador donde se alojan todos los componentes de este.
+
+Boquillas terminales: 
+Son unos bornes que se encuentran en la parte exterior del transformador que sirven para alimentar al mismo, para así poder realizar la alimentación del circuito interno, y en la parte inferior se encuentran las boquillas de salida las cuales sirven para obtener el voltaje ya transformado.
+Medio refrigerante.
+El refrigerante que se utiliza es el aceite ya que este extrae el calor del dispositivo recirculando por un radiador, el cual funciona como disipador de calor para el aceite y así perder volver a absorber calor del transformador, es necesario que se extraiga el calor, que si no es así la máquina se puede averiar por las altas temperaturas que se generan.
+Indicadores.
+Estos nos muestran las condiciones del transformado, por ejemplo indican nivel de aceite, la temperatura, presión, entre otros.
+Núcleo magnético o armazón
+Enrollamiento o devanados (primario, 
+secundario, terciario, etc)
+Boquillas terminales (bushing)
+Tanque o cubierta
+Medio refrigerante
+Serpentines y aparatos de refrigeración
+Indicadores
+Conmutadores y auxiliares
+Herrajes
+
+¿Qué es un transformador de potencia?
+Transformador de Potencia
+Se utilizan para subtransmisión y transmisión de energía eléctrica en alta y media tensión. Son de aplicación en subestaciones transformadoras, centrales de generación y en grandes usuarios
+
+¿Qué es un transformador de Distribución?
+Transformador de Distribución
+Se utilizan en intemperie o interior para distribución de energía eléctrica en media tensión. Son de aplicación en zonas urbanas, industrias, minería, explotaciones petroleras, grandes centros comerciales y toda actividad que requiera la utilización intensiva de energía eléctrica.
+
+Características Generales:
+Se fabrican en potencias normalizadas desde 25 hasta 1000 kVA y tensiones primarias de 13.2, 15, 25, 33 y 35 kV. Se construyen en otras tensiones primarias según especificaciones particulares del cliente. Se proveen en frecuencias de 50-60 Hz. La variación de tensión se realiza mediante un conmutador exterior de accionamiento sin carga.
+
+¿Qué es un transformador seco?
+Transformadores Secos Encapsulados en Resina Epoxi
+Se utilizan en interior para distribución de energía eléctrica en media tensión, en lugares donde los espacios reducidos y los requerimientos de seguridad en caso de incendio imposibilitan la utilización de transformadores refrigerados en aceite. Son de aplicación en grandes edificios, hospitales, industrias, minería, grandes centros comerciales y toda actividad que requiera la utilización intensiva de energía eléctrica, su principal característica es que son refrigerados en aire con aislación.
+
+¿Qué es un transformador hermético?
+Transformadores Herméticos de Llenado Integral
+Se utilizan en intemperie o interior para distribución de energía eléctrica en media tensión, siendo muy útiles en lugares donde los espacios son reducidos. Son de aplicación en zonas urbanas, industrias, minería, explotaciones petroleras, grandes centros comerciales y toda actividad que requiera la utilización intensiva de energía eléctrica. Su principal característica es que al no llevar tanque de expansión de aceite no necesita mantenimiento.
+
+¿Qué es un transformador rural?
+Transformadores Rurales
+Están diseñados para instalación monoposte en redes de electrificación suburbanas mono filares, bifilares y trifilares, de 7.6, 13.2 y 15 kV En redes trifilares se pueden utilizar transformadores trifásicos o como alternativa 3 monofásicos.
+
+¿Qué es un transformador subterráneo?
+Transformadores Subterráneos
+Transformador de construcción adecuada para ser instalado en cámaras, en cualquier nivel, pudiendo ser utilizado donde haya posibilidad de inmersión. Transformador de construcción adecuada para ser instalado en cámaras, en cualquier nivel, pudiendo ser utilizado donde haya posibilidad de inmersión de cualquier naturaleza.
+
+¿Qué es un transformador autoprotegido?
+Transformadores Auto Protegidos
+El transformador incorpora componentes para protección del sistema de distribución contra sobrecargas, cortocircuitos en la red secundaria y fallas internas en el transformador, para esto posee fusibles de alta tensión y disyuntor de baja tensión, montados internamente en el tanque, fusibles de alta tensión y disyuntor de baja tensión. Para protección contra sobretensiones el transformador está provisto de dispositivo para fijación de pararrayos externos en el tanque.
+
+¿Qué es un transformador?
+AUTOTRANSFORMADORES
+Se usan normalmente para conectar dos sistemas de transmisión de tensiones diferentes, frecuentemente con un devanado terciario en triángulo. El autotransformador no sólo presenta menores pérdidas que el transformador normal, sino que su menor tamaño y peso permiten el transporte de potencias superiores.
+
+¿Qué es un transformador de corriente?
+TRANSFORMADOR DE CORRIENTE TT/CC
+Los transformadores de corriente se utilizan para tomar muestras de corriente de la línea y reducirla a un nivel seguro y medible, para las gamas normalizadas de instrumentos, aparatos de medida, u otros dispositivos de medida y control. Ciertos tipos de transformadores de corriente protegen a los instrumentos al ocurrir cortocircuitos.
+
+¿Qué es un transformador de potencial?
+TRANSFORMADOR DE POTENCIAL TT/PP
+Es un transformador devanado especialmente, con un primario de alto voltaje y un secundario de baja tensión. Tiene una potencia nominal muy baja y su único objetivo es suministrar una muestra de voltaje del sistema de potencia, para que se mida con instrumentos incorporados.
+
+¿Qué es un transformador de corriente constante?
+TRANSFORMADORES DE CORRIENTE CONSTANTE
+Es un transformador que automáticamente mantiene una corriente aproximadamente constante en su circuito secundario, bajo condiciones variables de impedancia de carga, cuando su primario se alimenta de una fuente de tensión aproximadamente constante. 
+
+¿Qué es un transformador para hornos?
+TRANSFORMADORES PARA HORNOS
+Los transformadores para hornos suministran potencia a hornos eléctricos de los tipos de inducción, resistencia, arco abierto y arco sumergido. La gama de tamaños varía desde algunos kVA a más de 50 MVA, con corrientes en el secundario superiores a 60 000 A. Las corrientes elevadas se obtienen conectando en paralelo muchas secciones de devanado. La corriente es recogida por barras internas y llevada a través de la tapa del transformador mediante barras o mediante bornes de gran corriente.
+
+¿Qué es un transformador de puesta a tierra?
+TRANSFORMADORES DE PUESTA A TIERRA
+Un transformador de puesta a tierra es un transformador ideado principalmente con la finalidad de proporcionar un punto neutro a efectos de puesta a tierra.
+
+¿Qué es un transformador móvil?
+TRANSFORMADORES MÓVILES
+Los transformadores o autotransformadores móviles están montados normalmente sobre semirremolques y llevan incorporados pararrayos y seccionadores separadores. Una subestación móvil tiene, además, aparamenta y equipo de medida y de protección. La unidad se desplaza por carretera arrastrada por tractores. 
+
+¿Qué es un transformador para radio?
+TRANSFORMADORES PARA RADIO
+La finalidad del transformador de energía en las aplicaciones de los radiorreceptores consiste en variar la tensión de la red doméstica a un nivel tal que, cuando se aplique a una válvula de vacío o a un rectificador de semiconductores (ya sea de media onda o de onda completa) y esté adecuadamente filtrada, pueda usarse para alimentar las tensiones y corrientes de polarización para los dispositivos activos (válvulas, transistores, etc.) de la radio. 
+
+¿Qué es un transformador para rectificador?
+TRANSFORMADORES PARA RECTIFICADORES
+Los transformadores para rectificadores suministran energía a los rectificadores a la tensión de entrada de c.a. requerida para la tensión de salida de c.c. deseada. 
+
+¿Qué es un transformador de control?
+TRANSFORMADORES DE CONTROL
+Los transformadores de control son transformadores de aislamiento de tensión constante y tipo seco. 
+
+¿Qué es un transformador para máquinas herramientas?
+TRANSFORMADORES PARA MÁQUINAS HERRAMIENTAS
+Los transformadores para máquinas herramientas son similares a los transformadores de control con capacidades de hasta 1500 VA para alumbrado localizado y para dispositivos de control de máquinas.
+
+¿Qué es un transformador de clase 2?
+TRANSFORMADORES DE CLASE 2
+Los transformadores de clase 2 son transformadores de aislamiento de tipo seco.  Estos transformadores se usan generalmente en control remoto, en alimentación de pequeñas potencias y en los circuitos de señal.
+
+¿Qué es un transformador para tubos luminiscentes?
+TRANSFORMADORES PARA TUBOS LUMINISCENTES
+Los transformadores para tubos luminiscentes, para suministrar energía a anuncios de neón o de otros gases, se fabrican en tamaños que comprenden desde los 50 a los 1650 VA. La tensión depende de la longitud del tubo que forma el circuito; es decir, cuanto mayor sea la longitud del tubo, mayor tensión se necesita. 
+
+¿Qué es un transformador por ignición?
+TRANSFORMADORES POR IGNICIÓN
+Los transformadores para ignición son transformadores elevadores de tipo seco, de alta reactancia, usados para el encendido de los quemadores de gas o de fuel-oil domésticos. 
+
+¿Qué es un transformador para juguetes?
+TRANSFORMADORES PARA JUGUETES
+Los transformadores para juguetes son transformadores reductores, del tipo secundario de baja tensión, cuya principal finalidad es suministrar corriente a juguetes accionados eléctricamente. 
+
+¿Qué es un transformador para ensayos?
+TRANSFORMADORES PARA ENSAYOS
+Los transformadores para ensayos, usados para realizar pruebas de tensiones elevadas a baja frecuencia, han sido desarrollados para tensiones superiores, para hacer posible el estudio de aplicaciones de tensiones de transporte cada vez mayores. A menudo se necesitan tensiones de 1 500 000 o más volts.
+
+¿Qué son las conexiones de un transformador?
+CONEXIONES DE UN TRANSFORMADOR.
+Las conexiones de un transformador son las formas en las que se conectan los bobinados del primario y el secundario del transformador, para adaptarse a las necesidades de voltaje, corriente y fase del circuito eléctrico.
+
+Función de las Conexiones
+Elevar o reducir la tensión y la corriente en los circuitos eléctricos, manteniendo la potencia y la frecuencia constantes.
+Aislar eléctricamente 2 circuitos, evitar el paso de Corrientes de fuga o de defecto.
+Generar altos voltajes para aplicaciones como rayos x, soldadura o iluminación.
+Distribuir la energía eléctrica de forma segura y eficiente a largas distancias entre diferentes niveles de tensión.
+Proteger la maquinaria eléctrica de sobretensiones, cortocircuitos o desequilibrios de carga.
+Regular la tensión y la corriente en los circuitos eléctricos, mediante el uso de transformadores reguladores o transformadores.
+
+¿Qué son las terminales de un transformador?
+Terminales
+los terminales -bornes- del devanado de alta tensión de los transformadores se designan empleando las letras mayúsculas A, B, y C.
+Los terminales del devanado de alta tensión se designan por las mismas letras, pero en minúscula, a, b, y c.
+
+
+¿Qué son las finales de un transformador?
+Finales
+los finales de las bobinas se expresan con las mismas letras con tilde.
+Los finales de las bobinas de alta tensión se designarán con A’, B’ y C’.
+Los devanados de baja tensión por a’, b’ y c’.
+
+¿Qué es la conexión triangulo-triangulo?
+Tipos de conexiones
+Conexión Triangulo-triangulo (D-D):
+Los transformadores con conexión triangulo-triangulo (D-d) se emplean en baja tensión ya que, aunque precisan de más espiras por fase su sección es menor lo que los convierte económicamente en uno de los transformadores más competitivos en bajas tensiones.
+
+Ventajas
+Menor corriente de línea 
+Mayor capacidad de carga
+Mayor estabilidad 
+
+Desventajas
+Mayor tensión de línea 
+Dificultad para obtener una conexión neutra 
+
+¿Qué es la conexión estrella-estrella?
+Tipos de conexiones
+Conexión estrella-estrella (y-y):
+Los transformadores de condición estrella-estrella (y-y) es la más económica para transformadores pequeñas que deben soportar alta tensión.
+
+Ventajas
+requieren menor número de espiras por fase
+La solicitación dieléctrica del material aislante es menor que a las sometería si fuese una conexión de triángulo
+Tención en línea más baja
+Fácil conexión de cargas monofásicas
+
+Desventajas
+Aparición de componentes homopolares ante cargas desequilibradas
+Este desequilibrio se puede mejorar conectando los neutros de las estrellas rígidamente a Tierra, aunque no es muy conveniente ya que se permite la circulación de los armónicos de la corriente de vacío
+Mayor corriente de línea
+Menor capacidad de carga
+Menor estabilidad
+
+¿Qué es la conexión triangulo-estrella?
+Tipos de conexiones 
+Conexión triángulo-estrella (D-Y):
+los transformadores con conexión triángulo-estrella (D-Y) se emplean como transformadores elevadores y de distribución. El uso de transformadores triángulo-estrella para distribución se justifica ya que permite la alimentación de cargas trifásicas y monofásicas gracias al acceso al punto neutro de la estrella en el lado de baja tensión.
+
+¿Qué es la conexión estrella-triangulo?
+Tipos de conexiones
+Conexión estrella-triángulo (Y-D):
+siempre principalmente como transformadores reductores ya que la conexión en estrella en el lado de alta tensión permite reducir costes en los aislantes. Su comportamiento ante cargas desequilibradas es aceptable.
+
+Desventajas
+el par de arranque del motor se reduce en la misma proporción que la corriente, lo que puede afectar al rendimiento del motor si la carga es elevada
+Se necesito un motor diseñado para soportar las 2 tensiones, estrella y triángulo, y que tenga sus terminales accesibles para realizar el cambio de conexión.
+
+Ventajas
+se ahorra energía al utilizar una tensión más baja arranque
+se utiliza un circuito simple y económico, que solo necesita 3 con tractores en un temporizador.
+
+¿Qué es la conexión estrella zigzag?
+Tipos de conexiones 
+Conexión estrella-zigzag (Y-Z):
+Se emplean principalmente en redes de distribución ya que la conexión zigzag permite el uso de conductor de neutro en el secundario.
+
+Ventajas
+Posibilita sacar un neutro, en ambos lados, lo cual le permite obtener 2 tensiones o conectarlo a Tierra como medida de seguridad
+Al aumentar la sección de los conductores existen menos probabilidad de un cortocircuito.
+
+Desventajas
+el desequilibrio en las cargas del circuito del transformador conlleva a que los voltajes en las fases también puedan llevar a desequilibrarse.
+Los voltajes de terceros armónicos son grandes, debido a la no linealidad del circuito magnético del hierro.
+
+¿Qué es una falla en el devanado?
+FALLOS EN EL TRANSFORMADOR 
+Fallas en el devanado:
+las fallas en el devanado del transformador son un problema que pueden afectar el rendimiento y a su vez la seguridad del transformador.
+
+Fallos en el devanado:
+Cortocircuito en el devanado:
+los cortocircuitos en el devanado pueden ocurrir debido a un daño en el aislamiento también a causa de alguna vibración excesiva o una carga inadecuada.
+Aislamiento dañado:
+El aislamiento entre las vueltas del devanado es importante para evitar cortocircuitos y además pérdidas de energía. El aislamiento se daña por la humedad, el desgaste, o el envejecimiento.
+Sobrecalentamiento del devanado:
+un sobrecalentamiento debido a una sobrecarga o problemas de refrigeración puede dañar el aislamiento del devanado y hacer que las bobinas se deformen o se quemen.
+Desalineación de las bobinas:
+la desalineación de las bobinas del devanado puede ocurrir por los movimientos o vibraciones excesivas. Incluso esto puede causar un corto circuito a una pérdida de eficiencia en el cambio de voltaje.
+Daño por vibración:
+las vibraciones inusuales de un transformador pueden dañar las bobinas de devanado, más que nada si no están debidamente aseguradas en su lugar.
+Corrosión: 
+la corrosión en el devanado debido a la exposición a la humedad o ambientes corrosivos pueden debilitar el aislamiento y causar fallas.
+Pérdida de tensión:
+una pérdida de tensión en el devanado puede deberse a problemas en la conexión de las bobinas, a un mal contacto o una resistencia excesiva. Incluso esto puede afectar al rendimiento del transformador y de esta manera provocar una caída de montaje en la carga.
+Fallas en la conexión:
+las Conexiones defectuosas entre las bobinas del devanado o con el sistema eléctrico externo que pueden provocar problemas de funcionamiento.
+
+¿Qué es una falla en el sistema de refrigeración?
+FALLOS EN EL TRANSFORMADOR 
+Fallas en el sistema de refrigeración:
+las fallas en el sistema de refrigeración pueden causar un sobrecalentamiento del transformador esto puede causar daños graves e incluso un fallo completo.
+
+1.Fallo del sistema de enfriamiento por aceite: 
+Fuga de aceite: Las fugas de aceite en el sistema de refrigeración pueden disminuir la capacidad del transformador para disipar el calor, lo que lleva a un sobrecalentamiento.
+Contaminación del aceite: Las impurezas pueden obstruir los conductos de enfriamiento y reducir la capacidad de disipación de calor.
+Fallo de la bomba de aceite: Si la bomba de aceite por donde circula el aceite a través del transformador falla, el sistema de refrigeración no funcionará correctamente.
+Obstrucciones en los radiadores: Los radiadores de aceite utilizados en el sistema de refrigeración pueden obstruirse con polvo o incluso suciedad lo que reduce la eficiencia del enfriamiento.
+
+2.Fallo del sistema de enfriamiento por aire:
+Bloqueo del flujo de aire: Si el flujo de aire a través de los radiadores o enfriadores de aire está obstruido, el transformador no se va a enfriar de manera adecuada.
+Problemas en los ventiladores: Los ventiladores utilizados en el sistema de refrigeración por aire pueden fallar esto hace que se reduzca la eficiencia del enfriamiento.
+
+3.Fallo de las tuberías de refrigeración:
+Fugas en las tuberías: Las tuberías que transportan el refrigerante a través del sistema pueden desarrollar fugas de esta forma disminuye la eficiencia del sistema de refrigeración.
+Corrosión de las tuberías: El desgaste de las tuberías puede debilitarlas y así provocar daños o fugas en el sistema de refrigeración.
+
+¿Qué es una falla en el núcleo?
+FALLOS EN EL TRANSFORMADOR 
+Fallas en el núcleo:
+El núcleo del transformador es una parte fundamental del dispositivo, ya que proporciona el camino magnético para la transferencia de energía. 
+1.Vibración excesiva: 
+Las vibraciones inusuales pueden provocar un movimiento en las láminas del núcleo. De esta manera se pueden generar pérdidas de energía, así como reducir la eficiencia del transformador.
+2.Daño físico:
+ El núcleo del transformador puede dañarse por impactos o choques físicos. Esto puede llegar a causar deformaciones en las láminas del núcleo, lo que reduce su eficiencia magnética.
+3.Corrosión: 
+El desgaste en las láminas del núcleo debido a la humedad o los ambientes puede debilitar el núcleo y de esta manera afectar su capacidad para proporcionar un camino magnético.
+4.Pérdida de tensión: 
+Una pérdida de tensión en el núcleo puede ser causada por los problemas en la conexión de las láminas o a una resistencia excesiva. Esto puede afectar el rendimiento del transformador y provocar una caída de voltaje en la carga.
+5.Sobrecalentamiento:
+ Un sobrecalentamiento prolongado debido a una sobrecarga o problemas de refrigeración puede llegar a dañar las láminas del núcleo y reducir su eficiencia.
+6.Problemas en la fabricación:
+ Los errores en la fabricación del núcleo, como cortes o defectos en las láminas, puede llegar a afectar el rendimiento y la durabilidad del transformador.
+7.Envejecimiento: 
+Con el tiempo, las láminas del núcleo pueden envejecer y perder sus propiedades magnéticas.
+
+¿Qué es una falla en el sistema de protección?
+FALLOS EN EL TRANSFORMADOR 
+Fallas en el sistema de protección:
+El sistema de protección se encarga de proteger el transformador eléctrico de cualquier falla que presenta y al instante resolverlo lo más pronto posible. Caso contrario lo aísla para poder evitar el mayor daño posible.
+
+Componentes del sistema de protección y sus fallas:
+Relé de Buchholz:
+*La acumulación de gases 
+*﻿Bajo nivel de aceite
+
+Relé de presión súbita:
+*Sobrecalentamiento del aceite
+*Rápida acumulación de presión
+
+Válvula de alivio depresión
+*Falla en el resorte
+*Rápida acumulación de presión
+
+Protección contra sobrecargas
+*La acumulación de humedad 
+
+
+¿Qué es una falla en el tanque?
+FALLOS EN EL TRANSFORMADOR 
+Fallas en el tanque del transformador:
+Una falla en el tanque de un transformador ocurre cuando existe algún tipo de estrés ambiental, humedad alta o radiación solar, lo que genera grietas o filtraciones en las paredes del tanque, por lo que pronto comenzará a escasear el aceite.
+Fallas en el cambio de tomas:
+Descompostura del motor en el cambiador debido a un voltaje excesivo.
+Un uso regular que desgasta el resorte y lo hace más frágil hasta el punto de romperse
+Condensadores viejos y desgastados en el motor
+El cambiador de tomas se tarda después de que un relé cambia la proporción de las vueltas
+
+¿Qué es una falla dieléctrica?
+FALLOS EN EL TRANSFORMADOR 
+Falla dieléctrica
+La falla dieléctrica ocurre cuando surge una descompostura en el aislamiento, la cual es causada por una tensión eléctrica y voltaje por arriba de los niveles promedio. Esto desencadena en un corto circuito.
+Las razones de los altos niveles pueden ser:
+ Caída de un rayo sin contar con descargadores.
+
+¿Qué es una falla térmica?
+FALLOS EN EL TRANSFORMADOR 
+Falla térmica:
+Los devanados usualmente están hechos de cobre. Debido a la resistencia ocurren pérdidas térmicas, las cuales lo afectan si no ha habido un mantenimiento apropiado. Con el tiempo, estos se van deteriorando y la fuerza física se pierde.
+
+¿Qué es una falla mecánica?
+FALLOS EN EL TRANSFORMADOR 
+Fallas mecánicas:
+Las fallas mecánicas son distorsiones, aflojamientos o desplazamientos de los devanados. Esto es resultado de la disminución del desempeño del transformador, reparaciones inadecuadas, corrosión, mal mantenimiento, defectos de fábrica y movimientos y vibraciones dentro de este.

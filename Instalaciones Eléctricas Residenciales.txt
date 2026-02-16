@@ -1,0 +1,140 @@
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca del concepto de instalaciones eléctricas, características, clasificaciones, tipos de protecciones, tipos de elementos que utiliza, tipos de tuberías, ductos y cajas, normativas y leyes de la energía eléctrica, generación y consumo de energía eléctrica.
+
+¿Qué es una instalación eléctrica residencial?
+INSTALACIÓN ELÉCTRICA RESIDENCIAL 
+Definición: Conjunto de elementos, conductores, canalizaciones, así como el equipo eléctrico, capaz de controlar la energía eléctrica. 
+
+¿Cuál es el propósito de una instalación eléctrica residencial?
+Propósito de una instalación eléctrica Suministrar el voltaje de la parte de alimentación, en un punto requerido y en la cantidad necesaria (127 volts, 220 volts). Esto con la finalidad de alimentar cargas que lo requieran. 
+
+¿Cuáles son las características de una instalación eléctrica residencial?
+Características de una instalación eléctrica residencial 
+➢ Segura: Contra accidentes o incendios. 
+➢ Eficiente: Que cumpla con las necesidades propuestas. 
+➢ Económica. Que su costo sea el adecuado a las necesidades a satisfacer 
+La energía eléctrica se genera en forma trifásica y dependiendo de las necesidades del usuario, es el sistema monofásico 1Ø, bifásico 2Ø y trifásico 3Ø a utilizar: 
+
+¿Qué es un conductor eléctrico?
+CONDUCTORES ELÉCTRICOS 
+T = Termoplástico 
+H = Resistente al calor 
+W= Ambientes agresivos 
+Al seleccionar un conductor eléctrico debes tener en cuenta la capacidad conductora. que es la corriente en amperes.
+ Conductores más utilizados en Instalaciones Eléctricas Residenciales 
+Calibre # 10____30 Amperes - Alimentadores 
+Calibre # 12____20 Amperes – Circuitos derivados y fuerza y contactos.
+Calibre # 14____15 Amperes – Circuitos de alumbrado CALIBRADOR DE ALAMBRES 
+Factores que afectan la conducción de los conductores eléctricos: 
+La sección transversal: A mayor sección, mayor conducción de corriente eléctrica. S= Ø mm2 Ø Ø Ø Su longitud: La temperatura y factor de agrupamiento: Al aumentar la temperatura ambiente, menor conducción. 
+Cuando se colocan 4 o más conductores, en un tubo Conduit debemos corregir por factor de agrupamiento. La conducción se reduce del 100% al 80%. Es decir 20% menos de conducción. 
+La norma establece el código de colores al realizar instalaciones eléctricas. 
+Fases: Rojo, anaranjado, negro, café, azul. 
+Neutro: blanco o gris. 
+Hilo a tierra física: Verde, desnudo o verde con una franja amarilla. 
+
+¿Qué son las tuberías y canalizaciones?
+TUBERÍAS Y CANALIZACIONES.
+Estos dos términos incluyen a todos los tipos de tuberías, ductos, charolas, trincheras, etc., que, se utilizan para introducir, colocar o simplemente apoyar, los conductores eléctricos para protegerlos contra esfuerzos mecánicos y medios ambientes desfavorables como son los húmedos, corrosivos, oxidantes, explosivos, etc. 
+1.- Tubo Conduit: 
+• Flexible de PVC, 
+• Manguera color rosa. 
+• Poli Flex 
+• Manguera flexible con guía interna 
+2.-Tubo Conduit flexible de acero. 
+3.-Tubo Conduit acero esmaltado 
+• Pared delgada 
+• Pared gruesa 
+4.-Ducto cuadrado 
+5.- Cajas de conexión 
+
+¿Qué es un tubo Conduit de PVC?
+Tubo Conduit flexible de PVC 
+Resistente a la corrosión, muy flexible, ligero, fácil de transportar, de cortar, precio bajo, mínima resistencia mecánica al aplastamiento y a la penetración (SE COMPRA POR METRO) 
+Su uso se ha generalizado en las instalaciones en las que de preferencia la tubería debe de ir ahogada en pisos muros y losas, castillos, columnas y trabes, etc. 
+
+¿Qué es un tubo Conduit de acero?
+Tubo Conduit flexible de acero. 
+Fabricado a base de cintas de acero galvanizado y unidas entre sí a presión en forma helicoidal (SE COMPRA POR METRO). Se utiliza en la conexión de motores eléctricos y en forma visible para amortiguar las vibraciones evitando se transmitan a la caja de conexión- 
+
+¿Qué es un tubo Conduit de acero esmaltado?
+Tubo Conduit de acero esmaltado. 
+Pared delgada: es tan delgado que impide hacerle cuerdas. La unión de tubo a tubo se realiza por medio de coplas sin cuerda interior que son sujetos solamente a presión, la unión de tubos a las cajas de conexión se realiza por medio de conectores (monitor y contras).
+Pared gruesa: Su pared es lo suficientemente gruesa, trae de fabrica cuerda en los extremos y también puede hacerse la cuerda en obra con una tarraja. Se fabrica en tramos de 3.05 metros. 
+
+¿Qué es un ducto cuadrado?
+Ducto cuadrado
+Este se fabrica para armarse por tramos rectos, codos y T’s, adaptadores y cruces, reductores y colgadores etc. Se utiliza frecuentemente en instalaciones eléctricas industriales, 
+
+¿Qué son las cajas de conexión?
+Cajas de conexión
+Es un contenedor de conexiones eléctricas, por lo general destinada a ocultarlas de la vista y desalentar la manipulación. Es una pequeña caja de conexiones de metal o de plástico. Puede formar parte del conducto eléctrico o cable con funda termoplástica (TPS) del sistema en una casa habitación o edificio. 
+
+¿Qué son los tipos de instalaciones eléctricas?
+TIPOS DE INSTALACIONES ELÉCTRICAS
+Por razones que obedecen principalmente al tipo de construcción en que se realizan, material utilizado en ellas, condiciones ambientales, trabajo a desarrollar en los locales de que se trate y acabado de las mismas; se tienen diferentes tipos de instalaciones eléctricas a saber: 
+A.- Totalmente visibles 
+B.- Visibles entubadas 
+C.-Temporales 
+D.-Provisionales 
+E.-Parcialmente ocultas 
+F.- Ocultas 
+G.-A prueba de explosión 
+
+¿Qué es una instalación eléctrica totalmente visible?
+TOTALMENTE VISIBLES 
+Como su nombre lo indica, todas sus partes componentes se encuentran a la vista y sin protección en contra de esfuerzos mecánicos ni contra del medio ambiente (seco, húmedo, corrosivo, etc.). 
+
+¿Qué es una instalación eléctrica visible entubada?
+VISIBLES ENTUBADAS
+Son instalaciones eléctricas realizadas así, debido a que, por las estructuras de las construcciones y el material de los muros, es imposible ahogarlas, no así protegerlas contra esfuerzos mecánicos y contra el medio ambiente, con tuberías, cajas de conexión y dispositivos de unión, control y protección recomendables de acuerdo con cada caso en particular. 
+
+¿Qué es una instalación eléctrica temporal?
+TEMPORALES 
+Son instalaciones eléctricas que se construyen para el aprovechamiento de la energía eléctrica por temporadas o periodos cortos de tiempo, tales son los casos de ferias, juegos mecánicos. Exposiciones y servicios contratados para obras en proceso. 
+
+¿Qué es una instalación eléctrica provisional?
+PROVISIONALES
+Las instalaciones eléctricas provisionales, en realidad quedan incluidas en las temporales, salvo en los casos en que se realizan en instalaciones definitivas en operación, para hacer reparaciones o eliminar fallas principalmente en aquellas, en las cuales no se puede prescindir del servicio aún en un solo equipo, motor o local. Ejemplo, Fabricas con proceso continuo, Hospitales, Salas de espectáculos, Hoteles, etc.
+
+¿Qué es una instalación eléctrica parcialmente oculta?
+PARCIALMENTE OCULTAS 
+Se encuentran en accesorias grandes o fábricas, en las que parte del entubado está por pisos y muros y la restante por armaduras; también es muy común observarlas en edificios comerciales y de oficinas que tienen plafón falso. La parte oculta está en muros y columnas generalmente, y la parte superpuesta pero entubada en su totalidad es la que va en las losas y el plafón falso para de ahí mediante cajas de conexión localizadas de antemano, se hagan las tomas necesarias. 
+
+¿Qué es una instalación eléctrica totalmente oculta?
+TOTALMENTE OCULTAS 
+Son las que se consideran de mejor acabado, pues en ellas se busca tanto la mejor solución técnica, así como el mejor aspecto estético posible, el que, una vez terminada la instalación eléctrica, se complementa con la calidad de los dispositivos de control y protección que quedan sólo con el frente al exterior de los muros.
+
+¿Qué es una instalación eléctrica a prueba de explosión?
+A PRUEBA DE EXPLOSIÓN 
+Se construye en fábricas y laboratorios en donde se tienen ambientes corrosivos, polvos o gases explosivos, materias fácilmente inflamables, etc. En estas instalaciones. Tanto las canalizaciones como, como las partes de unión y las cajas de conexión quedan herméticamente para así, cerradas en caso de producirse un circuito -corto, la flama o chispa no salga, lo que viene a dar la seguridad de que jamás llegara a producirse una explosión por fallas en las instalaciones eléctricas. 
+
+¿Cuáles son las protecciones en las instalaciones eléctricas residenciales más comunes?
+Interruptor de navajas, interruptor termomagnético, hilo a tierra y apagador sencillo.
+
+¿Qué es un interruptor de navajas?	
+PROTECCIONES EN LAS INSTALACIONES ELÉCTRICAS RESIDENCIALES 
+INTERRUPTOR DE NAVAJAS 
+El interruptor de navajas se utiliza para conectar y desconectar los conductores que provienen del equipo de medición y van hacia el centro de carga los hay de dos tipos: 2 polos un tiro y 3 polos un tiro. En él se alojan los fusibles tipo cartucho de 30 amperes. Al existir una falla se desase el listón alojado en el cartucho, es necesario revisarlo y cambiar el listón de ser necesario.
+
+¿Qué es un interruptor termomagnético?
+PROTECCIONES EN LAS INSTALACIONES ELÉCTRICAS RESIDENCIALES 
+INTERRUPTOR TERMOMAGNÉTICO
+Dispositivo que puede abrir un circuito eléctrico, cuando circula una corriente, con un valor hasta la capacidad del mismo dispositivo, sin sufrir daño alguno. Los interruptores termomagnéticos conocidos comúnmente como pastillas también aprovechan el efecto del calentamiento al paso de corrientes mayores a las previstas, condición que los hace operar mecánicamente el automático para botar la palanca de su posición de normalmente cerrado a una posición intermedia indicando esta última falla eléctricas en el circuito al que protegen (aparece una señal anaranjada). Paran quitar la señal anaranjada es necesario regresar la palanca a la posición de abierto y volver a cerrar, si vuelve a marcar es necesario revisar y hacer las reparaciones necesarias. 
+
+¿Qué es el hilo a tierra?
+PROTECCIONES EN LAS INSTALACIONES ELÉCTRICAS RESIDENCIALES 
+HILO A TIERRA IMPORTANCIA
+Es un conductor con toma de protección, el objetivo es conducir posibles sobretensiones a tierra. No es un cable por el que circule una corriente, a no ser que exista derivación de la corriente o problema en la instalación. Ejemplo una licuadora que se troce el conductor y toque la cubierta provocando una descarga al usuario. 
+	
+¿Qué es un apagador sencillo?
+ACCESORIOS PARA INSTALACIONES ELÉCTRICAS 
+Apagador sencillo
+interruptor de acción rápida. 2.-Apagadores de 3 y 4 vías se utilizan para controlar desde 2 o más puntos distintos. 3.- Socket: Esta construido de casquillo de lámina delgada de bronce en forma roscada, con una cubierta de plástico. 4.-Contacto sencillo: Accesorio eléctrico para consumo de trabajo, utilizado en fuerza.
+
+¿Cómo se genera y consume la energía eléctrica?
+PANORAMA DEL PROCESO DE GENERACIÓN Y CONSUMO DE LA ENERGÍA ELÉCTRICA Generación y transporte de electricidad es el conjunto de instalaciones que se utilizan para transformar otros tipos de energía en electricidad y transportarla hasta los lugares donde se consume. La generación y transporte de energía en forma de electricidad tiene importantes ventajas económicas debido al costo por unidad generada. Las instalaciones eléctricas también permiten utilizar la energía hidroeléctrica a mucha distancia del lugar donde se genera. Estas instalaciones suelen utilizar corriente alterna, ya que es fácil reducir o elevar el voltaje con transformadores. De esta manera, cada parte del sistema puede funcionar con el voltaje apropiado. Las instalaciones eléctricas tienen seis elementos principales: La central eléctrica Los transformadores, que elevan el voltaje de la energía eléctrica generada a las altas tensiones utilizadas en las líneas de transporte Las líneas de transporte Las subestaciones donde la señal baja su voltaje para adecuarse a las líneas de distribución Las líneas de distribución Los transformadores que bajan el voltaje al valor utilizado por los consumidores. En una instalación normal, los generadores de la central eléctrica suministran voltajes de 26.000 voltios; voltajes superiores no son adecuados por las dificultades que presenta su aislamiento y por el riesgo de cortocircuitos y sus consecuencias. Este voltaje se eleva mediante transformadores a tensiones entre 138.000 y 765.000 voltios para la línea de transporte primaria (cuanto más alta es la tensión en la línea, menor es la corriente y menores son las pérdidas, ya que éstas son proporcionales al cuadrado de la intensidad de corriente). En la subestación, el voltaje se transforma en tensiones entre 69.000 y 138.000 voltios para que sea posible transferir la electricidad al sistema de INSTALACIONES ELÉCTRICAS RESIDENCIALES PLAN 2008 4 distribución. La tensión se baja de nuevo con transformadores en cada punto de distribución. La industria pesada suele trabajar a 33.000 voltios (33 kilovoltios), y los trenes eléctricos requieren de 15 a 25 kilovoltios. Para su suministro a los consumidores se baja más la tensión: la industria suele trabajar a tensiones entre 380 y 415 voltios, y las viviendas reciben entre 220 y 240 voltios en algunos países y entre 110 y 125 en otros.
+
+¿Cuáles son las normas y leyes de la energía eléctrica?
+ENERGÍA ELÉCTRICA. Artículo 7º. La prestación del servicio público de energía eléctrica que corresponde a la Nación, estará a cargo de la Comisión Federal de Electricidad, la cual asumirá la responsabilidad de realizar todas las actividades a que se refiere el Artículo 4°. INSTALACIONES ELÉCTRICAS RESIDENCIALES PLAN 2008 15 Artículo 8º. La Comisión Federal de Electricidad es un organismo público descentralizado con personalidad jurídica y patrimonio propio. Artículo 9º. La Comisión Federal de Electricidad tiene por objeto: P I. Prestar el servicio público de energía eléctrica en los términos del Artículo 4o. y conforme a lo dispuesto en el artículo 5o. I. Proponer a la Secretaría de Energía, Minas e Industria Paraestatal los programas a que se refiere el Artículo 6o; D. F. 27 de diciembre de 1983. III. Exportar energía eléctrica y, en forma exclusiva, importarla para la prestación del servicio público; D. O. F. 23 de diciembre de 1992. IV. Formular y proponer al Ejecutivo Federal los programas de operación, inversión y financiamiento que a corto, mediano o largo plazo requiera la prestación del servicio público de energía eléctrica. V. Promover la investigación científica y tecnológica nacional en materia de electricidad; VI. Promover el desarrollo y la fabricación nacional de equipos y materiales utilizables en el servicio público de energía eléctrica. VII. Celebrar convenios o contratos con los gobiernos de las entidades federativas y de los municipios o con entidades publicas y privadas o personas físicas, para la realización de actos relacionados con la prestación del servicio público de energía eléctrica. VIII. Efectuar las operaciones, realizar los actos y celebrar los contratos que sean necesarios para el cumplimiento de su objeto.
+

@@ -1,0 +1,400 @@
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca del concepto de actuadores, cilindros, en qué consisten, cilindro de simple efecto, de retroceso con resorte, , de doble efecto, de un solo vástago, de doble vástago y telescópico, motor hidráulico, en qué consisten y cómo funcionan, válvulas de control, de 3 y 4 vías, condiciones del centro, válvula de control de flujo, de retención y de control de presión, bomba hidráulica, tipos de filtro, de succión, de presión, de retorno, de línea, de ventilación, de malla metálica, de cartucho, de papel, de profundidad, de grado grueso, medio y fino, con indicador de saturación, autolimpiantes y con válvula de derivación, tanque hidráulica, cerrado, abierto, vertical, horizontal, principal, auxiliar, portátil, metálico, de plástico, con separadores, enfriadores, con nivel y termómetro y sus funciones, concepto de acumulador hidráulico, acumulador de vejiga, de pistón, de diafragma, sin separación, fluido hidráulico y sus funciones, fluidos a base de petróleo, sintéticos, resistentes al fuego y biodegradables, propiedades de un fluido hidráulico y mantenimiento, consecuencias del mal uso, conductores hidráulicos, sus funciones y clasificación, tipos de tuberías, mangueras hidráulicas y sus partes, posibles daños y mantenimiento de los conductores hidráulicos.
+
+Electrohidráulica 
+¿Qué son los actuadores?
+Actuadores
+Los actuadores hidráulicos transforman la energía hidráulica en energía mecánica. En estos puntos se concentra toda actividad y solo uno de los primeros en ser considerados al diseñar una máquina.
+Los actuadores hidráulicos se pueden clasificar en 2 tipos lineal y rotativo
+
+¿Qué son los cilindros?
+Cilindros
+Los cilindros hidráulicos transforman la energía hidráulica en mecánica lineal o directa, la que se aplica en un objeto resistente para realizar un trabajo.
+
+¿En qué consisten los cilindros?
+Como ya se señaló un cilindro consiste en un tubo calibrado con un cierre en cada extremo y un pistón móvil que está fijo al vástago. El cuerpo del cilindro está provisto en un extremo, de un orificio de entrada por el que ingresa el fluido al tubo y en el otro extremo de un orificio de salida.
+
+¿Cómo funciona un cilindro?
+Durante la carrera del cilindro, la presión del fluido se aplica a la superficie del pistón móvil. La presión de la energía de trabajo aplicada al pistón no deberá ser superior a la resistencia a vencer.
+
+Tipos comunes de cilindros
+
+¿Qué es un cilindro de simple efecto?
+Cilindro de efecto simple: Es un cilindro en el cual la presión del fluido se aplica al elemento móvil sólo en una dirección.
+
+¿Qué es un cilindro con retroceso de resorte?
+Cilindro con retroceso de resorte: Es un cilindro en el cual el resorte hace volver al conjunto pistón.
+
+¿Qué es un cilindro de doble efecto?
+Cilindro de doble efecto: Es un cilindro en el cual la presión del fluido se aplica al elemento móvil en cualquier dirección.
+
+
+
+¿Qué es un cilindro de un solo vástago?
+Cilindro de un solo vástago: Es un cilindro en el cual el vástago del pistón se desplaza desde un extremo.
+
+¿Qué es un cilindro de doble vástago?
+Cilindro de vástago doble: Es un cilindro con un pistón simple en el cual el vástago del pistón se desplaza desde cada extremo.
+
+¿Qué es un cilindro telescópico?
+Cilindro telescópico: Es un si el dinero que aloja segmentos de vástagos tubulares múltiples y que tiene una carrera operativa extensa en una posición retraída breve.
+
+
+¿Qué es un motor hidráulico?
+Motores hidráulicos
+Los motores hidráulicos transforman la energía hidráulica y la energía mecánica rotativa, la cual se aplica al objeto resistente por medio de un eje.
+
+¿En qué consisten los motores?
+Básicamente los motores consisten en un cuerpo con orificios de entrada y salida y un grupo con rotativo fijo al eje. El grupo rotativo en este tipo particular de motor de paleta consiste en un rotor y paletas libres para desplazarse hacia adentro y hacia afuera.
+
+¿Cómo funcionan los motores?
+el grupo rotativo del motor está ubicado fuera del centro con relación al cuerpo. El eje en el rotor está conectado a un objeto que ofrece una resistencia. Cuando el fluido atraviesa el orificio de entrada, la energía hidráulica actúa sobre cualquier parte de la paleta que está expuesta al mismo. Dado que en la paleta superior tiene mayor superficie expuesta a la posición, la fuerza sobre el rotor está desequilibrada haciendo girar.
+
+¿Qué son las válvulas de control?
+Válvulas de control direccional
+Una válvula de control direccional sirve para cambiar la dirección del fluido en los circuitos y consiste en un cuerpo con conductos internos que se conectan y desconectan por medio de un vástago interno móvil.
+
+¿Qué es una válvula de 4 vías?
+La función de la válvula direccional de 4 vías es causar el movimiento inverso de un cilindro o un motor hidráulico. Para realizar esta función, cuando el vástago se encuentra en un extremo, lleva el fluido desde el conducto de la bomba a un conducto del actuador. Al mismo tiempo, el vástago se ubica de manera tal, que el otro conductor del actuador descargue el tanque.
+
+¿Qué es una válvula de 3 vías?
+una válvula direccional de 3 vías consiste en 3 conductos dentro del cuerpo de la válvula (conducto de la bomba, conducto del tanque y conducto actuador).
+La función de esta válvula es presurizar la boca de un actuador cuando el vástago se encuentra en los extremos.
+Cuando el vástago se encuentra en el otro extremo, la válvula de descarga en la misma boca del actuador. En otras palabras, la válvula, alternadamente, presuriza y descarga una boca del actuador.
+
+¿Qué es una válvula de 2 vías?
+Una válvula direccional de 2 vías consiste en 2 conductos que se conectan y desconectan. Cuando el vástago está en un extremo, se abre paso de flujo a través de la válvula. En el otro extremo, el flujo queda obstruido.
+
+¿Qué son las condiciones de centro?
+Condiciones de centro
+Al referirnos a los diversos conductos de flujo a través de una válvula direccional, solamente consideramos las posiciones externas del vástago: pero en general, las válvulas hidráulicas industriales de cuatro vías son válvulas de 3 posiciones que consisten en 2 posiciones externas y una posición central.
+Hay una gran variedad de condiciones de centro en las válvulas direccionales de cuatro vías. Algunas de las condiciones de centro más comunes son: la de centro abierto, centro cerrado, centro en tándem y centro flotante. Estas condiciones de centro se pueden lograr dentro del mismo cuerpo de la válvula, simplemente utilizando el adecuado.
+
+¿Qué es una válvula de control de flujo?
+Válvula de control de flujo
+Cuando se utiliza adecuadamente la válvula de control de flujo, se produce la velocidad del flujo de la bomba de un actuador.
+
+¿En qué consiste una válvula de control de flujo?
+Una válvula de control de flujo típica consiste en un cuerpo de la válvula y una parte móvil. En nuestro ejemplo, la parte móvil es un vástago tipo “nariz ahusada”, qué está roscado en el cuerpo de la válvula. En el caso de nuestra válvula de control de flujo, la parte móvil, responde mejor a la descripción de” ajustable”, dado que no hay ningún movimiento durante la operación de la válvula.
+
+¿Qué es una válvula de retención?
+Válvulas de retención (check)
+Si se compara con otros componentes hidráulicos, una válvula de retención es relativamente pequeña. Sin embargo, es un componente que cumple varias funciones importantes.
+
+¿En qué consiste una válvula de retención?
+Básicamente, una válvula de retención consiste en un cuerpo con bocas de entrada y salida y de un miembro móvil que es actuado por la presión del resorte. El miembro móvil puede ser una aleta o émbolo, pero, por lo general, en los sistemas hidráulicos suele ser una bola o disco.
+
+¿Qué es una válvula de control de presión?
+Válvula de control de presión.
+La válvula de control de presión está provista por una parte interna móvil, que es operada a presión. Cuando en un sistema la presión alcanza determinado nivel, la parte interna móvil, obstruye o libera un pasaje en el cuerpo de la válvula, permitiendo que el líquido siga una u otra dirección.
+Las válvulas de presión normalmente cerradas, que se utilizan de este modo, se denominan válvulas de alivio.
+Una válvula de control de presión consiste en un cuerpo de la válvula con un conducto primario y uno secundario, y una parte interna móvil. Las aberturas internas de los conductos se conocen como boca primaria y secundaria respectivamente.
+
+¿Qué es una bomba hidráulica?
+Bombas hidráulicas.
+Las bombas hidráulicas convierten la energía mecánica transmitida por los generados (motor eléctrico, máquina de combustión interna) en energía hidráulica.
+
+El bombeo es el mismo en todas las bombas. Todas las bombas generan un volumen ascendente en el lado de succión y un volumen descendente en el lado de presión. No obstante, los elementos que realizan el bombeo no son los mismos en todas las bombas.
+
+El tipo de bomba que se utiliza en un sistema hidráulico industrial es la bomba de desplazamiento positivo. Por ello, seleccionamos y trataremos las más comunes, que son las bombas de paletas, la rotativa de engranajes y la de pistón.
+
+Las bombas de paletas generan un bombero haciendo que las paletas se desplacen a lo largo de la carcasa.
+
+Filtros
+Según su ubicación en el sistema
+
+¿Qué es un filtro de succión?
+Filtro de succión: Se encuentra colocado justo antes de la bomba, normalmente dentro del tanque o en su salida. Su función es proteger a la bomba atrapando partículas grandes que pudieran causar daños.
+
+¿Qué es un filtro de presión?
+Filtro de presión: Este filtro se instala después de la bomba y sirve para proteger componentes sensibles como válvulas direccionales, servoválvulas o actuadores hidráulicos. Suelen ser de filtración más fina.
+
+¿Qué es un filtro de retorno?
+Filtro de retorno: Se ubica en la línea de retorno, justo antes de que el aceite regrese al depósito. Su misión es atrapar las partículas generadas durante el trabajo del sistema para evitar que contaminen el tanque.
+
+¿Qué es un filtro de línea?
+Filtro de línea: Se puede colocar en cualquier punto específico del circuito para proteger un componente en particular. Son útiles cuando hay elementos críticos en una sección específica.
+
+¿Qué es un filtro de ventilación?
+Filtro de ventilación (respiradero del depósito): Está montado en la tapa del tanque y filtra el aire que entra cuando cambia el nivel de aceite. Evita que el polvo y humedad del exterior entren al sistema.
+
+Según su construcción
+
+¿Qué es un filtro de malla metálica?
+Filtro de malla metálica: Son lavables y reutilizables. Están hechos con una rejilla metálica que atrapa partículas grandes. Se usan generalmente como filtros de succión.
+
+¿Qué es un filtro de cartucho?
+Filtro de cartucho (plegado): Están hechos de papel o fibra plegada para aumentar la superficie de filtrado. Son desechables y de alta eficiencia.
+
+¿Qué es un filtro de papel?
+Filtro de papel: Se usan para retener partículas finas. Son económicos y deben ser reemplazados regularmente.
+
+¿Qué es un filtro magnético?
+Filtro magnético: Emplean imanes para atrapar partículas metálicas (como limaduras de acero). Se suelen usar como complemento a otros tipos de filtros.
+
+¿Qué es un filtro de profundidad?
+Filtro de profundidad: Utilizan materiales como celulosa o fibras sintéticas que atrapan partículas en todo el espesor del filtro, no solo en la superficie. Son muy eficaces para partículas pequeñas.
+
+Según el grado de filtración
+
+¿Qué es un filtro de grado grueso?
+Grado grueso (25 a 100 micrones): Se usan para eliminar partículas grandes. Comúnmente en filtros de succión.
+
+¿Qué es un filtro de grado medio?
+Grado medio (10 a 25 micrones): Para aplicaciones generales en circuitos hidráulicos.
+
+¿Qué es un filtro de grado fino?
+Grado fino (1 a 10 micrones): Se emplean en sistemas de alta precisión, como en válvulas proporcionales o servoválvulas.
+
+Filtros con funciones especiales
+
+¿Qué es un filtro con indicador de saturación?
+Filtros con indicador de saturación: Estos filtros tienen un dispositivo visual o eléctrico que indica cuándo el filtro está obstruido y necesita ser reemplazado.
+
+¿Qué son los filtros autolimpiantes?
+Filtros autolimpiantes: Algunos sistemas tienen filtros que pueden limpiarse automáticamente sin necesidad de detener el equipo.
+
+¿Qué es un filtro con válvula de derivación?
+Filtros con válvula de derivación (bypass): Estos filtros permiten que el fluido pase por otro camino si el filtro está muy sucio, evitando una caída de presión peligrosa o daño en la bomba.
+
+¿Qué es el tanque hidráulico?
+Tanques
+El tanque hidráulico, también conocido como depósito, es un componente fundamental en los sistemas electrohidráulicos. Su función principal es almacenar el fluido hidráulico, permitir que se enfríe, que libere aire atrapado y que los contaminantes sedimenten antes de que el fluido vuelva a circular por el sistema.
+Dependiendo de la aplicación, diseño y capacidad, existen varios tipos de tanques, que se pueden clasificar así:
+
+¿Qué es un tanque abierto?
+Tanque abierto (atmosférico):
+Es el más común. Tiene una tapa ventilada con un filtro de aire para permitir la entrada y salida del aire cuando el nivel de aceite cambia. Se usa en sistemas donde la presión del fluido se genera únicamente por la bomba.
+
+¿Qué es un tanque cerrado?
+Tanque cerrado (presurizado):
+Está completamente sellado y puede estar presurizado para evitar la entrada de aire y controlar la contaminación. Se usa cuando se necesita mantener la presión constante en la succión de la bomba o cuando el sistema trabaja en entornos muy contaminados.
+
+¿Qué es un tanque vertical?
+Tanque vertical:
+Tiene forma cilíndrica y se monta verticalmente. Se usa en lugares con poco espacio horizontal. Favorece la sedimentación de partículas al tener una mayor altura de columna de aceite.
+
+¿Qué es un tanque horizontal?
+Tanque horizontal:
+Es alargado y se coloca de forma horizontal. Es común en instalaciones grandes por su mayor capacidad y fácil acceso para mantenimiento.
+
+¿Qué es un tanque principal?
+Tanque principal (estándar):
+Es el depósito central del sistema donde se almacena la mayor parte del fluido. Incluye respiradero, visor de nivel, filtros, drenaje y conexiones de entrada y salida.
+
+¿Qué es un tanque auxiliar?
+Tanque auxiliar:
+Se usa cuando el sistema requiere más fluido del que puede almacenar el tanque principal, o como reserva adicional para ciertos ciclos hidráulicos.
+
+¿Qué es un tanque portátil?
+Tanque móvil o portátil:
+Diseñado para sistemas hidráulicos móviles (como maquinaria de construcción o agrícola). Son compactos y se adaptan al diseño del vehículo o equipo.
+
+¿Qué es un tanque metálico?
+Tanques metálicos (acero o aluminio):
+Son los más comunes en instalaciones industriales. Son resistentes, duraderos y soportan altas temperaturas y presión.
+
+¿Qué es un tanque de plástico?
+Tanques plásticos (polietileno o fibra de vidrio):
+Más ligeros, económicos y resistentes a la corrosión. Se usan en aplicaciones móviles o ambientes corrosivos.
+
+¿Qué son los tanques con separadores?
+Tanques con separadores o deflectores internos:
+Estos elementos internos ayudan a reducir la turbulencia del fluido y a mejorar la decantación de partículas y la liberación del aire.
+
+¿Qué son los tanques enfriadores?
+Tanques con intercambiadores de calor (enfriadores):
+Incorporan sistemas para enfriar el aceite, especialmente en sistemas que trabajan de forma continua o con alta carga térmica.
+
+¿Qué son los tanques con nivel y termómetro?
+Tanques con visor de nivel y termómetro:
+Incluyen instrumentos para monitorear fácilmente el nivel y la temperatura del aceite sin necesidad de abrir la tapa.
+
+¿Cuáles son las funciones de un tanque hidráulico?
+Funciones básicas de un tanque hidráulico:
+Almacenar el aceite hidráulico.
+Permitir que se libere el aire atrapado (desaireación).
+Facilitar la sedimentación de partículas contaminantes.
+Ayudar al enfriamiento del fluido por medio de la disipación natural del calor.
+Mantener una reserva de aceite para compensar cambios de volumen en el sistema.
+
+¿Qué es un acumulador hidráulico
+Acumulador hidráulico
+Un acumulador hidráulico es un dispositivo que almacena energía en forma de fluido a presión, con el objetivo de liberarla cuando sea necesario. Funciona como un "respaldo" que ayuda a mantener la presión del sistema, absorber golpes o suministrar fluido extra en momentos de alta demanda.
+
+¿Para qué sirve un acumulador hidráulico?
+Almacenar energía hidráulica: Guarda fluido a alta presión para utilizarlo cuando la bomba no sea suficiente.
+Compensar fugas o pérdidas de presión: Mantiene la presión estable en el sistema.
+Absorber golpes o picos de presión: Actúa como amortiguador hidráulico, protegiendo componentes sensibles.
+Reducir el tamaño de la bomba: Al usar acumuladores, se puede instalar una bomba más pequeña, ya que el acumulador se encarga de los picos de demanda.
+Proporcionar presión en caso de falla: En una emergencia (por ejemplo, corte eléctrico), puede mantener funcionando una válvula o bajar una plataforma.
+
+¿Qué es un acumulador de vejiga?
+Acumulador de vejiga (o bolsa)
+Es el más común. Tiene una bolsa de goma flexible (vejiga) dentro de un recipiente metálico. El gas se encuentra dentro de la vejiga, y el fluido hidráulico la comprime desde fuera.
+Ventajas:
+Respuesta rápida.
+Fácil mantenimiento.
+Compacto.
+
+¿Qué es un acumulador de pistón?
+Acumulador de pistón
+Usa un cilindro con un pistón móvil que separa el gas del fluido. El gas está en un lado del pistón, y el fluido en el otro.
+Ventajas:
+Resiste presiones altas.
+Puede instalarse en distintas posiciones.
+Se puede fabricar con gran capacidad.
+
+¿Qué es un acumulador de diafragma?
+Acumulador de diafragma
+Tiene una membrana de goma (diafragma) que separa el gas del fluido dentro de una carcasa esférica.
+Ventajas:
+Tamaño pequeño.
+Rápida respuesta.
+Bajo costo.
+
+¿Qué es un acumulador sin separación?
+4. Acumulador sin separación (columna de gas y aceite directa)
+No hay membrana, pistón ni diafragma. El gas está directamente en contacto con el fluido. Se usa muy poco por el riesgo de mezcla.
+Desventajas:
+El gas puede disolverse en el aceite.
+No se usa en sistemas críticos.
+
+¿Cuáles son las partes de un acumulador tipo vejiga?
+Partes principales de un acumulador (tipo vejiga o pistón):
+Recipiente metálico (carcasa o cuerpo).
+Entrada de fluido hidráulico (conexión al sistema).
+Cámara de gas (con nitrógeno).
+Elemento separador (vejiga, pistón o diafragma).
+Válvula de carga de gas.
+Precauciones importantes:
+Nunca usar oxígeno en lugar de nitrógeno (riesgo de explosión).
+Verificar periódicamente la presión de precarga del gas.
+Asegurar que el acumulador esté bien sujeto y no tenga fugas.Principio del formulario
+
+Final del formulario
+¿Qué es un fluido hidráulico?
+
+Fluidos hidráulicos
+Los fluidos hidráulicos son sustancias líquidas que transmiten energía dentro de un sistema hidráulico. Su función principal es transferir la presión generada por la bomba hacia los actuadores (como cilindros o motores) para realizar trabajo, como mover una máquina o levantar una carga.
+Además de eso, el fluido también lubrica, enfría y limpia los componentes del sistema.
+
+¿Cuáles son las funciones principales de un fluido hidráulico?
+ Funciones principales del fluido hidráulico:
+Transmisión de potencia (energía hidráulica).
+Lubricación de las partes móviles (bomba, válvulas, etc.).
+Enfriamiento por disipación del calor generado.
+Limpieza (arrastre de partículas y suciedad hacia los filtros).
+Protección contra la corrosión y el desgaste.
+
+¿Qué son los fluidos a base de petróleo?
+Fluidos a base de petróleo (minerales):
+Son los más utilizados. Están hechos con aceites derivados del petróleo y aditivos especiales.
+Tienen buena lubricación.
+Bajo costo.
+Alta eficiencia.
+Se usan en la mayoría de los sistemas hidráulicos industriales y móviles.
+
+¿Qué son los fluidos sintéticos?
+Fluidos sintéticos:
+Son hechos con productos químicos no derivados del petróleo.
+Mejoran la resistencia al fuego y la oxidación.
+Más estables a temperaturas extremas.
+Son más costosos, pero se usan en aplicaciones críticas.
+
+¿Qué son los fluidos resistentes al fuego?
+Fluidos resistentes al fuego (HFR – fire resistant):
+HFA: Emulsiones de agua en aceite (alto contenido de agua).
+HFB: Emulsiones de aceite en agua (menos cantidad de agua que el HFA).
+HFC: Soluciones de agua y glicol (anticongelantes).
+HFD: Sintéticos sin agua, resistentes al fuego.
+Estos se utilizan en industrias donde el riesgo de incendio es alto, como acereras, fundiciones o maquinaria subterránea.
+
+¿Qué son los fluidos biodegradables?
+ Fluidos biodegradables:
+Diseñados para minimizar el impacto ambiental. Se usan en equipos que trabajan en bosques, ríos o zonas protegidas.
+
+¿Qué propiedades debe tener un fluido hidráulico?
+ Propiedades importantes que debe tener un buen fluido hidráulico:
+Viscosidad adecuada: Ni muy espeso ni muy líquido. Afecta el rendimiento del sistema.
+Alta estabilidad térmica: Que no se degrade con el calor.
+Buena capacidad antiespumante: Evita la formación de burbujas que afectan la presión.
+Compatibilidad con materiales: No debe dañar sellos ni juntas del sistema.
+Resistencia a la oxidación y corrosión.
+Alta capacidad de filtración.
+
+¿Qué mantenimiento se le debe dar a un fluido hidráulico?
+Mantenimiento y revisión del fluido hidráulico:
+Verifica color y olor: Un cambio puede indicar contaminación o degradación.
+Controla la viscosidad y la presencia de agua o partículas.
+Cambia el fluido según las recomendaciones del fabricante o si se detecta deterioro.
+Utiliza filtros y mantenlos limpios.
+
+¿Qué produce el mal uso del fluido hidráulico?
+ Problemas comunes por mal uso del fluido hidráulico:
+Baja presión o pérdida de potencia.
+Sobrecalentamiento del sistema.
+Fallo en bombas, válvulas o cilindros.
+Formación de espuma o cavitación (por aire en el sistema).
+Corrosión interna y daños prematuros.
+
+¿Qué son los conductores hidráulicos?
+Conductores hidráulicos
+Los conductores hidráulicos son los tubos, mangueras o tuberías que se encargan de transportar el fluido hidráulico desde un componente del sistema hasta otro, como desde la bomba hacia una válvula o desde una válvula hacia un actuador (cilindro o motor).
+Son una parte esencial en cualquier sistema hidráulico porque permiten que el fluido a presión se mueva y se distribuya correctamente.
+
+¿Cuáles son las funciones de los conductores hidráulicos?
+ Funciones de los conductores hidráulicos:
+Transportar el fluido de manera segura y sin fugas.
+Resistir la presión del sistema sin deformarse ni romperse.
+Soportar condiciones extremas, como temperatura, vibraciones o movimientos constantes (especialmente en maquinaria móvil).
+Aislar el sistema, evitando contaminación externa o pérdida de fluido.
+
+Tipos de conductores hidráulicos
+
+¿Qué son las tuberías rígidas?
+1. Tuberías rígidas
+Están hechas generalmente de acero, acero inoxidable o cobre.
+Se utilizan en instalaciones fijas o industriales.
+Son muy resistentes a la presión y al calor, pero no flexibles.
+Requieren herramientas especiales para instalación (como dobladoras o soldadura).
+
+¿Qué son las mangueras hidráulicas flexibles?
+ Mangueras hidráulicas flexibles
+Fabricadas con goma reforzada, plástico o materiales sintéticos, a veces con trenzado metálico.
+Se usan en sistemas móviles o donde hay movimiento, vibraciones o flexión.
+Son fáciles de instalar y cambiar.
+Están disponibles en diferentes niveles de presión (baja, media, alta o extrema presión).
+
+¿Qué son las tuberías semirrígidas?
+Tuberías semirrígidas o flexibles metálicas
+Son conductos metálicos que permiten cierta flexibilidad, pero son más resistentes que las mangueras de goma.
+Se usan cuando se necesita flexibilidad y resistencia al calor o presión al mismo tiempo.
+
+¿Cómo se clasifica los conductores hidráulicos?
+Clasificación según la presión que soportan:
+Conductores para baja presión: Usados en sistemas auxiliares, retorno o drenaje.
+Conductores para media presión: Sistemas con presión moderada y sin picos.
+Conductores para alta presión: Usados en maquinaria pesada, prensas, grúas, etc.
+Conductores para presión extrema: Para aplicaciones muy exigentes, como sistemas hidráulicos en minería o aeronáutica.
+
+¿Cuáles son las partes de una manguera hidráulica?
+Partes de una manguera hidráulica (tipo flexible):
+Tubo interior: Lleva el fluido. Debe ser compatible con el tipo de aceite.
+Reforzamiento: Capas de acero trenzado o espiral que soportan la presión.
+Capa exterior: Protege contra el ambiente (abrasión, calor, químicos).
+Conectores o terminales: Piezas metálicas que permiten unir la manguera a otros componentes del sistema.
+
+¿Qué fallos podrían tener los conductores hidráulicos?
+Problemas comunes en conductores hidráulicos:
+Fugas de aceite por desgaste o mal montaje.
+Explosión o ruptura por sobrepresión.
+Aplastamiento o doblez que impide el paso correcto del fluido.
+Desgaste externo por fricción o abrasión constante.
+
+¿Qué mantenimiento debe tener los conductores hidráulicos?
+Mantenimiento recomendado:
+Revisa regularmente el estado visual de las mangueras (rajaduras, fugas, desgaste).
+Verifica que no estén torcidas o aplastadas.
+Usa siempre conductores compatibles con la presión del sistema y el tipo de fluido.
+Sustituye mangueras viejas o maltratadas, incluso si aún no presentan fugas.

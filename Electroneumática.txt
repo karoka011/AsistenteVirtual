@@ -1,0 +1,226 @@
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca del concepto de neumática, sus aplicaciones y partes principales, concepto de electroneumática, el aire, como se mide, propiedades físicas, y ventajas y desventajas del uso del aire, concepto de compresor, aplicaciones, tipos, compresor de aire de pistón, de aire de tornillo, de aires de scroll, de aire de tipo paletas, de aire de émbolos rotativos y sus partes principales, motor eléctrico presostato, válvula antirretorno, depósito, manómetro, purga automática, válvula de seguridad, secador de aire refrigerado, medidas de presión, válvulas, sus posiciones, vías, y líneas, como identificar las líneas, unidad de mantenimiento, su regulador de presión, medidas de presión, filtro de la unidad de mantenimiento, lubricador y cómo funciona.
+
+ELECTRONEUMATICA
+¿Qué es la neumática?
+Definición de neumática:
+La neumática es una tecnología que utiliza aire comprimido para generar energía y movimiento mecánico. Se trata de una rama de la mecánica que estudia el comportamiento del aire y su uso.
+La neumática se aplica en diversos ámbitos, como la humanización de fábricas, el accionamiento de maquinaria y el funcionamiento de válvulas.
+Cómo funciona 
+el aire comprimido es aire normal que se introduce en un recipiente a presión.
+La energía acumulada en el aire comprimido se convierte en energía útil.
+El aire comprimido se utiliza para crear movimiento en mecánico y potencia.
+
+¿Cuáles son las aplicaciones de la neumática?
+Aplicaciones
+Aplicaciones de la neumática en la industria 
+Aquí un ambiento de válvulas para aire, agua o productos químicos.
+Accionamiento de puertas pesadas o calientes.
+Descarga de depósitos en la construcción, fabricación de acero, minería e industrias químicas.
+Apisonamiento en la colocación de hormigón.
+Pintura por pulverización.
+Sugestión y movimiento de la industria maderera.
+Sujeción para encolar, pegar en caliente o soldar plásticos.
+Máquinas de soldadura eléctrica por puntos.
+Máquinas de embotellado y envasado.
+Manipuladores neumáticos.
+
+¿Qué es electroneumática?
+Definición de electroneumática:
+la electroneumática es una rama de la ingeniería que combina conceptos de electricidad y neumática para controlar y automatizar sistemas y procesos industriales.
+La electroneumática funciona utilizando dispositivos electrónicos para controlar el flujo de aire comprimido en sistemas neumáticos. Para ello, se utilizan sensores, relés, válvula solenoides y controladores lógicos programables (PLC)
+Que utiliza señales eléctricas para controlar dispositivos neumáticos, cómo cilindros y válvulas, en aplicaciones industriales y de automatización. Esto se logra mediante el uso de dispositivos como relés, válvula solenoides y sensores para controlar el flujo de aire comprimido en sistemas neumáticos.
+
+¿Qué es el aire?
+El aire
+el aire es una disolución de gases contenida en la atmósfera de la Tierra.
+El aire es transparente (en la mayoría de los casos), tiene constitución variada y permeable, es poco denso y pone relativamente poca resistencia a los cuerpos que se desplazan a través de él.
+
+¿Cómo se mide el aire?
+La medición del aire:
+la presión del aire comprimido se mide típicamente en unidades como PSI (libras por pulgada cuadrada), bar (unidad de presión atmosférica) o kPa (kilopascales). Se utiliza un manómetro para medir y mostrar la presión del aire en el tanque del compresor y en la línea de suministro.
+El aire está constituido principalmente por 78% de nitrógeno (N2), 21% de oxígeno (O2) Y 1% de los elementos y compuestos, qué mayormente son dióxido de carbono (CO2). 
+
+¿Cuáles son las propiedades físicas del aire?
+Propiedades Físicas
+No tiene un volumen definido, por lo que ocupa todo el volumen del recipiente que lo contiene o del lugar donde está presente.
+Es sensible a la temperatura se expande cuando aumenta la temperatura y se contrae cuando disminuye la temperatura.
+Tiene baja densidad, por lo que puede ser atravesado por diversos materiales.
+Es incoloro, inodoro e insípido, salvo que esté contaminado con sustancias que cambien estas propiedades.
+Su densidad varía con la altura: en las altas capas de la atmósfera el aire es menos denso
+
+¿Cuáles son las ventajas y desventajas del uso del aire?
+Ventajas del uso del Aire
+El aire puede obtenerse fácilmente por su abundancia en la Tierra.
+no es explosivo, por lo tanto, no representa riesgos para los usuarios.
+Los elementos que conforman un circuito neumático pueden trabajar a altas velocidades y se pueden regular.
+La calidad de producción en las empresas automatizadas es elevada.
+El trabajo con aire no daña los componentes del circuito.
+La variación de la temperatura no representa un problema significativo.
+Es una energía limpia y rentable.
+Desventajas del uso del aire
+Si el circuito de trabajo es muy largo, se pueden producir pérdidas de cargas considerables.
+Para recuperar el aire previamente utilizado, es necesario realizar instalaciones especiales.
+Las presiones a las que habitualmente no permiten obtener grandes fuerzas y cargas.
+El ruido al descomprimir el aire puede generar sordera, por lo general se usó de elementos especiales como silenciadores neumáticos para evitar este problema de los trabajadores del área en general.
+
+¿Cuáles son las partes principales de un circuito neumático?
+Partes principales de un circuito neumático
+él compresor
+unidad de mantenimiento
+los elementos de control (válvulas)
+los actuadores
+las tuberías
+
+¿Qué es el compresor?
+Compresor
+Un compresor es un dispositivo mecánico que se utiliza para aumentar la presión de un gas o aire mediante la reducción de su volumen. Esto se logra al comprimir el gas o aire en un espacio más pequeño, lo que aumenta su densidad y por lo tanto su presión.
+
+¿Cuál es la aplicación de los compresores?
+Aplicación de los compresores:
+los compresores se utilizan en una amplia variedad de aplicaciones desde sistemas de aire acondicionado y refrigerado hasta herramientas neumáticas, sistemas de propulsión y procesos industriales.
+Tipos de compresores:
+Compresor de aire de pistón, compresor de aire de tornillo, compresor de aire de scroll, compresor de aire de tipo paletas y compresor de aire de émbolos rotativos.
+
+¿Qué es el compresor de aire de pistón?
+Compresor de aire de pistón:
+Un compresor de pistón es un tipo de compresor que utiliza pistones para comprimir aire u otro gas dentro de un espacio cerrado. Funciona mediante un proceso de compresión en el que un pistón se mueve hacia delante y hacia atrás dentro de un cilindro, reduciendo el volumen del gas y aumentando su presión.
+Función del pistón:
+el pistón En un compresor tiene la función principal de comprimir el aire en el sistema, cuando el pistón se mueve dentro del cilindro del compresor, crea presión sobre el aire, lo que lo comprime y aumenta su temperatura y presión.
+En resumen, el pistón es responsable de crear la presión necesaria para el ciclo del aire del compresor. 
+
+¿Qué es el compresor de aire de tornillo?
+Compresor de aire de tornillo:
+Un compresor de aire de tornillo es un tipo de compresor que utiliza 2 tornillos helicoidales intercalados para comprimir el aire. Estos tornillos giran en direcciones opuestas dentro de una cámara para atrapar el aire y comprimirlo gradualmente a medida que avanza a lo largo del dispositivo.
+Cuando los tornillos giran, el aire es aspirado por el extremo de entrada del compresor y se comprime a medida que se desplaza a lo largo del espacio entre los tornillos. Finalmente, el aire comprimido es liberado a través del extremo de salida del compresor a una presión mucho más alta que la presión atmosférica original.
+
+¿Qué es el compresor de aire de scroll?
+Compresor de aire de scroll:
+Un compresor de aire tipo scroll es un tipo de compresor de desplazamiento positivo utilizado en sistemas de aire, vas a utilizado en aire acondicionado y refrigeración. Este tipo de compresor utiliza 2 espirales, uno fijo y otro orbitando, para comprimir el aire ó gas refrigerante.
+La espiral fija está montada en posición estacionaria, mientras que la espiral orbita que gira excéntricamente dentro de la espiral fija, creando una serie de cámaras de compresión entre las espirales. A medida que la espiral orbitante gira, el espacio entre las espirales se reduce gradualmente, comprimiendo el aire o refrigerante atrapado en estas cámaras.
+
+¿Qué es el compresor de aire de tipo paletas?
+Compresor de aire tipo paletas:
+Un compresor de aire tipo paletas es un tipo de compresor de desplazamiento positivo que utiliza un rotor con varias paletas para comprimir el aire. Este tipo de compresor consta de un rotor principal con una serie de ranuras radiales en las que se desplazan las paletas. Las paletas pueden ser radiales o inclinadas.
+Los compresores de aire tipo paletas son conocidos por su funcionamiento suave y silencioso, así como su capacidad para proporcionar un flujo de aire constante y sin pulsaciones.
+Son comúnmente utilizados en aplicaciones donde se requiere un suministro de aire limpio y sin aceite, así como en aplicaciones industriales y comerciales donde se necesita aire comprimido para herramientas y maquinaria.
+
+¿Qué es el compresor de aire de émbolos rotativos?
+Compresor de aire de émbolos rotativos:
+El término compresor de aire de émbolos rotativos se refiere a un tipo específico de compresor que combina características de los compresores de émbolo y los compresores rotativos
+
+¿Cuáles son las partes de un compresor?
+Partes principales del compresor:
+Motor eléctrico, presostato, válvula antirretorno, depósito, manómetro, purga automática, válvula de seguridad secador de aire refrigerado
+
+¿Qué es el motor eléctrico?
+Motor eléctrico
+Función del motor eléctrico: el motor en un compresor tiene la función principal de proporcionar la energía necesaria para accionar el mecanismo de compresión. En un compresor de pistón por ejemplo, el motor es él encargado de impulsar el movimiento del pistón hacia arriba y hacia abajo dentro del cilindro, comprimiendo el aire o gas.
+
+¿Qué es el presostato?
+Presostato
+Función del presostato: el presostato en un compresor es un componente crucial que controla y regula la presión del aire dentro del sistema. Su función principal es monitorear la presión del aire en el tanque de compresor y activa o desactiva el motor del compresor según los niveles de presión predefinidos. Cuando la presión del aire alcanza un cierto nivel máximo, el presostato desconecta el motor del compresor para evitar que la presión aumente demasiado, lo que podrá dañar el equipo o causar un mal funcionamiento. Del mismo modo, cuando la presión del aire cae por debajo de un nivel mínimo, el presostato vuelve a encender el motor para comenzar a comprimir más aire y mantener la presión dentro de los parámetros deseables.
+
+¿Qué es la válvula antirretorno?
+Válvula antirretorno:
+cuando el compresor está en funcionamiento, comprime el aire y le envía a través del sistema de tuberías hacia el tanque de almacenamiento o hacia las herramientas neumáticas. La válvula antirretorno se coloca estratégicamente en el sistema para permitir que el aire fluya en dirección deseada, pero bloquea automáticamente el flujo en la dirección opuesta.
+
+¿Qué es el depósito?
+Depósito:
+Almacenamiento de aire comprimido: el tanque actúa como un depósito para almacenar el aire comprimido generado por el compresor. Esto permite que el compresor trabaje de manera intermitente, produciendo aire comprimido durante los períodos de baja demanda y almacena en el tanque para su uso cuando se requiere un flujo de aire constante.
+Reducción de la carga del motor: el tanque ayuda a reducir la carga del motor al almacenar el aire comprimido. Esto permite que el motor del compresor funcione de manera más eficiente al evitar arranques y paradas frecuentes, lo que podría aumentar el desgaste y consumo de energía.
+Separación de condensados: el tanque permite que los condensados (agua y aceite) se separen del aire comprimido, ya que tienen a acumularse en el fondo del tanque. Muchos tanques están equipados con válvulas de purga para drenar estos condensados y mantener el aire comprimido limpio y seco.
+
+¿Qué es el manómetro?
+Manómetro:
+El manómetro en una compresora de aire tiene la función principal de medir y mostrar la presión del aire comprimido dentro del tanque y/o en la línea de suministro. Algunas de las funciones específicas del manómetro son:
+Monitorización de la presión del tanque: El manómetro permite al operador de la compresión a verificar la presión del aire almacenado en el tanque. Esto es crucial para asegurarse de que la presión se mantenga dentro de los límites seguros de operación y para mantener cuándo es necesario volver a encender el compresor para rellenar el tanque.
+Ajuste de presión de salida: en compresoras con reguladores de presión, el manómetro también ayuda a ajustar la presión de salida del aire comprimido. Esto es importante para adaptar la presión a las necesidades específicas de las herramientas o equipos neumáticos que se estén utilizando.
+Diagnóstico de problemas: los cambios inesperados en la presión del manómetro pueden indicar problemas con el compresor, cómo fugas en la línea de aire, problemas en las válvulas o en el sistema de compresión. Al monitorear regularmente el manómetro, los operadores pueden identificar y abordar estos problemas antes de que se conviertan en mayores.
+
+¿Qué es la purga automática?
+Purga automática:
+La purga automática en un compresor es un mecanismo diseñado para eliminar automáticamente los condensados acumulados en el tanque de almacenamiento de aire comprimido. Cuando el aire se comprime, que tiende a contener vapor de agua que se condense y se acumula en el fondo del tanque, junto con otros contaminantes como aceite y partículas sólidas.
+La purga automática es importante porque los condensados pueden causar problemas como la corrosión en el estanque y en las tuberías, contaminadas del aire comprimido y mal funcionamiento de herramientas y equipos neumáticos.
+La purga automática generalmente consta de una válvula de drenaje que se abre periódicamente para permitir que los condensados se eliminen del tanque. Estaba el bula puede funcionar mediante un temporizador, un sensor de nivel de condensado o un controlador de presión, dependiendo del diseño del compresor.
+
+¿Qué es la válvula de seguridad?
+8-Válvula de seguridad:
+La válvula de seguridad en un compresor tiene una función crucial para garantizar la seguridad del equipo y del operador. Su propósito principal es proteger el sistema contra sobrepresiones que pueden ser peligrosas.
+Protección contra sobrepresión: la válvula de seguridad se activa automáticamente cuando la presión dentro del compresor excede un nivel seguro preestablecido.
+
+¿Qué es el secador de aire refrigerado?
+Secador de aire refrigerado:
+El secador de aire en un compresor tiene la función principal de eliminar la humedad del aire comprimido. Cuando el aire se comprime, su temperatura aumenta y el vapor de agua contenido en el aire se condensa en forma de agua líquida. Esta humedad puede ser prejudicial para las herramientas neumáticas, los equipos y las aplicaciones que utilizan aire comprimido, ya que puede provocar corrosión, obstrucciones y daños en los componentes.
+
+¿Qué son las medidas de presión?
+Medidas de presión:
+Si necesitas convertir presión bar a PSI, basta con multiplicar la presión en bar por 14.5. Así obtendremos la presión en PSI. Por ejemplo: 2 bar de presión equivaldrían a 29 PSI de presión, por lo tanto si nos preguntamos cuánto es 1 bar depresión la respuesta es 14.5 PSI.
+
+¿Qué son las válvulas?
+Válvulas:
+Los circuitos neumáticos están constituidos por los actuadores qué efectúan el trabajo y por aquellos elementos de señalización y demando que cogobiernan el paso del aire comprimido, y por lo tanto la maniobra de aquellos denominados de una manera generica válvulas.
+Una válvula está conformada por: posiciones, vías y líneas de válvulas.
+
+¿Qué son las posiciones de las válvulas?
+Posiciones de las válvulas:
+Cada posición que puede adoptar una válvula distribuidora se representa por medio de un cuadrado.
+El número de cuadrados y posiciones indica el número de posibles posiciones de la válvula distribuidora.
+El funcionamiento de cada posición se representa esquemáticamente el interior de cada casilla.
+
+¿Qué son las vías?
+¿Qué son las vías?:
+las vías de una válvula neumáticas son los oficios que controla la válvula excepto de pilotaje. Se pueden identificar fácilmente ubicando los puertos de conexión de una válvula en su cuerpo.
+Las válvulas neumáticas pueden tener 2,3,4 y 5 o más vías. El número de vías y estados de una válvula se utilizan para designarla.
+
+¿Qué son las líneas de una válvula?
+Líneas de una válvula:
+las líneas representan los conductos internos de la válvula. Las flechas, el sentido exclusivo o prioritario de circulación del flujo.
+Las posiciones de cierre dentro de las casillas se representan mediante líneas transversales.
+
+Identificación de las líneas:
+las Conexiones externas se identifican por medio de letras mayúsculas o números.
+Tuberías o conductos de trabajo, es decir las uniones con los actuadores: A, B,……. o bien 2,4,6.
+Conexión con la alimentación del aire comprimido: P ó 1.
+Salida de escape R,S,T o 3,5,7.
+
+¿Qué es la unidad de mantenimiento?
+Unidad de mantenimiento 
+Unidad de mantenimiento neumática es un dispositivo que filtra, regula y lubrica el aire comprimido. También se le conoce como unidad FRL, que son las siglas de los elementos que lo componen: filtro, regulador y lubricador.
+Componentes
+Filtro: elimina impurezas como polvo, óxido y agua.
+Regulador: mantiene la presión del aire constante.
+Lubricador: aceita los componentes neumáticos para reducir la fricción.
+Beneficios
+mejora la calidad del aire
+previene el desgaste por fricción y oxidación
+minimiza los costos de mantenimiento
+aumentan la vida útil de los componentes neumáticos
+incrementa la seguridad de los procesos
+
+¿Cómo funciona el filtro de la unidad de mantenimiento?
+La función de los filtros es, como su nombre lo indica, filtrar el aire para mantenerlo libre de impurezas, atrapando partículas contaminantes como el agua, el polvo o el aceite.
+Este es el primer elemento de las unidades de mantenimiento, y se usa en casi todos los sistemas que involucran aire comprimido para evitar el desgaste.
+Funcionamiento
+en primer lugar, el aire comprimido ingresa al cuerpo del filtro a través de las aletas deflectoras y entra en rotación dentro del vaso.
+El aire de rotación permite que las moléculas más pesadas se adhieran a las paredes del recipiente, formando así un condensado qué se precipita el fondo de este.
+
+¿Cómo funciona el regulador de presión de la unidad de mantenimiento?
+Depresión es una unidad de mantenimiento neumática ajusta la presión del aire comprimido para que los equipos funcionen correctamente.
+El regulador de presión mantiene la presión de salida constante, aunque la presión de entrada varíe.
+La válvula interna del regulador se adapta a los cambios en la demanda de flujo.
+El regulador permite que pase más o menos aire agua abajo, según sea necesario para mantener la presión establecida.
+Medidas de presión
+un ejemplo de regulador de aire con unidad lubricante es aquel que tiene una presión de trabajo máxima de 10kg/cm2 (150 PSI), libras por pulgada cuadrada.
+
+¿Qué es el lubricador?
+Lubricador
+La lubricación constante en una operación de mantenimiento que produce la fricción y el desgaste de los equipos y máquinas industriales. Normalmente, se aplica la lubricación industrial en superficies que tienen un movimiento habitual.
+
+¿Cómo funciona el lubricador?
+Como funciona:
+El aire fluye a través del lubricador.
+Se genera una diferencia de presión entre la línea de aire y el interior del depósito.
+El aceite se eleva desde el fondo del vaso hasta el domo dosificador.
+El aceite se atomiza y se mezcla con el aire.
+La neblina de aceite y aire se transporta por la línea de sistema a la herramienta neumática.

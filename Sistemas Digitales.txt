@@ -1,0 +1,1351 @@
+Sistemas Digitales
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca del concepto de electrónica analógica, digital, técnica y tecnología, tabla del código binario, suma, resta, multiplicación y división en número binario, diodos leds, concepto de código ASCII, compuertas lógicas, compuerta AND, OR, NOT, NAND, NORD, XOR, tablas de verdad, algebra de Boole, operaciones y expresiones booleanas, las 12 leyes distributivas de Boole, simplificación mediante el álgebra de Boole, minterminos y maxterminos, mapas de Karnaugh de 2, 3 y 4 variables.
+
+¿Cuál es el objetivo de la materia?
+Objetivo de la materia.
+Construye circuitos combinacionales y secuenciales digitales con circuitos integrados electrónicos, para solucionar necesidades de control en los dispositivos eléctricos.
+UNIDAD I
+Competencia particular 1.
+Elabora códigos numéricos binarios con circuitos electrónicos digitales para la comunicación de datos aplicando conocimiento de sistemas numéricos y códigos.
+RAP 1: Relaciona las propiedades de los sistemas binarios y los sistemas de numeración con la formación de códigos binarios para la comunicación de datos.
+RAP 2: Utiliza circuitos electrónicos para visualizar en forma de luz. La comunicación de datos binarios y su correspondencia con códigos alfanuméricos.
+Competencia particular 2
+Ensambla arreglos combinacionales con circuitos integrados electrónicos para controlar salidas digitales de acuerdo con unas condiciones predeterminadas.
+RAP 1: Relaciona las propiedades de las compuertas digitales con los circuitos eléctricos para simplificar y elaborar circuitos con compuertas electrónicas que solucionen necesidades de control de dispositivos eléctricos.
+RAP 2:
+Ensamble circuitos digitales electrónicos simplificados que controlen dispositivos electrónicos de acuerdo con combinaciones específicas de los dispositivos de entradas al circuito.
+
+¿Qué es electrónica analógica?
+La electrónica analógica es la rama de la electrónica que estudia sistemas que trabajan con señales eléctricas de tipo continuo, es decir, aquellas que pueden tomar un número infinito de valores dentro de un rango. Estas señales varían de forma continua en el tiempo y se representan mediante magnitudes físicas como la tensión (voltaje) y la corriente eléctrica.
+Esta disciplina se encarga del análisis y diseño de circuitos electrónicos que utilizan componentes como resistencias, condensadores, inductores, diodos y transistores, los cuales permiten amplificar, atenuar, filtrar o modificar señales eléctricas. Además, estudia el comportamiento de estos circuitos en diferentes condiciones, considerando aspectos como la frecuencia, la fase y la respuesta temporal.
+Dentro de la electrónica analógica también se incluyen sistemas que manipulan señales relacionadas con ondas o vibraciones, lo que permite su aplicación en campos como el audio, la radiofrecuencia y los instrumentos de medición.
+
+¿Qué es electrónica digital?
+La electrónica digital es una rama de la electrónica que se enfoca en el procesamiento de señales y datos utilizando señales discretas, generalmente representadas como combinaciones de ceros y unos (bits). Es especialmente adecuada para el procesamiento, almacenamiento y transmisión de información de manera precisa y confiable.
+La electrónica digital se basa en varios elementos básicos que son fundamentalmente para el procesamiento de información en formato digital, como lo son: Bits, compuertas lógicas, circuitos combinacionales, circuitos secuenciales, Flip-Flops, Multiplexores y Diplexores, Decodificadores y codificadores, contadores etc.
+
+¿Cuál es la diferencia entre técnica y tecnología?
+Una técnica es un conjunto de procedimientos, acciones, métodos y normas utilizados por los seres humanos para realizar una tarea determinada. La técnica es el cúmulo de paso que hay que ejecutar para alcanzar un fin específico. Se trata de un procedimiento o protocolo cuyo fin es obtener un resultado concreto. Un ejemplo de técnica puede ser ser el proceso de siembra y cosecha del maíz que incluye procedimientos como el arado, preparación del suelo, el riego, la fumigación y la recolección.
+Por el contrario, una tecnología es un conjunto de herramientas, medios y recursos desarrollados por los seres humanos para realizar determinadas tareas. La tecnología es el cúmulo de herramientas e instrumentos que se necesitan para hacer una actividad. Ejemplos de tecnología son los dispositivos utilizados actualmente para la comunicación humana a distancia, tales como los celulares, los sistemas satelitales e Internet.
+
+¿Cuál es la tabla de código binario?
+Código Binario
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+| 2˄8 | 2˄7 | 2˄6 | 2˄5 | 2˄4 | 2˄3 | 2˄2 | 2˄1 | 2˄0 |
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+| 256 | 128 | 64  | 32  | 16  | 8   | 4   | 2   | 1   |
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+
+
++----------------+----------------+
+| Numero Decimal | Numero Binario |
++----------------+----------------+
+| 0              | 0000           |
++----------------+----------------+
+| 1              | 0001           |
++----------------+----------------+
+| 2              | 0010           |
++----------------+----------------+
+| 3              | 0011           |
++----------------+----------------+
+| 4              | 0100           |
++----------------+----------------+
+| 5              | 0101           |
++----------------+----------------+
+| 6              | 0110           |
++----------------+----------------+
+| 7              | 0111           |
++----------------+----------------+
+| 8              | 1000           |
++----------------+----------------+
+| 9              | 1001           |
++----------------+----------------+
+
+
+¿Cómo se hace una suma en Número Binario?
+Operaciones Aritméticas con Sistema Binario: Suma
+La Unidad Aritmético Lógica, en la CPU del procesador es capaz de realizar operaciones aritméticas, con datos numéricos expresados en el sistema binario. Naturalmente, esas operaciones incluyen la adición, la sustracción, el producto y la división. Las operaciones se hacen del mismo modo que en el sistema decimal pero debido a la sencillez del sistema de numeración, pueden hacerse algunas simplificaciones, que faciliten mucho la realización de las operaciones.
+Para aprender a sumar, con cinco o seis años de edad, tuviste que memorizar las 100 combinaciones posibles que se pueden dar al sumar dos dígitos decimales. La tabla de sumar, en binario, es mucho más sencilla que en decimal. Sólo hay que recordar cuatro combinaciones posibles.
+Las sumas 0+0 y 1+0 son evidentes:
+0+0=0
+0+1=1
+1+0=1
+Pero la suma de 1+1, que sabemos es 2 en el sistema decimal, debe escribirse en binario con dos cifras (10) y por tanto 1+1 es 0 y se arrastra una unidad que se suma a la posición siguiente a la izquierda.
+Es tan sencilla como sumar en decimal, aplicando la tabla que se encuentra encima. Pero la suma de 1+1 que sabemos que es 2 en el sistema decimal, debe escribirse en binario con dos cifras (10) y. por tanto 1+1 es 0 y si arrastra (llevada, “carry” en inglés) una unidad, que se suma a la posición siguiente a la izquierda, se conoce como bit de acarreo.
+En el caso de la suma en binario puro con signo en complemento a 2 consiste en sumar las secuencias binarias según la regla del binario puro, despreciando el acarreo final y teniendo en cuenta que habrá desbordes, si los dos últimos acarreos son distintos
+
+¿Cómo se hace una resta en número binario?
+Operaciones aritméticas con sistema binario: Resta
+Sustracción en binario. 
+La técnica de la resta en binario es, nuevamente, igual que la misma operación en el sistema decimal. Pero conviene repasar la operación de restar en decimal para comprender la operación binaria, que es más sencilla.
+Los términos que intervienen en la resta se llaman Minuendo, sustraendo y diferencia.
+Las restas 0-0, 1-0 y 1-1 son evidentes
+0-0=0
+1-0=1
+1-1=0
+0-1= no cabe o se pide prestado al próximo
+La resta 0-1 se resuelve igual que en el sistema decimal, tomando una unidad prestada de la posición siguiente: 10-1, es decir 2-1=1. Esa Unidad prestada debe de volverse sumándola, a la posición siguiente.
+
+¿Cómo se hace una multiplicación en número binario?
+Operaciones Aritméticas con sistema binario: Multiplicación. 
+Multiplicación Binaria.
+La multiplicación en binario es más fácil que en cualquier otro sistema de numeración. Como los factores de la multiplicación sólo pueden ser CEROS o UNOS, el producto sólo puede ser CERO o UNO. En otras palabras, las formas de multiplicar del cero y del uno son muy fáciles de aprender.
+0x0=0
+0x1=0
+1x0=0
+1x1=1
+En un ordenador, sin embargo. La operación de multiplicar se realiza mediante sumas repetidas. Eso crea algunos problemas en la programación porque cada suma de dos UNOS origina un arrastre, que se resuelven contando el número de UNOS y de arrastres en cada columna. Si el último número de UNOS es par. La suma es un cero y si es impar, un UNO. Luego, para determinar los arrastres a la posición superior se cuentan las parejas de UNOS.
+Se aplica lo que dice en la regla todo número multiplicado por 0 es 0 y todo número multiplicado por 1 es igual a el mismo número.
+
+¿Cómo se hace una división en número binario?
+Operaciones Aritméticas con sistemas binario: División.
+Cómo dividir con números binarios.
+Los problemas de división binaria se pueden resolver con el método de división larga, que es muy útil para enseñar el proceso tú mismo o mediante un programa informático sencillo. Por otra parte, el método de complemento (con el que se resta repetidamente) proporciona un enfoque con el que podrías no estar muy familiarizado, aunque no se utiliza comúnmente en programación.
+Usaremos el siguiente ejemplo: 10101/11. Escríbelo cómo un problema de división larga, con el número “10101” como dividendo y el “11” como divisor. Deja espacio encima para escribir el cociente y debajo para escribir los cálculos. Esto funciona igual que un problema de división decimal larga, pero en realidad es mucha más sencillo en binario. No podrás dividir en número por el divisor (0), o el divisor podrá encontrarse dentro solo una vez (1): Si “11>1” entonces “11” no puede encontrarse dentro de “1”. Escribe “0” como el primer dígito del cociente (encima del primer dígito del dividendo).
+
+Agrega al siguiente dígito y repite hasta que obtengas “1”.
+Estos son los pasos para nuestro ejemplo: Baja el siguiente dígito del dividendo si “11>10”, escribe 0 en el cociente.
+Baja el siguiente dígito. Si “11<101”, escribe “1” en el cociente.
+Encuentra el restante. 
+Al igual que con la división decimal larga, multiplicamos el dígito que acabamos de encontrar (1) con el divisor (11) y escribimos el resultado debajo de nuestro dividendo en línea con el dígito que acabamos de calcular. En binario podemos tomar un atajo, ya que si multiplicas “1” por el divisor siempre será igual al divisor: Escribe el divisor debajo del dividendo. En este paso, escribimos el número “11” debajo de los tres primeros dígitos (101) del dividendo.
+Calcular “101-11” para obtener el restante, o sea “10”. 
+Repite hasta que termines el problema
+Baja el siguiente dígito del divisor al restante para que obtengas “100”. Debido a que “11<100”, escribe “1” como el siguiente dígito del cociente. Continúa el problema con el método anterior: Escribe “11” debajo del “100” y resta para obtener “1”.
+Baja el último dígito del dividendo para obtener “11”. 
+Si “11=11”, escribe “1” como último dígito del cociente (es decir, la respuesta)
+No debe existir restante al completar el problema. La respuesta es “00111” o simplemente “111”, el resultado en decimal es 7.
+
+
+
+
+¿Qué son los diodos LED?
+Los diodos LED.
+Los diodos emisores de luz visible son utilizados en grandes cantidades como indicadores piloto, dispositivos de presentación numérica y dispositivos de presentación de barras, tanto para aplicaciones domésticas como para equipos industriales, esto es debido a sus grandes ventajas que son: peso y espacio y espacio insignificantes, pero moderado, y en cierta medida una pequeña inercia, que permite visualizar no solamente dos estados lógicos sino también fenómenos cuyas características varían progresivamente.
+Sus siglas provienen del inglés (Light Emitting Diode): LED
+Se pueden clasificar en tamaño, potencia, material semiconductor y demás, en este caso nosotros consideramos la clasificación por el material semiconductor.
+Arseniuro de Galio (GaAs):Luz infrarroja.
+Fosfuro de Arseniuro de Galio (GaAsP): Luz Roja infrarroja, Rojo y Naranja.
+Fosfuro de Arseniuro de Aluminio y Galio (AlGaAsP): Rojo, naranja y Amarillo de Alto Brillo
+Fosfuro de Galio (GaP): Rojo, Amarillo y Verde.
+Fosfuro de Aluminio y Galio (AlGaP): Verde 
+Nitruro de Galio (GaN): Verde y Verde Esmeralda.
+Nitruro de Galio Indio: Cerca al Ultravioleta, Verde azulado y Azulado.
+Carburo de Silicio: Azul
+Seleniuro de Zinc: Azul
+Nitruro de Aluminio y Galio: Ultravioleta.
+Un led muy utilizado es el Diodod LED RGB o multicolor
+Red: Rojo
+Green: Verde
+Blue: Azul
+Podríamos poner varios LEDS de diferentes colores, pero lo más sencillo sería recurrir a un diodo RGB. Este tipo de diodos tienen en un mismo encapsulado un LED de cada uno de los colores básicos, rojo, verde y azul (RED, Green, Blue), de ahí su nombre y común.
+A continuación se puede ver una tabla resumen de los voltajes y corrientes de trabajo de leds, según sus colores:
++----------+----------------+----------------+
+| Color    | Voltaje (Volt) | Corriente (mA) |
++----------+----------------+----------------+
+| Rojo     | 1.6 - 2.0      | 20             |
++----------+----------------+----------------+
+| Marrón   | 2.0 - 2.1      | 20             |
++----------+----------------+----------------+
+| Amarillo | 2.1 - 2.2      | 20             |
++----------+----------------+----------------+
+| Verde    | 1.9 - 4.0      | 20             |
++----------+----------------+----------------+
+| Azul     | 2.5 - 3.7      | 20             |
++----------+----------------+----------------+
+| Blanco   | 3.2 - 3.6      | 20             |
++----------+----------------+----------------+
+
+
+
+
+¿Qué es el código ASCII?
+Código de ASCII
+Historia del Código ASCII
+El código ASCII (siglas en inglés para American Standard Code For Information Interchange, es decir, Código Americano Estadounidense Estándar para el Intercambio de Información) (Se pronuncia Aski).
+Fue creado en 1963 por el comité Estadounidense de Estándares o “ASA”, este organismo cambió su nombre en 1969 por “Instituto Estadounidense de Estándares Nacionales” o “ANSI” como se le conoce desde entonces.
+Este código nació a partir de reordenar y expandir el conjunto de símbolos y caracteres ya utilizados por ese entonces en telegrafía por la Compañía Bell.
+En un primer momento solo incluía las letras mayúsculas, pero en 1967 se agregaron las letras minúsculas y algunos caracteres de control, formando así lo que se conoce como US-ASCII, es decir los códigos de 0 al 127.
+Así con este conjunto de solo 128 caracteres fue publicado en 1967 como estándar, conteniendo todo lo necesario para escribir en idioma inglés.
+En 1981, la empresa IBM desarrolló una extensión de 8 bits del código ASCII, llamada “página de código 937”, en esta versión se reemplazaron algunos caracteres de control obsoletos, por caracteres gráficos. Además, se incorporaron 128 caracteres nuevos, con símbolos, signos, gráficos adicionales y letras latinas, necesarias para las escrituras de textos en otros idiomas, como, por ejemplo el español. Así fue como se agregaron los caracteres que van del ASCII 128 al 255.
+IBM incluyó soporte a esta página de código en el hardware de su modelo 5150, conocido como “IBM-PC” considerada la primera computadora personal.
+El sistema operativo de este modelo, el “MS-DOS” también utilizaban el código ASCII extendido.
+
+¿Para que servía el código ASCII?.
+Muchos de los caracteres de control ASCII servían para marcar paquetes de datos o para controlar protocolos de transmisión de datos. También idearon los caracteres de separación para su uso en sistemas de cintas magnéticas. En la actualidad efecto sobre cómo se procesa el texto, más otros caracteres imprimibles que les siguen en la numeración. En total, 127 más el carácter espacio.
+
+
+
+¿En donde se utiliza el Código ASCII?
+El código ASCII es utilizado por multitud de sistemas informáticos actuales para representar textos para el control y gestión de dispositivos que hacen que hacen uso del texto. Por ejemplo, el teclado.
+Casi todos los sistemas informáticos de la actualidad utilizan el código ASCII para representar caracteres y texto.
+Para poder pasar la palabra HOLA en mayúscula. 
+Buscamos la palabra H en la tabla y la encontramos en el número 72 en mayúscula.
+1.- Anotamos el código 0100 completando a cuatro dígitos por eso, se agrega un cero de izquierda a derecha.
+2.- Se anota el código 1000
+Nos queda de la siguiente manera 01001000: H en binario en mayúscula
+1.- Anotamos el código complementándolos a 4 dígitos de izquierda a derecha 0100
+2.- Anotamos el código 1111
+3.- Nos queda la letra 0 mayúscula de la siguiente manera en binario 01001111
+1.- Anotamos el código agregando un cero para a completar 4 dígitos de izquierda derecha. 0100
+2.- Anotamos el código.1100
+3.- La letra L nos queda de la siguiente manera en binario 01001100
+1.-Anotamos el código agregando un cero para completar a 4 dígitos de izquierda a derecha 0100
+2.- Anotamos el código 0001
+3.- La palabra A mayúscula nos queda de la siguiente manera en binario 01000001
+
+La palabra HOLA en binario quedaría de la siguiente manera utilizando la tabla ASCII
+01001000: H
+01001111: O
+01001100: L
+01000001: A
+Otro ejemplo:
+01000101: E
+01010010: R
+01001001: I
+01001011: K
+01000001: A
+00100000: ESPACIO (______)
+01010000: P
+01000101: E
+01010010: R
+01000101: E
+01011010: Z
+00100000: ESPACIO (______)
+01010011: S
+01000001: A
+01001111: G
+01010010: R
+01000101: E
+01010010: R
+01001111: O
+¿Qué es la tabla de código ASCII?
+Tabla de Código ASCII
++-----------+---------+-------------+----------------+
+| Binario   | Decimal | Hexadecimal | Representación |
++-----------+---------+-------------+----------------+
+| 0010 0000 | 32      | 20          | espacio ( )    |
++-----------+---------+-------------+----------------+
+| 0010 0001 | 33      | 21          | !              |
++-----------+---------+-------------+----------------+
+| 0010 0010 | 34      | 22          | “              |
++-----------+---------+-------------+----------------+
+| 0010 0011 | 35      | 23          | #              |
++-----------+---------+-------------+----------------+
+| 0010 0100 | 36      | 24          | $              |
++-----------+---------+-------------+----------------+
+| 0010 0101 | 37      | 25          | %              |
++-----------+---------+-------------+----------------+
+| 0010 0110 | 38      | 26          | &              |
++-----------+---------+-------------+----------------+
+| 0010 0111 | 39      | 27          | ‘              |
++-----------+---------+-------------+----------------+
+| 0010 1000 | 40      | 28          | (              |
++-----------+---------+-------------+----------------+
+| 0010 1001 | 41      | 29          | )              |
++-----------+---------+-------------+----------------+
+| 0010 1010 | 42      | 2A          | *              |
++-----------+---------+-------------+----------------+
+| 0010 1011 | 43      | 2B          | +              |
++-----------+---------+-------------+----------------+
+| 0010 1100 | 44      | 2C          | ,              |
++-----------+---------+-------------+----------------+
+| 0010 1101 | 45      | 2D          | -              |
++-----------+---------+-------------+----------------+
+| 0010 1110 | 46      | 2E          | .              |
++-----------+---------+-------------+----------------+
+| 0010 1111 | 47      | 2F          | /              |
++-----------+---------+-------------+----------------+
+| 0011 0000 | 48      | 30          | 0              |
++-----------+---------+-------------+----------------+
+| 0011 0001 | 49      | 31          | 1              |
++-----------+---------+-------------+----------------+
+| 0011 0010 | 50      | 32          | 2              |
++-----------+---------+-------------+----------------+
+| 0011 0011 | 51      | 33          | 3              |
++-----------+---------+-------------+----------------+
+| 0011 0100 | 52      | 34          | 4              |
++-----------+---------+-------------+----------------+
+| 0011 0101 | 53      | 35          | 5              |
++-----------+---------+-------------+----------------+
+| 0011 0110 | 54      | 36          | 6              |
++-----------+---------+-------------+----------------+
+| 0011 0111 | 55      | 37          | 7              |
++-----------+---------+-------------+----------------+
+| 0011 1000 | 56      | 38          | 8              |
++-----------+---------+-------------+----------------+
+| 0011 1001 | 57      | 39          | 9              |
++-----------+---------+-------------+----------------+
+| 0011 1010 | 58      | 3A          | :              |
++-----------+---------+-------------+----------------+
+| 0011 1011 | 59      | 3B          | ;              |
++-----------+---------+-------------+----------------+
+| 0011 1100 | 60      | 3C          | <              |
++-----------+---------+-------------+----------------+
+| 0011 1101 | 61      | 3D          | =              |
++-----------+---------+-------------+----------------+
+| 0011 1110 | 62      | 3E          | >              |
++-----------+---------+-------------+----------------+
+| 0011 1111 | 63      | 3F          | ?              |
++-----------+---------+-------------+----------------+
+| 0100 0000 | 64      | 40          | @              |
++-----------+---------+-------------+----------------+
+| 0100 0001 | 65      | 41          | A              |
++-----------+---------+-------------+----------------+
+| 0100 0010 | 66      | 42          | B              |
++-----------+---------+-------------+----------------+
+| 0100 0011 | 67      | 43          | C              |
++-----------+---------+-------------+----------------+
+| 0100 0100 | 68      | 44          | D              |
++-----------+---------+-------------+----------------+
+| 0100 0101 | 69      | 45          | E              |
++-----------+---------+-------------+----------------+
+| 0100 0110 | 70      | 46          | F              |
++-----------+---------+-------------+----------------+
+| 0100 0111 | 71      | 47          | G              |
++-----------+---------+-------------+----------------+
+| 0100 1000 | 72      | 48          | H              |
++-----------+---------+-------------+----------------+
+| 0100 1001 | 73      | 49          | I              |
++-----------+---------+-------------+----------------+
+| 0100 1010 | 74      | 4A          | J              |
++-----------+---------+-------------+----------------+
+| 0100 1011 | 75      | 4B          | K              |
++-----------+---------+-------------+----------------+
+| 0100 1100 | 76      | 4C          | L              |
++-----------+---------+-------------+----------------+
+| 0100 1101 | 77      | 4D          | M              |
++-----------+---------+-------------+----------------+
+| 0100 1110 | 78      | 4E          | N              |
++-----------+---------+-------------+----------------+
+| 0100 1111 | 79      | 4F          | O              |
++-----------+---------+-------------+----------------+
+| 0101 0000 | 80      | 50          | P              |
++-----------+---------+-------------+----------------+
+| 0101 0001 | 81      | 51          | Q              |
++-----------+---------+-------------+----------------+
+| 0101 0010 | 82      | 52          | R              |
++-----------+---------+-------------+----------------+
+| 0101 0011 | 83      | 53          | S              |
++-----------+---------+-------------+----------------+
+| 0101 0100 | 84      | 54          | T              |
++-----------+---------+-------------+----------------+
+| 0101 0101 | 85      | 55          | U              |
++-----------+---------+-------------+----------------+
+| 0101 0110 | 86      | 56          | V              |
++-----------+---------+-------------+----------------+
+| 0101 0111 | 87      | 57          | W              |
++-----------+---------+-------------+----------------+
+| 0101 1000 | 88      | 58          | X              |
++-----------+---------+-------------+----------------+
+| 0101 1001 | 89      | 59          | Y              |
++-----------+---------+-------------+----------------+
+| 0101 1010 | 90      | 5A          | Z              |
++-----------+---------+-------------+----------------+
+| 0101 1011 | 91      | 5B          | [              |
++-----------+---------+-------------+----------------+
+| 0101 1100 | 92      | 5C          | \              |
++-----------+---------+-------------+----------------+
+| 0101 1101 | 93      | 5D          | ]              |
++-----------+---------+-------------+----------------+
+| 0101 1110 | 94      | 5E          | ^              |
++-----------+---------+-------------+----------------+
+| 0101 1111 | 95      | 5F          |                |
++-----------+---------+-------------+----------------+
+| 0110 0000 | 96      | 60          | ´              |
++-----------+---------+-------------+----------------+
+| 0110 0001 | 97      | 61          | a              |
++-----------+---------+-------------+----------------+
+| 0110 0010 | 98      | 62          | b              |
++-----------+---------+-------------+----------------+
+| 0110 0011 | 99      | 63          | c              |
++-----------+---------+-------------+----------------+
+| 0110 0100 | 100     | 64          | d              |
++-----------+---------+-------------+----------------+
+| 0110 0101 | 101     | 65          | e              |
++-----------+---------+-------------+----------------+
+| 0110 0110 | 102     | 66          | f              |
++-----------+---------+-------------+----------------+
+| 0110 0111 | 103     | 67          | g              |
++-----------+---------+-------------+----------------+
+| 0110 1000 | 104     | 68          | h              |
++-----------+---------+-------------+----------------+
+| 0110 1001 | 105     | 69          | i              |
++-----------+---------+-------------+----------------+
+| 0110 1010 | 106     | 6A          | j              |
++-----------+---------+-------------+----------------+
+| 0110 1011 | 107     | 6B          | k              |
++-----------+---------+-------------+----------------+
+| 0110 1100 | 108     | 6C          | l              |
++-----------+---------+-------------+----------------+
+| 0110 1101 | 109     | 6D          | m              |
++-----------+---------+-------------+----------------+
+| 0110 1110 | 110     | 6E          | n              |
++-----------+---------+-------------+----------------+
+| 0110 1111 | 111     | 6F          | o              |
++-----------+---------+-------------+----------------+
+| 0111 0000 | 112     | 70          | p              |
++-----------+---------+-------------+----------------+
+| 0111 0001 | 113     | 71          | q              |
++-----------+---------+-------------+----------------+
+| 0111 0010 | 114     | 72          | r              |
++-----------+---------+-------------+----------------+
+| 0111 0011 | 115     | 73          | s              |
++-----------+---------+-------------+----------------+
+| 0111 0100 | 116     | 74          | t              |
++-----------+---------+-------------+----------------+
+| 0111 0101 | 117     | 75          | u              |
++-----------+---------+-------------+----------------+
+| 0111 0110 | 118     | 76          | v              |
++-----------+---------+-------------+----------------+
+| 0111 0111 | 119     | 77          | w              |
++-----------+---------+-------------+----------------+
+| 0111 1000 | 120     | 78          | x              |
++-----------+---------+-------------+----------------+
+| 0111 1001 | 121     | 79          | y              |
++-----------+---------+-------------+----------------+
+| 0111 1010 | 122     | 7A          | z              |
++-----------+---------+-------------+----------------+
+| 0111 1011 | 123     | 7B          | {              |
++-----------+---------+-------------+----------------+
+| 0111 1100 | 124     | 7C          | I              |
++-----------+---------+-------------+----------------+
+| 0111 1101 | 125     | 7D          | }              |
++-----------+---------+-------------+----------------+
+| 0111 1110 | 126     | 7E          |                |
++-----------+---------+-------------+----------------+
+
+
+¿Qué es el indicador numérico de 7 segmentos?
+Indicador Numérico de 7 segmentos Ánodos Común.
+El DISPLAY de 7 segmentos.
+Una de las aplicaciones más populares de los LED’s es la señalización. Quizás la más utilizada sea la de 7 LED’s colocadas en forma de ocho tal y como se indica en la figura 9. Aunque externamente su forma difiere considerablemente de un diodo LED típico, internamente están constituidos por una serie de diodos LED con unas determinadas conexiones internas. En la figura 9 se indica el esquema eléctrico de las conexiones del interior de un indicador luminoso de 7 segmentos.
+Figura 1. DISPLAY de 7 segmentos. A la izquierda aparecen las dos posibles formas de construir el circuito.
+La figura 9 se muestra un indicador de siete segmentos contiene siete LED rectangulares (a-g) en el que cada uno recibe el nombre de segmento porque forma parte del símbolo que está mostrando. Con un indicador de siete segmentos se pueden formar los dígitos del 0 al 9, también las letras a, c, e y f y las letras minúsculas b y d.
+Los entrenadores de microprocesadores usan a menudo indicadores d, siete segmentos para mostrar todos los dígitos del 0 al 9 más a, b, c, d, e y f.
+Polarizando los diferentes diodos, se iluminarán los segmentos correspondientes. De esta manera podemos señalizar todos los números en base 10. Por ejemplo, si queremos representar el número “1” en el display deberemos mandar señal a los diodos b y c y los otros diodos deben tener la tensión cero. El primer dígito representa al diodo a, el segundo al b, el tercero al c, y así sucesivamente. Un cero representa que no polarizamos el diodo, es decir no le aplicamos tensión. Un uno representa que el diodo está polarizado y por lo tanto emite luz. Muchas veces aparece un octavo segmento, entre paréntesis que funciona como punto decimal.
+
+¿Qué son las compuertas lógicas?
+Compuertas lógicas
+Las compuertas lógicas
+Son circuitos electrónicos conformados internamente por transistores que se encuentran con arreglos especiales con los que otorgan señales de voltaje como resultado o una salida de forma booleana, están obtenidos por operaciones lógicas binarias (suma, multiplicación, etc). También niegan, afirman, incluyen o excluyen según sus propiedades lógicas. Estas compuertas se pueden aplicar en otras áreas de la ciencia como mecánica, hidráulica o neumática.
+Existen diferentes tipos de compuertas y algunas de estas son más complejas, con la posibilidad de ser simuladas por compuertas más sencillas. Todas estas tienen tablas de verdad que explican los comportamientos en los resultados que otorga, dependiendo del valor booleano que tenga en cada una de sus entradas.
+Trabajan en dos estados, “1” o “0”, los cuales pueden asignarse a la lógica positiva o lógica negativa. El estado 1 tiene un valor de 5v como máximo y el estado 0 tiene un valor de 0v como mínimo y existiendo un umbral entre estos dos estados donde el resultado puede variar sin saber con exactitud la salida que nos entregara. Las lógicas se explican a continuación:
+La lógica positiva es aquella que con una señal en alto se acciona, representando un 1 binario y con una señal en bajo se desactiva representando un 0 binario.
+La lógica negativa proporciona los resultados inversamente, una señal en alto se representa con un 0 binario y una señal en bajo se representa con un 1 binario.
+A continuación, vamos a analizar las diferentes operaciones lógicas una por una.
+Comenzando por la más simple.
+
+¿Qué es la compuerta lógica AND?
+Compuerta AND.
+Esta compuerta es representada por una multiplicación en el Álgebra de Boole. Indica que es necesario que en todas sus entradas se tenga un estado binario 1 para que la salida otorgue un 1 binario. En caso contrario de que falte alguna de sus entradas con este estado o no tenga ni siquiera una accionada, la salida no podrá cambiar de estado y permanecerá en 0. Esta puede ser simbolizada por dos o más interruptores en serie de los cuales todos deben estar activos para que permita el flujo de la corriente.
+Tabla de verdad, función y símbolo compuerta AND.
+La tabla de verdad se obtiene del código BCD
++---+---+---+
+| A | B | Q |
++---+---+---+
+| 0 | 0 | 0 |
++---+---+---+
+| 0 | 1 | 0 |
++---+---+---+
+| 1 | 0 | 0 |
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+
+Función
+Q = A x B
+En esta compuerta se multiplica sus entradas para poder obtener su resultado de la función
+A x B = 0 x 0 = 0
+0 x 1 = 0
+1 x 0 = 0
+1 x 1 = 1
+
+¿Qué es la compuerta Lógica OR?
+Compuerta OR.
+En el algebra de Boole esta es una suma. Esta compuerta permite que con cualquiera de sus entradas que esté en estado binario 1, su salida pasará a un estado 1 también. No es necesario que todas sus entradas estén accionadas para conseguir un estado 1 a la salida, pero tampoco causa algún inconveniente que todas estén activadas para lograr el estado 1. Para lograr un estado 0 a la salida, todas sus entradas deben estar en el mismo valor 0. Se puede interpretar como dos interruptores en paralelo, que sin importar cual se acciones será posible el paso de la corriente.
+Tabla de verdad, Función y símbolo compuerta OR.
+La tabla de verdad se obtiene del código BCD.
++---+---+---+
+| A | B | Q |
++---+---+---+
+| 0 | 0 | 0 |
++---+---+---+
+| 0 | 1 | 1 |
++---+---+---+
+| 1 | 0 | 1 |
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+
+Función Q = A + B
+En esta compuerta se suman sus entradas para poder obtener su resultado de la función
+A + B = 0 + 0 = 0
+0 + 1 = 1
+1 + 0 = 1
+1 + 1 = 1
+
+¿Qué es la compuerta NOT?
+Compuerta NOT.
+En este caso esta compuerta solo tiene una entrada y una salida y esta actúa como un inversor. Para esta situación en la entrada se colocará un 1 y en la salida se otorgará un 0 y en el caso contrario esta recibirá un 0 y mostrará un 1. Por lo cual todo lo que llegue a su entrada, será inverso en su salida.
+Tabla de verdad, Función y símbolo compuerta NOT
+La tabla de verdad cuenta nada más con dos estados 0 y 1
++---+----+
+| Q | Q’ |
++---+----+
+| 0 | 1  |
++---+----+
+| 1 | 0  |
++---+----+
+
+Función Q = Q’
+En esta compuerta solo tiene una entrada y una salida y esta actúa como un inversor.
+0 = 1
+1 = 0
+
+¿Qué es la compuerta lógica NAND?
+Compuerta NAND
+También denominada AND negada, esta compuerta trabaja al contrario de una AND ya que al no tener entradas en 1 o solamente alguna de ellas, esta concede un 1 en su salida, pero si esta tiene todas sus entradas en 1 la salida se presenta con un 0.
+Tabla de verdad, función y símbolo compuerta nand.
++---+---+---+
+| A | B | Q |
++---+---+---+
+| 0 | 0 | 1 |
++---+---+---+
+| 0 | 1 | 1 |
++---+---+---+
+| 1 | 0 | 1 |
++---+---+---+
+| 1 | 1 | 0 |
++---+---+---+
+
+Función Q = (A x B)’
+En esta compuerta se multiplican sus entradas y el resultado se niega.
+(A x B)’ = 0 x 0 = 0
+Se niega y nos queda = 1
+0 x 1 = 0
+Se niega y nos queda = 1
+1 x 0 = 0
+Se niega y nos queda = 1
+1 x 1 = 1
+Se niega y nos queda = 0
+
+¿Qué es la compuerta lógica NORD?
+Compuerta NORD
+Así como vimos anteriormente, la compuerta OR también tienen su versión inversa. Esta compuerta cuando tienen sus entradas en estado 0 su salida estará en 1, pero si alguna de sus entradas pasa a estado 1 sin importar en qué posición, su salida será un estado 0.
+Tabla de verdad, función y símbolo compuerta NORD.
++---+---+---+
+| A | B | Q |
++---+---+---+
+| 0 | 0 | 1 |
++---+---+---+
+| 0 | 1 | 1 |
++---+---+---+
+| 1 | 0 | 1 |
++---+---+---+
+| 1 | 1 | 0 |
++---+---+---+
+
+Función Q = (A + B)’
+En esta compuerta se suman sus entradas y el resultado se niega.
+(A + B)’ = (0 + 0) = 0
+Se niega y nos queda = 1
+0 + 1 = 1
+Se niega y nos queda = 0
+1 + 0 = 1
+Se niega y nos queda = 0
+1 + 1 = 1
+Se niega y nos queda = 0
+
+
+¿Qué es la compuerta lógica XOR?
+Compuerta XOR
+También llamada OR exclusiva, esta actúa como una suma binaria de un dígito cada uno y el resultado de la suma seria la salida. Otra manera de verlo es que con valores de entrada igual el estado de salida es 0 y con valores de entrada diferente la salida será 1.
+Tabla de verdad, función y símbolo compuerta XOR.
++---+---+---+
+| A | B | Q |
++---+---+---+
+| 0 | 0 | 0 |
++---+---+---+
+| 0 | 1 | 1 |
++---+---+---+
+| 1 | 0 | 1 |
++---+---+---+
+| 1 | 1 | 0 |
++---+---+---+
+
+Función Q = A x B’ + A’ x B
+
+A x B’ = 0 x 1 = 0 Se niega la entrada B nos queda = 1
+A’ x B = 1 x 0 = 0 Se niega la entrada A nos queda = 1
+Ahora se suma los resultados obtenidos de cada operación 0 + 0 = 0
+
+A x B’ = 0 x 0 = 0 Se niega la entrada B nos queda = 0
+A’ x B = 1 x 1 = 1 Se niega la entrada A nos queda = 1
+Ahora se suman los resultados obtenidos de cada operación 1 + 1 = 1
+
+A x B’ = 1 x 1 = 1 Se niega la entrada B nos queda = 1
+A’ x B = 0 x 0 = 0 Se niega la entrada A nos queda = 0
+Ahora se suma los resultados obtenidos de cada operación 1 + 0 = 1
+
+A x B’ = 1 x 0 = 0 Se niega la entrada B nos queda = 0
+A’ x B = 0 x 1 = 0 Se niega la entrada A nos queda = 0
+Ahora se suma los resultados obtenidos de cada operación 0 + 0 = 0
+También lo puedes hacer de esta manera que es más fácil su interpretación.
++---+---+----+----+--------+--------+-----------------+
+| A | B | B’ | A’ | A x B’ | A’ x B | A x B’ + A’ x B |
++---+---+----+----+--------+--------+-----------------+
+| 0 | 0 | 1  | 1  | 0      | 0      | 0               |
++---+---+----+----+--------+--------+-----------------+
+| 0 | 1 | 0  | 1  | 0      | 1      | 1               |
++---+---+----+----+--------+--------+-----------------+
+| 1 | 0 | 1  | 0  | 1      | 0      | 1               |
++---+---+----+----+--------+--------+-----------------+
+| 1 | 1 | 0  | 0  | 0      | 0      | 0               |
++---+---+----+----+--------+--------+-----------------+
+
+
+
+¿Qué son las tablas de verdad?
+Tablas de verdad
+Las tablas de verdad son tablas que muestran el valor de verdad de una proposición compuesta, para cada combinación de verdad que se pueda asignar.
+Se establecen definiciones de los operadores
+Verdad: “V” se expresa con un 1. “Circuito Cerrado”
+Falso: “F” se expresa con 0. “Circuito Abierto”
+Variable: A, B, C pueden ser verdaderas o falsas.
+Negación: “¬” devuelve el valor contradictorio a la proposición.
+Conjunción: “∧” devuelve el valor de verdad cuando ambos son verdaderos.
+Disyunción: “v” será verdadera cuando por lo menos una proposición sea verdadera.
+Condicionante “⇒” cuando la primera proposición sea verdadera y la segunda falsa, será falsa.
+Bicondicionante: “↔” Cuando ambas proposiciones tengan valores diferentes será falso.
+La definición de una tabla de verdad corresponde a funciones concretas. Así como implementaciones en cada tecnología de funciones lógicas en binario como compuertas lógicas o circuitos de conmutación se entenderá como verdad al paso de la corriente.
+Veamos casos con 2 variables:
+Negación lógica: Independientemente del valor de B si A es verdadero, será falso. “¬A”
+Adjunción opuesta: Solo si A es falso y B verdadero será verdadero. “¬A∧B”
+Disyunción opuesta: Si ambos son falsos, serán verdaderos solamente. “¬A∧¬B”
+Contradicción: Todo serán falsos sin importar los valores. “F”
+Tautología (lógica): Todos los resultados serán verdad. “V”
+Disyunción lógica: Si una de las dos variables es verdad será verdad. “AvB”
+Implicación opuesta: Cuando solo A sea falso será falso. “Av¬B”
+Afirmación lógica: Solo si A es verdadera sin importar el valor de B, será verdadera. “A”
+Condicional material: Si A es falso el resultado será verdadero, así mismo si A y B son verdadero. “¬AvB=A⇒B”
+Afirmación lógica: Si B es verdadera será verdadera, sin importar los valores de A. “B”
+Bicondicional: Solo si ambos son verdaderos o si ambos son falsos entonces será verdad. “(A∧B)v(¬A∧¬B)=A↔B”
+Conjunción lógica: Solo si ambos son verdaderos será verdad. “A∧B”
+Conjunción opuesta: Solo será falso si ambos son verdaderos. “¬Av¬B”
+Disyunción exclusiva: Si A y B tienen mismos valores entonces será falso. “(A∧¬B)v(¬A∧B)”
+Negación lógica:  Independiente de A, si B es falso, será verdadero y viceversa. “¬B”
+Adjunción lógica: Solo será verdadero sí A es verdad y B es falso. “A∧¬B”
+
+¿Qué es el Álgebra de Boole?
+Algebra de Boole.
+Bases del Álgebra de Boole.
+En 1847 el matemático Inglés George Boole definió un tipo de algebra en la que sólo podían adoptar dos valores, verdadero o falso. Estos valores se designaron por 0 y 1. Estos símbolos no representan números si no dos tipos de estados diferentes dentro de un dispositivo como puede ser encendido o apagado, abierto o cerrado etc. 
+Una variable lógica es una variable que sólo puede tener dos valores posibles de forma que un valor excluye al otro, es decir que si tiene un valor el otro no puede ser. Por ejemplo, “si o no” también “0 o 1”. Imaginemos que A es una variable que almacena la respuesta ala pregunta ¿Está encendida la bombilla? Que sólo puede tener dos respuestas, si o no. Si es sí no puede ser no, si es no, no puede ser sí. Normalmente las variables lógicas se representan por 0 o 1 de forma numérica lo que conforma el sistema binario de numeración usado en sistemas digitales (dentro de los digitales están los computacionales.)
+Combinacionales de variables lógicas en frases como: algo será verdadero cuando “A” sea verdadera o 1 y “B” sea verdadera o falsa, nos lleva a afirmar que se crea una función lógica. Lo anterior se expresa booleanamente como “S=AB”
+Las operaciones básicas del algebra de Boole son tres: 
+a. Producto lógico, puerta AND o función intersección.
+b. Suma lógica, puerta OR o función unión.
+c. Negación lógica, puerta NOT o función complemento.
+
+Además, hay funciones no básicas o auxiliares:
+a. Negación del producto lógico, puerta NAND.
+b. Negación de la suma lógica, puerta NOR.
+c. Suma lógica exclusiva, puerta XOR.
+d. Negación de la suma lógica exclusiva, puerta XNOR.
+
+¿Cuáles son las leyes y reglas del Álgebra de Boole?
+Simplificación por Algebra de Boole.
+Operaciones y expresiones Booleanas
+Variable: Símbolo que representa magnitudes lógicas. (0 o 1). A
+Complemento: inverso de la variable. Se representa A’.
+Literal: Es una variable o complemento de una variable.
+Ley y reglas del Álgebra de Boole.
++-----------------------+-----------------------+
+| La operación AND o Y  | La operación AND o Y  |
++-----------------------+-----------------------+
+| 0 · 0 = 0             | 1 · A = A             |
++-----------------------+-----------------------+
+| 0 · 1 = 0             | A · 0 = 0             |
++-----------------------+-----------------------+
+| 1 · 0 = 0             | A · A = A             |
++-----------------------+-----------------------+
+| 1 · 1 = 1             | A · A’ = 0            |
++-----------------------+-----------------------+
+| La operación OR u o   | La operación OR u o   |
++-----------------------+-----------------------+
+| 0 + 0 = 0             | A + 0 = A             |
++-----------------------+-----------------------+
+| 0 + 1 = 1             | A + 1 = 1             |
++-----------------------+-----------------------+
+| 1 + 0 = 1             | A + A = A             |
++-----------------------+-----------------------+
+| 1 + 1 = 1             | A + A’= 1             |
++-----------------------+-----------------------+
+| La operación NOT o No | La operación NOT o No |
++-----------------------+-----------------------+
+| 0’ = 1                | A’’ = A               |
++-----------------------+-----------------------+
+| 1’ = 0                | A’ = A’               |
++-----------------------+-----------------------+
+
+
+A + 0 = A
+A + 1 = 1
+A · 0 = 0
+A · 1 = A
+A + A = A
+A + A’ = 1
+A · A = A
+A · A’ = 0
+A’’ = a
+ A + AB = A
+ A + A’B = A + B
+(A + B) (A + C) = A + BC
+
+
+
++---+---------------------------------+---------------------------+
+|   | Adición                         | Producto                  |
++---+---------------------------------+---------------------------+
+| 1 | a + a’ = 1                      | a · a’ = 0                |
++---+---------------------------------+---------------------------+
+| 2 | a + 0 = a                       | a · 0 = 0                 |
++---+---------------------------------+---------------------------+
+| 3 | a + 1 = 1                       | a · 1 = a                 |
++---+---------------------------------+---------------------------+
+| 4 | a + a = a                       | a · a = a                 |
++---+---------------------------------+---------------------------+
+| 5 | a + b = b + a                   | a · b = b · a             |
++---+---------------------------------+---------------------------+
+| 6 | a + (b + c) = (a + b) + c       | a · (b · c) = (a · b) · c |
++---+---------------------------------+---------------------------+
+| 7 | a + (b + c) = (a + b) · (a + c) | a (b · c) = a · b + a · c |
++---+---------------------------------+---------------------------+
+| 8 | a + a · b = a                   | a · (a + b) = a           |
++---+---------------------------------+---------------------------+
+| 9 | (a + b)’ = a’ · b’              | (a · b)’ = a’ + b’        |
++---+---------------------------------+---------------------------+
+
+
+¿Cuáles son las operaciones y expresiones Booleanas?
+Operaciones y expresiones Booleanas
+*Adición
+0 + 0 = 0
+0 + 1 = 1
+1 + 0 = 1
+1 + 1 = 1
+*Multiplicación
+0 x 0 = 0
+0 x 1 = 0
+1 x 0 = 0
+1 x 1 = 1
+Leyes de algebra de Boole
+Ley Conmutativa
+Ley Asociativa
+Ley Distributiva
+
+¿Cuál es la ley Conmutativa de la suma?
+Ley Conmutativa de la Suma:
+A + B = B + A
+
+¿Cuál es la ley Conmutativa de la multiplicación?
+Ley Conmutativa de la multiplicación
+A x B = B x A
+
+¿Cuál es la Ley Asociativa de la suma?
+Ley Asociativa de la suma
+A + (B + C) = (A + B) + C
+
+¿Cuál es la Ley Asociativa de la multiplición?
+Ley Asociativa de la multiplicación
+A x (B x C) = (A x B) x C
+
+¿Cuáles son las 12 leyes distributivas de Boole?
+Ley Distributiva
+A (B + C) = AB + AC
+A + 0 = A 
+A + 1 = 1
+A · 0 = 0
+A · 1 = A
+A + A = A
+A + A’ = 1
+A · A = A
+A · A’ = 0
+A’’ = a
+ A + AB = A
+ A + A’B = A + B
+(A + B) (A + C) = A + BC
+
+¿Cuál es la regla uno del álgebra de Boole?
+*Regla 1
+X = A + 0 = A
++---+---+---+
+| A | B | X |
++---+---+---+
+| 0 | 0 | 0 |
++---+---+---+
+| 0 | 1 | 1 |
++---+---+---+
+| 1 | 0 | 1 |
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+
+
+¿Cuál es la regla dos del álgebra de Boole?
+*Regla 2
+X = A + 1 = 1
++---+---+---+
+| A | B | X |
++---+---+---+
+| 0 | 0 | 0 |
++---+---+---+
+| 0 | 1 | 1 |
++---+---+---+
+| 1 | 0 | 1 |
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+
+
+¿Cuál es la regla tres del álgebra de Boole?
+*Regla 3
+X = A · 0 = 0
++---+---+---+
+| A | B | X |
++---+---+---+
+| 0 | 0 | 0 |
++---+---+---+
+| 0 | 1 | 0 |
++---+---+---+
+| 1 | 0 | 0 |
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+
+
+¿Cuál es la regla cuatro del álgebra de Boole?
+*Regla 4
+X = A · 1 = A 
++---+---+---+
+| A | B | X |
++---+---+---+
+| 0 | 0 | 0 |
++---+---+---+
+| 0 | 1 | 0 |
++---+---+---+
+| 1 | 0 | 0 |
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+
+
+¿Cuál es la regla cinco del álgebra de Boole?
+*Regla 5
+X = A + A = A
++---+---+---+
+| A | B | X |
++---+---+---+
+| 0 | 0 | 0 |
++---+---+---+
+| 0 | 1 | 1 |
++---+---+---+
+| 1 | 0 | 1 |
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+
+
+¿Cuál es la regla seis del álgebra de Boole?
+*Regla 6
+X = A + A’ = 1
++---+---+---+
+| A | B | X |
++---+---+---+
+| 0 | 0 | 0 |
++---+---+---+
+| 0 | 1 | 1 |
++---+---+---+
+| 1 | 0 | 1 |
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+
+
+¿Cuál es la regla ocho del álgebra de Boole?
+*Regla 8
+X = A · A’ = 0
++---+---+---+
+| A | B | X |
++---+---+---+
+| 0 | 0 | 0 |
++---+---+---+
+| 0 | 1 | 0 |
++---+---+---+
+| 1 | 0 | 0 |
++---+---+---+
+| 1 | 1 | 1 |
++---+---+---+
+
+
+¿Cuál es la regla nueve del álgebra de Boole?
+*Regla 9
+X = A’’ = A
+
+¿Cuál es la regla diez del álgebra de Boole?
+*Regla 10
+X = A + AB = A
++---+---+----+--------+--+---+---+---+--+---+---+---+
+| A | B | AB | A + AB |  | A | B | X |  | A | B | X |
++---+---+----+--------+--+---+---+---+--+---+---+---+
+| 0 | 0 | 0  | 0      |  | 0 | 0 | 0 |  | 0 | 0 | 0 |
++---+---+----+--------+--+---+---+---+--+---+---+---+
+| 0 | 1 | 0  | 0      |  | 0 | 1 | 0 |  | 0 | 1 | 1 |
++---+---+----+--------+--+---+---+---+--+---+---+---+
+| 1 | 0 | 0  | 1      |  | 1 | 0 | 0 |  | 1 | 0 | 1 |
++---+---+----+--------+--+---+---+---+--+---+---+---+
+| 1 | 1 | 1  | 1      |  | 1 | 1 | 1 |  | 1 | 1 | 1 |
++---+---+----+--------+--+---+---+---+--+---+---+---+
+
+
+(los espacios en blanco en la tabla sirven para separar tablas)
+A + AB = A (1 + B) 				Ley Distributiva
+= A · 1	              				Regla 2: (1 + B) = 1
+= A		      				Regla 4: A · 1 = A
+
+¿Cuál es la regla once del álgebra de Boole?
+*Regla 11
+X = A + A’B = A + B
++---+---+-----+---------+-------+--+---+---+---+--+---+---+---+
+| A | B | A’B | A + A’B | A + B |  | A | B | X |  | A | B | X |
++---+---+-----+---------+-------+--+---+---+---+--+---+---+---+
+| 0 | 0 | 0   | 0       | 0     |  | 0 | 0 | 0 |  | 0 | 0 | 0 |
++---+---+-----+---------+-------+--+---+---+---+--+---+---+---+
+| 0 | 1 | 1   | 1       | 1     |  | 0 | 1 | 0 |  | 0 | 1 | 1 |
++---+---+-----+---------+-------+--+---+---+---+--+---+---+---+
+| 1 | 0 | 0   | 1       | 1     |  | 1 | 0 | 0 |  | 1 | 0 | 1 |
++---+---+-----+---------+-------+--+---+---+---+--+---+---+---+
+| 1 | 1 | 0   | 1       | 1     |  | 1 | 1 | 1 |  | 1 | 1 | 1 |
++---+---+-----+---------+-------+--+---+---+---+--+---+---+---+
+
+
+(los espacios en blanco en la tabla sirven para separar tablas)
+A + A’B = (A + AB) + A’B 			R10: A = A + AB
+= (AA + AB) + A’B 				R7: A = A · A
+= AA + AB + A’A + A’B 			R8: SUMAR A · A’ = 0
+= (A + A’) (A + B)				FACTOR COMÚN
+= 1 (A + B) 					R6: A + A’ = 1
+= A + B 					R4: A · 1 = A
+
+
+¿Cuál es la regla doce del álgebra de Boole?
+*Regla 12
+X = (A + B) (A + C) = A + BC
++---+---+---+-------+-------+-----------------+----+--------+
+| A | B | C | A + B | A + C | (A + B) (A + C) | BC | A + BC |
++---+---+---+-------+-------+-----------------+----+--------+
+| 0 | 0 | 0 | 0     | 0     | 0               | 0  | 0      |
++---+---+---+-------+-------+-----------------+----+--------+
+| 0 | 0 | 1 | 0     | 1     | 0               | 0  | 0      |
++---+---+---+-------+-------+-----------------+----+--------+
+| 0 | 1 | 0 | 1     | 0     | 0               | 0  | 0      |
++---+---+---+-------+-------+-----------------+----+--------+
+| 0 | 1 | 1 | 1     | 1     | 1               | 1  | 1      |
++---+---+---+-------+-------+-----------------+----+--------+
+| 1 | 0 | 0 | 1     | 1     | 1               | 0  | 1      |
++---+---+---+-------+-------+-----------------+----+--------+
+| 1 | 0 | 1 | 1     | 1     | 1               | 0  | 1      |
++---+---+---+-------+-------+-----------------+----+--------+
+| 1 | 1 | 0 | 1     | 1     | 1               | 0  | 1      |
++---+---+---+-------+-------+-----------------+----+--------+
+| 1 | 1 | 1 | 1     | 1     | 1               | 1  | 1      |
++---+---+---+-------+-------+-----------------+----+--------+
+
+
++---+---+---+--+---+---+---+
+| A | B | X |  | A | B | X |
++---+---+---+--+---+---+---+
+| 0 | 0 | 0 |  | 0 | 0 | 0 |
++---+---+---+--+---+---+---+
+| 0 | 1 | 0 |  | 0 | 1 | 1 |
++---+---+---+--+---+---+---+
+| 1 | 0 | 0 |  | 1 | 0 | 1 |
++---+---+---+--+---+---+---+
+| 1 | 1 | 1 |  | 1 | 1 | 1 |
++---+---+---+--+---+---+---+
+
+
+(los espacios en blanco en la tabla sirven para separar tablas)
+
+(A + B) (A + C) = AA + AC + AB + BC 		Distributiva
+= A + AC + AB + BC 					R7: A · A = A
+= A (1 + C) + AB + BC 				Factor común.
+= A · 1 + AB + BC 					R2: 1 + C = 1
+= A (1 + B) + BC					Factor común
+= A · 1 + BC 						R2: 1 + B = 1
+= A + BC 						R4: A · 1 = A
+
+¿Cómo se hace la simplificación por álgebra de Boole?
+Simplificación mediante Álgebra de Boole.
+La simplificación consiste en implementar una función con el menor número de compuertas posibles.
+Ejercicio 1
+Simplificar la siguiente expresión utilizando el algebra de Boole realizando su diagrama lógico.
+AB + A (B + C) + B (B+C)
+PASO 1. Realiza su diagrama
+AB + A (B + C) + B (B +C)
+PASO 2: Se simplifica utilizando el álgebra convencional multiplicando y sumando y después se aplica el Álgebra de Boole.
+AB + A (B + C) + B (B + C)
+AB + AB + AC + BB + BC
+AB + AC + B + BC
+AB + AC + B
+B + AC
+NOTA: Primero se multiplica lo de los paréntesis.
+Paso 3:  Se aplica el Álgebra de Boole, Regla 10 para poder simplificar B+BC=B
+AB + A(B+C) + B(B+C)
+AB + AB + AC + BB + BC
+AB + AC + B +BC
+AB + AC + B
+B + AC
+Paso 4: Realizar el diagrama simplificado
+
+Simplificación mediante el Álgebra de Boole
+Ejercicio 2
+-Muchas veces a la hora de aplicar el Álgebra Booleana, hay que reducir una expresión a su forma mas simple o cambiarla a una forma mas conveniente para conseguir una implementación más eficiente.
+-Este método de simplificación utiliza las reglas, leyes, teoremas del Álgebra de Boole para manipular y simplificar una expresión.
+Mediante las técnicas del Álgebra de Boole, simplificar la siguiente expresión:
+AB + A(B+C) + B(B+C)
+Solución
+El método que se aplica no es necesariamente el único posible.
+Paso 1: Aplicar la ley distributiva al segundo y tercer término de la expresión del siguiente modo:
+AB + AB + AC + BB + BC
+Paso 2: Aplicar la regla 7 (BB=B) al cuarto término
+AB + AB + AC + B + BC
+Paso 3: Aplicar la regla 5 (AB + AB = AB) a los dos primeros términos:
+AB + AC + B + BC
+Paso 4: Aplicar la regla 10 (B + BC = B) a los dos últimos términos:
+AB + AC + B
+Paso 5: Aplicar la regla 10 (AB + B = B) a los términos primero y tercero 
+B + AC
+En este instante, la expresión ya no puede seguir simplificándose. Según se vaya adquiriendo experiencia en la aplicación del álgebra de Boole, se podrán combinar muchos pasos individuales.
+Circuito lógico original y simplificado
+A partir de la simplificación se obtienen dos redes de puertas equivalentes:
+*Se pasa de cinco a dos compuertas necesarias para implementar la expresión
+*Para cualquier combinación de valores de entrada A, B, C se obtienen siempre la misma salida
+AB + A (B + C) + B (B + C)
+B + AC (Diagrama equivalente)
+
+¿Qué son los Minterminos y Maxterminos?
+Minterminos y Maxterminos
+Término canónico.
+Término canónico: termino en el que se encuentra exactamente uno de cada uno de los literales de la función. Si el término canónico es un producto, se denominará mintermino. Si es una suma se denominará maxtermino.
+Forma normal de una función: Es la forma que está constituida por términos normales. Puede estar en la forma suma de términos productos o productos de términos sumas.
+Forma canónica de una función: Es aquella constituida exclusivamente por términos que aparecen una sola vez
+Forma canónica de una función Booleana.
+Se llama forma canónica de una función Booleana a todo producto de sumas de sumas de productos en los cuales aparecen todas las variables en cada uno de los términos que constituyen la expresión. Bien sea en forma directa, bien sea de forma complementaria (invertida).
+Existen dos clases de formas canónicas:
+Max términos (Productos de Suma)
+Min términos (Suma de Productos)
+Para obtener una función canónica de mintérminos a partir de la tabla de verdad se deben seguir los siguientes pasos.
+*Tener en cuenta sólo las combinaciones en las cuales la función sea igual a 1.
+*Convertir en términos las combinaciones. Se multiplican las variables de tal manera que cuando las variables sean igual a 0 esta aparecerá en el término como negada y cuando sea 1 aparecerá en forma directa.
+*Se suman los términos.
+
+Forma canónica Suma de Productos
+Es ella constituida exclusivamente por términos canónicos, productos (mintérminos) sumandos que aparecen una sola vez.
+Por ejemplo: F (X, Y, Z) =X’·Y’·Z+X’·Y·Z’+X’·Y·Z’+X’·Y’·Z+X’·Y’·Z’
+Para simplificar la escritura en forma de suma canónica de productos, se utiliza una notación especial. A cada término se le asocia con un número binario de n bits resultantes de considerar como 0 variables complementados y como 1 las variables no complementadas.
+Así por ejemplo el mintérmino:
+X’·Y’·Z
+Corresponde a combinación x = 0, y = 0, z = 1 que representa el número binario 001, cuyo valor decimal es 1.
+1.- A este mintérmino lo identificamos entonces como m1
+De esta forma la función 
+F (X, Y, Z) =X’·Y’·Z+X’·Y·Z’+X’·Y·Z’+X’·Y’·Z+X’·Y’·Z’
+Se puede expresar como: F (X, Y, Z) =∑m (1, 4, 5, 6, 7) que quiere decir la sumatora de los mintérminos 1, 4, 5, 6, 7.
+Para obtener la función canónica de maxitérminos a partir de la tabla de verdad se debe seguir los siguientes pasos.
+1.- Tener en cuenta sólo las combinaciones en las cuales la función sea igual a 0.
+2.- Convertir en términos las combinaciones. Se suman las variables, de tal manera que cuando la variable sea 1, esta aparecerá en el término como negada y cuando sea 0 aparecerá en forma directa.
+3.- Se multiplican los términos
+Forma canónica Producto de sumas:
+Es aquella constituida exclusivamente por términos canónicos sumas (maxitérminos) multiplicados que aparecerán una sola vez.
+Por ejemplo:
+F (X, Y, Z) = (X+Y+Z) ·(X+Y’+Z) ·(X+Y’+Z’)
+Análogamente al caso anterior, podemos simplificar la expresión de la función indicando los maxtérminos. Sin embargo, en este caso se hace al contrario de antes. A cada maxtérmino le asocia un número binario de n bits resultantes de considerar como 1 las variables complementadas como 0 las variables no complementadas. Así por ejemplo el maxtérmino.
+X’+Y+Z
+Corresponde a combinación X=1, Y=0, Z=0 que representa el número binario 100 cuyo valor decimal es 4. A este maxtérmino lo identificamos entonces como M4.
+De esta forma la función: F (X, Y, Z) = (X+Y+Z) ·(X+Y’+Z) ·(X+Y’+Z’)
+Se puede expresar como: F (X, Y, Z) = ∏M (0, 2, 3)
+Que quiere decir el producto de los maxitérminos 0, 2, 3.
+Las formas Mintérminos y Maxtérminos se pueden expresar de una manera concisa, usando la equivalencia decimal de los términos y los símbolos sigma y pi.
+En resumen, cada mintérmino se asocia con la combinación de entrada para la que la función produciría un 1 y cada maxtérmino con la combinación para la que produciría un 0. En la siguiente tabla se muestran los mintérminos asociados con cada combinación en una tabla de verdad de 3 variables. De acuerdo con esta tabla para determinar el término producto o suma se hace los siguiente; para los mintérminos cada variable no complementada se asocia con un 1 y cada variable complementada se asocia con 0. Para los maxtérminos la regla es la inversa.
++---------------+-----+-------------+-------------+
+| Valor decimal | XYZ | Mintérmino  | Maxtérmino  |
++---------------+-----+-------------+-------------+
+| 0             | 000 | X’·Y’·Z’=m0 | X+Y+Z=M0    |
++---------------+-----+-------------+-------------+
+| 1             | 001 | X’·Y’·Z=m1  | X+Y+Z’=M1   |
++---------------+-----+-------------+-------------+
+| 2             | 010 | X’·Y·Z’=m2  | X+Y’+Z=M2   |
++---------------+-----+-------------+-------------+
+| 3             | 011 | X’·Y·Z=m3   | X+Y’+Z’=M3  |
++---------------+-----+-------------+-------------+
+| 4             | 100 | X·Y’·Z’=m4  | X’+Y+Z=M4   |
++---------------+-----+-------------+-------------+
+| 5             | 101 | X·Y’·Z=m5   | X’+Y+Z’=M5  |
++---------------+-----+-------------+-------------+
+| 6             | 110 | X·Y·Z’=m6   | X’+Y’+Z=M6  |
++---------------+-----+-------------+-------------+
+| 7             | 111 | X·Y·Z=m7    | X’+Y’+Z’=M7 |
++---------------+-----+-------------+-------------+
+
+
++---------+-------+---+--+------------+
+| Decimal | a b c | F |  |            |
++---------+-------+---+--+------------+
+| 0       | 0 0 0 | 1 |  | a’·b’·c’   |
++---------+-------+---+--+------------+
+| 1       | 0 0 1 | 0 |  | (a+b+c’)   |
++---------+-------+---+--+------------+
+| 2       | 0 1 0 | 0 |  | (a+b’+c)   |
++---------+-------+---+--+------------+
+| 3       | 0 1 1 | 0 |  | (a+b’+c’)  |
++---------+-------+---+--+------------+
+| 4       | 1 0 0 | 0 |  | (a’+b+c)   |
++---------+-------+---+--+------------+
+| 5       | 1 0 1 | 1 |  | a·b’·c     |
++---------+-------+---+--+------------+
+| 6       | 1 1 0 | 1 |  | a·b·c’     |
++---------+-------+---+--+------------+
+| 7       | 1 1 1 | 0 |  | (a’+b’+c’) |
++---------+-------+---+--+------------+
+
+
+Mintérminos F = a’·b’·c’+ a·b’·c + a·b·c’
+Maxtérminos F = (a+b+c’)·(a+b’+c)·(a+b’+c’)·(a’+b+c)·(a’+b’+c’)
+
+F (a, b, c) = ∑m (0, 5, 6)
+F (a, b, c) = ∏M (1, 2, 3, 4, 7)
+
+¿Qué son los Mapas de Karnaugh?
+Mapas de Karnaugh
+El mapa de Karnaugh o diagrama de Karnaugh (también conocido como tabla de Karnaugh, o diagrama de Veitch, abreviado como K-mapa o KV-mapa fue inventado en 1950 por Maurice Karnaugh, físico y matemático de los laboratorios Bell.
+El mapa de Karnaugh es uno de los métodos utilizados para la minimización de funciones algebraicas booleanas y es utilizado también para minimizar expresiones del tipo suma de productos o productos de sumas, obteniendo así otra suma de productos y otros productos de sumas.
+La expresión obtenida será mínima.
+Se trata de una serie de cuadros, cada cuadro constituye una línea de la tabla de verdad.
+Dicha tabla despliega el valor de verdad de una proposición compuesta. Para cada combinación de valores de verdad que se puedan establecer a sus componentes.
+Dicha tabla despliega el valor de verdad de una proposición compuesta, para cada combinación de valores de verdad que se puedan establecer a sus componentes.
+Como la tabla de verdad de una función de “n” variables tiene 2n filas, el mapa K correspondiente de poseer 2n cuadrados. Cada cuadrado tiene como componente un 0 o un 1, esto depende del valor que toma la función en cada fila. Las tablas de Karnaugh pueden ser utilizadas para funciones de hasta 6 variables.
+La minimización de funciones sobre el mapa de Karnaugh aprovecha que las casillas están dispuestas de tal forma que, entre una casilla y otra, en forma horizontal o vertical existe adyacencia lógica. Ósea que entre una casilla y otra solo cambia una variable.
+Definimos los mintérminos adyacentes, como dos mintérminos que difieren en una variable. Agrupando casillas adyacentes adquirimos términos productos que descartan las variables complementadas, resultando una versión facilitada de la expresión.
+Se procede agrupando ((unos)) adyacentes en el mapa. Cada grupo corresponderá aun término producto, y la expresión final dará un  OR (suma) de todos los términos producto. Buscamos obtener el menor número de términos productos posible. Esto implica que cada término producto debe contener el mayor número de mintérminos posibles.
+Acuerdense que aplica la regla de 2˄4, 2˄3, 2˄2, 2˄1
+
+¿Cómo se hace un mapa de Karnaugh de dos variables?
+Mapa de Karnaugh de Dos variables.				
++---------+---+---+----------+--+--+---+---+---+
+| Fila No | A | B | F (A, B) |  |  | B | 0 | 1 |
+|         |   |   |          |  |  | A |   |   |
++---------+---+---+----------+--+--+---+---+---+
+| 0       | 0 | 0 |          |  |  | 0 | 0 | 1 |
++---------+---+---+----------+--+--+---+---+---+
+| 1       | 0 | 1 |          |  |  | 1 | 2 | 3 |
++---------+---+---+----------+--+--+---+---+---+
+| 2       | 1 | 0 |          |  |  |   |   |   |
++---------+---+---+----------+--+--+---+---+---+
+| 3       | 1 | 1 |          |  |  |   |   |   |
++---------+---+---+----------+--+--+---+---+---+
+
+
+
+En la segunda tabla, se muestra como se acomoda las variables en la tabla de verdad (en las filas, irán las variables de A, mientras que en las columnas se distribuirán las variables de B) y lleva Cuatro cuadros.
+
+¿Cómo se hace un mapa de Karnaugh de tres variables?
++---+---+---+---+-------------+--+----+----+----+----+----+
+|   | A | B | C | F (A, B, C) |  | BC | 00 | 01 | 11 | 10 |
+|   |   |   |   |             |  |    |    |    |    |    |
+|   |   |   |   |             |  | A  |    |    |    |    |
++---+---+---+---+-------------+--+----+----+----+----+----+
+| 0 | 0 | 0 | 0 |             |  | 0  | 0  | 1  | 3  | 2  |
++---+---+---+---+-------------+--+----+----+----+----+----+
+| 1 | 0 | 0 | 1 |             |  | 1  | 4  | 5  | 7  | 6  |
++---+---+---+---+-------------+--+----+----+----+----+----+
+| 2 | 0 | 1 | 0 |             |  |    |    |    |    |    |
++---+---+---+---+-------------+--+----+----+----+----+----+
+| 3 | 0 | 1 | 1 |             |  |    |    |    |    |    |
++---+---+---+---+-------------+--+----+----+----+----+----+
+| 4 | 1 | 0 | 0 |             |  |    |    |    |    |    |
++---+---+---+---+-------------+--+----+----+----+----+----+
+| 5 | 1 | 0 | 1 |             |  |    |    |    |    |    |
++---+---+---+---+-------------+--+----+----+----+----+----+
+| 6 | 1 | 1 | 0 |             |  |    |    |    |    |    |
++---+---+---+---+-------------+--+----+----+----+----+----+
+| 7 | 1 | 1 | 1 |             |  |    |    |    |    |    |
++---+---+---+---+-------------+--+----+----+----+----+----+
+
+
+(los espacios en blanco en la tabla sirven para separar tablas)
+Cambia la Numeración en las 2 últimas columnas, se invierten para que lo tomen en cuenta al colocar los 0 y los 1.
+Como es de tres variables, tiene ocho cuadrados.
+
+
+
+
+
+
+
+Mapas de Karnaugh de 3 variables (2)
++---+---+---+---+------------+--+--+----+-------+-------+-------+----+
+|   | A | B | C | F(A, B, C) |  |  | BC | 00    | 01    | 11    | 10 |
+|   |   |   |   |            |  |  | A  |       |       |       |    |
++---+---+---+---+------------+--+--+----+-------+-------+-------+----+
+| 0 | 0 | 0 | 0 | 0          |  |  | 0  | 0     | 1 (1) | 3 (1) | 2  |
++---+---+---+---+------------+--+--+----+-------+-------+-------+----+
+| 1 | 0 | 0 | 1 | 1          |  |  | 1  | 4 (1) | 5     | 7 (1) | 6  |
++---+---+---+---+------------+--+--+----+-------+-------+-------+----+
+| 2 | 0 | 1 | 0 | 0          |  |  |    |       |       |       |    |
++---+---+---+---+------------+--+--+----+-------+-------+-------+----+
+| 3 | 0 | 1 | 1 | 1          |  |  |    |       |       |       |    |
++---+---+---+---+------------+--+--+----+-------+-------+-------+----+
+| 4 | 1 | 0 | 0 | 1          |  |  |    |       |       |       |    |
++---+---+---+---+------------+--+--+----+-------+-------+-------+----+
+| 5 | 1 | 0 | 1 | 0          |  |  |    |       |       |       |    |
++---+---+---+---+------------+--+--+----+-------+-------+-------+----+
+| 6 | 1 | 1 | 0 | 0          |  |  |    |       |       |       |    |
++---+---+---+---+------------+--+--+----+-------+-------+-------+----+
+| 7 | 1 | 1 | 1 | 1          |  |  |    |       |       |       |    |
++---+---+---+---+------------+--+--+----+-------+-------+-------+----+
+
+
+(los espacios en blanco en la tabla sirven para separar tablas)
+Los 1 se acomodan en el mapa de Karnaugh en su respectiva numeración 1, 3, 4 y 7.
+Reglas de simplificación.
+1.- Ubicar los mintérminos o maxtérminos de la tabla de verdad en el mapa.
+2.- Se agrupan 1s (mintérminos m) o 0s (máxtérminos M) adyacentes, pero no ambos.
+3.- Para m o M agrupar unos (1s) o ceros (0s) adyacentes en potencias de 2.
+4.- Se toman las variables que no cambian.
+Agrupación de los mapas de Karnaugh
+Tomando los UNOS (1s)
++---+---+---+
+| B | 0 | 1 |
+| A |   |   |
++---+---+---+
+| 0 | 1 | 1 |
++---+---+---+
+| 1 | 1 |   |
++---+---+---+
+
+
+F= A’ + (corresponde a la fila 2, columna 2 y 3)
+A’ no cambia en el grupo
+
+F = A’ + B’ (corresponde a la columna 2, fila 2 y 3)
+B’ no cambia en el grupo 
+
+
+
+
+
+Ejemplos
++----+----+----+----+----+
+| BC | 00 | 01 | 11 | 10 |
+| A  |    |    |    |    |
++----+----+----+----+----+
+| 0  |  1 |    | 1  |  1 |
++----+----+----+----+----+
+| 1  |  1 |    |    |  1 |
++----+----+----+----+----+
+
+
+Las negaciones las podemos encontrar con los símbolos de A’ o A.
+La función quedaría:
+F = B’C’ + A’B+ BC’
+(el primer término corresponde a la columna 2, fila 2 y 3)
+(el segundo término corresponde a la fila 2, columna 4 y 5)
+(el tercer término corresponde a la columna 5, fila 2 y 3)
+
+¿Se puede minimizar más?
++----+----+----+----+----+
+| BC | 00 | 01 | 11 | 10 |
+| A  |    |    |    |    |
++----+----+----+----+----+
+| 0  |  1 |    | 1  |  1 |
++----+----+----+----+----+
+| 1  |  1 |    |    |  1 |
++----+----+----+----+----+
+
+
++----+--+----+
+| 10 |  | 00 |
++----+--+----+
+|  1 |  |  1 |
++----+--+----+
+|  1 |  |  1 |
++----+--+----+
+
+
+(los espacios en blanco en la tabla sirven para separar tablas)
+Esta es una agrupación tridimensional y es como si se doblara el mapa para poder realizar la simplificación. (se consideran 4 términos, las columnas 2 y 5 con sus respectivas filas 2 y 3, al ser C’ el único término que se repite o se mantiene constante en los 4 términos, será el que estará en la función minimizada)
+Posteriormente, se sigue tomando en cuenta la fila 2, columna 4 y 5 (al ser A’B los únicos términos que se mantienen constantes en esa fila, son los que estarán representados en la función minimizada)
+La función final quedaría 
+F= A’B+C’
+
+
+
+
+
+¿De qué otras formas se puede hacer un mapa de Karnaugh de tres variables?
+Mapas de Karnaugh para 3 variables otras representaciones.
+Estos arreglos son de como ustedes se acomoden para trabajar las variables, pueden ser A/BC o C/ AB
++----+----+----+----+----+
+| AB | 00 | 01 | 11 | 10 |
+| C  |    |    |    |    |
++----+----+----+----+----+
+| 0  |  0 |  2 |  6 |  4 |
++----+----+----+----+----+
+| 1  |  1 |  3 |  7 |  5 |
++----+----+----+----+----+
+
+
++----+---+---+
+| A  | 0 | 1 |
+| BC |   |   |
++----+---+---+
+| 00 | 0 | 4 |
++----+---+---+
+| 01 | 1 | 5 |
++----+---+---+
+| 11 | 3 | 7 |
++----+---+---+
+| 10 | 2 | 6 |
++----+---+---+
+
+
+¿Cómo se realiza un Mapa de Karnaugh de 3 variables?
+Mapas K para 4 variables.
++----+----+----+----+----+
+| CD | 00 | 01 | 11 | 10 |
+| AB |    |    |    |    |
++----+----+----+----+----+
+| 00 |  0 |  1 |  3 |  2 |
++----+----+----+----+----+
+| 01 |  4 |  5 |  7 |  6 |
++----+----+----+----+----+
+| 11 | 12 | 13 | 15 | 14 |
++----+----+----+----+----+
+| 10 |  8 |  9 | 11 | 10 |
++----+----+----+----+----+
+
+
++----+----+----+----+----+
+| AB | 00 | 01 | 11 | 10 |
+| CD |    |    |    |    |
++----+----+----+----+----+
+| 00 |  0 |  4 | 12 |  8 |
++----+----+----+----+----+
+| 01 |  1 |  5 | 13 |  9 |
++----+----+----+----+----+
+| 11 |  3 |  7 | 15 | 11 |
++----+----+----+----+----+
+| 10 |  2 |  6 | 14 | 10 |
++----+----+----+----+----+
+

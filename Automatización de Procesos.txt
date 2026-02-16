@@ -1,0 +1,580 @@
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca del  concepto de automatización y robótica, objetivo de automatización de procesos, sistemas de control distribuido, integración de la automatización con la tecnología y el software, operación manual, semiautomática y automática, principio físico electromagnético, principio físico electrónico, dispositivos de entrada, salida y control, principio neumático, interruptores basculante, pulsador, rotativo, reed switch, DIP, hall effect, de mercurio, sensor de flujo, de proximidad, posición, capacitivos, fotoeléctrico, ultrasónicos, magnéticos, accionamientos, actuador eléctrico, electrónico, neumático e hidráulico, dispositivos de control, concepto de PLC, ventajas y aplicaciones, microcontroladores, operación de arranque y paro, acelerar o desacelerar, avance o retroceso y operación tomar o ensamblar, sistema de succión tipo Venturi, sistema de transferencia Peleric, sistema de ensamble Majoric, conformación de un sistema de control automático, clasificación del mando, sistemas de control de lazo abierto y lazo cerrado, robots industriales, clasificación de los controladores, división del control automático, control de variable física, sistema de retroalimentación negativa, ejes de un robot y como se manejan, geometría del robot, consideraciones y mediciones de seguridad de un robot.
+
+¿Cuál es el objetivo de la unidad Automatización de Procesos?
+Automatización de Procesos
+La automatización de procesos consiste en el uso de tecnologías para ejecutar tareas repetitivas, complejas o críticas con mínima intervención humana siendo su objetivo principal el optimizar la eficiencia, reducir errores, mejorar la productividad y liberar a los empleados para que se concentren en actividades estratégicas.
+Esta automatización puede ser aplicada a procesos empresariales, industriales o administrativos, abarcando desde tareas simples, como el envío de correos electrónicos automáticos, hasta operaciones complejas, como la gestión de líneas de producción mediante inteligencia artificial y robótica avanzada.
+En el ámbito industrial, esto se logra mediante sistemas electromecánicos, electrónicos, digitales y robóticos que supervisan, controlan y ejecutan procesos de producción.
+Sistemas de control y supervisión (PLC y DCS)
+Uso de PLC (Controladores Lógicos Programables):
+Los PLC son programados con software especializado (como Siemens TIA Portal o Allen-Bradley RSLogix) para realizar tareas específicas, como iniciar o detener motores, abrir válvulas o regular temperaturas.
+Los sensores recogen datos del proceso (presión, temperatura, flujo) y los envían al PLC, que toma decisiones automáticas en tiempo real.
+
+¿Qué son los sistemas de control distribuido?
+Sistemas de Control Distribuido (DCS):
+El DCS gestiona procesos a gran escala, como en plantas químicas o de energía. Divide el control entre varias estaciones distribuidas, todas interconectadas.
+Se usan interfaces HMI (Human-Machine Interface) para que los operadores supervisen y ajusten el proceso desde una sala de control.
+
+¿Cómo se integra la automatización en la tecnología y desarrollo de software?
+Automatización en tecnología y desarrollo de software
+INTEGRACIÓN Y DESPLIEGUE CONTINUO (CI/CD)
+La integración y despliegue continuo permiten que los desarrolladores integren cambios en el código de forma automática y los desplieguen sin interrupciones.
+AUTOMATIZACIÓN DE PRUEBAS DE SOFTWARE
+Las pruebas automatizadas aseguran la calidad del software antes de su despliegue, evitando fallos en producción.
+Tipos de pruebas automatizadas: Pruebas unitarias: Verifican que cada módulo de código funcione correctamente. (Ejemplo: Jest, JUnit, Mocha)
+Pruebas de integración: Prueban
+cómo interactúan diferentes módulos del sistema.
+Pruebas funcionales: Simulan
+acciones del usuario en la interfaz. (Ejemplo: Selenium, Cypress, Play
+wright)
+
+¿Cuáles son los elementos que conforman un sistema de control?
+Dispositivos de entrada, salida y de control.
+Todo sistema de control automático en su forma básica está integrado por tres dispositivos, los de entrada, los de salida y los de control, ensamblados como se muestra a continuación.
+
+Dispositivo de entrada ------🡪Dispositivo de control -----🡪Dispositivo de salida
+
+Estos tres dispositivos los podemos clasificar de acuerdo con su tipo de operación y su principio físico o mecánico. Dentro de los primeros los podemos clasificar en manuales, semiautomáticos y automáticos. Dentro de los segundos podemos clasificarlos en eléctricos y magnéticos, electrónicos y neumáticos.
+
+
+¿Qué es la operación manual?
+Operación Manual.
+Se entiende como operación manual aquella acción en la que interviene el ser humano para cambiar el estado del dispositivo.
+
+¿Qué es la operación semiautomática?
+Operación Semiautomática.
+Es aquella en la que interviene el ser humano para iniciar la acción, pero el cambio de estado se logra con la activación de relevadores eléctricos y/o electrónicos.
+
+¿Qué es la operación automática?
+Operación Automática.
+Es aquella en la cual el cambio de estado del dispositivo se realiza sin la intervención del ser humano.
+
+¿Qué es un principio físico electro-magnético?
+Principio Físico Eléctrico-Magnético.
+Es aquel que permite a un dispositivo operar bajo los conceptos, fundamentos y leyes de la electricidad y el magnetismo. Dentro del rubro de la electricidad encontramos a los elementos resistivos y capacitivos como principales actores en el campo eléctrico y a los inductores en el campo magnético.
+
+¿Qué es un principio Físico electrónico?]
+Principio Físico Electrónico.
+Es aquel que permite a un dispositivo operar bajo los conceptos, fundamentos y leyes de la Electrónica, la cual puede ser Analógica, Digital, o una combinación de ambas. En el ámbito analógico encontramos a los Diodos, Transistores y Tiristores. En el campo Digital encontramos a las Compuertas, Multiplexores, Demultiplexores, Flip-flops, Circuitos Aritméticos, Microcontroladores y Controladores Lógicos Programables.
+
+¿Qué es un principio Físico Neumático?
+Principio Físico Neumático. 
+Es aquel que permite a un dispositivo operar bajo los conceptos, fundamentos y leyes que rigen el aire comprimido, siendo esta una de las formas de energía más antigua de la historia humana, la forma de aplicación se le conoce como Neumática1
+
+¿Qué es un dispositivo de entrada?
+Dispositivos de entrada.
+Un dispositivo de entrada llamado también elemento primario es el que permite captar las variaciones del medio o de las variables físicas, procesarlas y enviarlas al cerebro del sistema. Después de sentir las variaciones, cambian de estado sus contactos, lo que permite a su vez activar a los dispositivos de control. Las variaciones pueden ser provocadas por accionamiento de un interruptor, por presión, por cambio de temperatura, por cantidad de flujo, por presencia, por cantidad de luz, por cantidad de objetos, etc.
+Lo anterior ocasiona que se tenga a disposición una gran variedad de dispositivos de entrada que se pueden clasificar en Interruptores, Accionamientos y Sensores de proximidad.
+
+¿Qué son los interruptores?
+Interruptores.
+Un interruptor se puede definir2 como los dispositivos capaces de desviar o interrumpir el curso de una corriente eléctrica y van desde un simple interruptor hasta un complicado selector automático.
+Los interruptores se clasifican en Eléctricos y Electrónicos y los tipos más comunes de interruptores en el campo eléctrico son:
+
+¿Qué es un interruptor basculante?
+Interruptor basculante:
+ Interruptor cuyo miembro de actuación es una palanca de bajo perfil (basculador) que debe inclinarse en la/las posición(es) indicada(s) para lograr un cambio en el estado del contacto.
+
+¿Qué es un interruptor pulsador?
+Interruptor de pulsador: 
+Interruptor cuyo miembro de actuación es un botón que debe presionarse para lograr un cambio en el estado del contacto.
+
+¿Qué es un interruptor rotativo?
+Interruptor rotativo: 
+Interruptor cuyo miembro de actuación es una barra o un eje que debe rotarse en la/las posición(es) indicada(s) para lograr un cambio en el estado del contacto.
+
+¿Qué es un interruptor reed switch?
+Interruptor reed switch: 
+Interruptor encapsulado en un tubo de vidrio al vacío que se activa al encontrar un campo magnético.
+
+¿Qué es un interruptor DIP?
+Interruptor DIP: 
+Viene del inglés ’’’dual in-line package’’’ y es una serie de varios micro interruptores unidos entre sí.
+
+¿Qué es un interruptor hall-effect switch?
+Hall-effect switch:
+También usado en electrónica, es un contador que permite leer la cantidad de vueltas por minuto que está dando un imán permanente y entregar pulsos.
+
+¿Qué es un señor de flujo?
+Sensor de flujo: 
+Es un tipo de interruptor formado por un imán y un reed switch.
+
+¿Qué es un interruptor de mercurio?
+Interruptor de mercurio: 
+Usado para detectar la inclinación. Consiste en una gota de mercurio dentro de un tubo de vidrio cerrado herméticamente, en la posición correcta el mercurio cierra dos contactos de metal.
+El interruptor electrónico es implementado principalmente por el transistor bipolar y el tiristor ambos dispositivos semiconductores que nos permiten encender o apagar, activar o desactivar otros dispositivos en el momento en que se polarizan o disparan adecuadamente. 
+El transistor bipolar funciona como interruptor al momento de pasar de corte a saturación y viceversa, cuando está en corte es un interruptor abierto y cuando está en saturación es un interruptor cerrado.
+Una de sus mayores aplicaciones es la de activar y desactivar relés y puesto que el relé está conformado por una bobina y esta, es considerada una carga del tipo inductiva, al pasar el transistor desaturación a corte se presenta la "patada inductiva" que al ser repetitiva quema el transistor por lo que se debe hacer una protección con un diodo en una aplicación llamada diodo volante.
+El tiristor es otro de los dispositivos de estado sólido que por sus características de pasar de un estado de bloqueo a un estado de encendido al ser disparado permite ser utilizado en circuitos de interrupción electrónica.
+Circuito de disparo de un SCR, para variaciones de ángulo de 0 a 90° 
+El circuito ofrece un mejor resultado en virtud del uso de capacitores y de la resistencia colocada antes de la compuerta, con lo que se asegura una carga mayor a 0,6V para que pueda ser disparado el SCR.
+El circuito muestra una doble red RC, para el control de compuerta, el voltaje retardado a través de C1 es usado para cargar a C2, lo que da por resultado un retardo aún mayor en la acumulación del voltaje de la compuerta. Los capacitores del circuito generalmente caen en el rango de 0,01a1μF.
+El transistor como el tiristor por sus virtudes y ventajas ambos pueden ser utilizados en los módulos de control, como se comprenderá más adelante. 
+
+¿Qué son los accionamientos?
+Accionamientos. 
+La palabra accionamiento es utilizada en el área de neumática e hidráulica para denotar al dispositivo capaz de provocar un cambio de estado en válvulas o electroválvulas, los accionamientos se pueden clasificar de acuerdo a su forma de operar, que puede ser manual, mecánico, neumático e hidráulico, y  eléctrico,  cada uno tiene su propia serie de dispositivos que les permiten mandar información al controlador. 
+El accionamiento manual se realiza con pulsadores, palancas o pedales.
+El accionamiento mecánico es implementado por levas, muelle o rodillo, este último tiene dos versiones, el normal y el escamoteable9. 
+En ingeniería mecánica, una leva es un elemento mecánico hecho de algún material (madera, metal, plástico, etc.) que va sujeto a un eje y tiene un contorno con forma especial. 
+La válvula con accionamiento de rodillo escamoteable se acciona cuando la leva de un cilindro sobrepasa el rodillo en un sentido determinado. Si el rodillo no se presiona, la válvula vuelve a su posición normal por efecto de un muelle de recuperación. Cuando la leva del cilindro pasa por encima del rodillo en sentido contrario, el rodillo vuelve a su posición inicial y la válvula no se acciona.
+El accionamiento neumático tiene dos versiones el directo y el indirecto, este último también conocido como servo pilotado, ambos utilizan aire comprimido para su operación que es tomado del mismo circuito ode otro circuito auxiliar.
+El accionamiento eléctrico también tiene dos versiones, el de simple bobina y el de doble bobina y como puede deducirse su funcionamiento se basa en la fuerza que se provoca al hacer pasar una corriente eléctrica alrededor de una bobina con un núcleo de hierro desplazable en su interior. 
+Tiene muchas ventajas frente al resto de accionamientos y da lugar a una tecnología conocida como Electroneumática.
+
+¿Qué es un sensor de proximidad?
+Los sensores de proximidad. 
+Los sensores de proximidad son a la fecha uno de los dispositivos de entrada más utilizados por la industria en sus sistemas de control.  Los encontramos en industrias que manipulan y procesan en forma automática materiales, como madera, cerámica, papel, ladrillos, tejas. 
+Así también se utilizan en las industrias fabricantes de productos para las artes gráficas, envases y embalajes, y alimentos. 
+Existen varios tipos de sensores de proximidad10 según el principio físico que utilizan. Los más comunes son los interruptores de posición, los detectores capacitivos, los inductivos, los fotoeléctricos, los ultrasónicos y los magnéticos. 
+Se pueden utilizar para determinar la presencia de un objeto en una determinada posición, por ejemplo, el vástago de un cilindro neumático, apertura de pinzas, pantalla de seguridad, elevadores y puertas. 
+También se utilizan para contar o seleccionar objetos que estén sobre una banda transportadora o cualquier otra superficie. 
+Además, se usan para determinar la frecuencia de rotación o la no rotación de engranes y mesas giratorias, para determinar el tipo de material, para determinar la dirección de un movimiento lineal, para supervisión de equipos y niveles de líquidos, así como también, para medidas de distancias y velocidad. 
+Dentro del ámbito de la seguridad se utilizan para protección de inmuebles y equipos mediante la detección de siluetas. 
+
+¿Qué es un interruptor de posición?
+Interruptor de posición. 
+El interruptor de posición también llamado final de carrera, sensor de contacto o interruptor de límite o limit switch en el idioma inglés, son dispositivos eléctricos, neumáticos o mecánicos situados al final del recorrido de un elemento móvil, como por ejemplo una cinta transportadora, con el objetivo de enviar señales que puedan modificar el estado de un circuito. Internamente pueden contener interruptores normalmente abiertos (NA), cerrados (NC) o conmutadores dependiendo de la operación que cumplan al ser accionados.
+
+¿Qué es un sensor capacitivo?
+Sensor capacitivo. 
+Basa su funcionamiento en el principio físico de la capacitancia, señala un cambio de estado bajo la variación del estímulo de un campo eléctrico. Los sensores capacitivos detectan objetos metálicos, o no metálicos, midiendo el cambio en la capacitancia, la cual depende de la constante dieléctrica del material, su masa, tamaño, y distancia hasta la superficie sensible del detector. 
+Los sensores capacitivos están construidos en base a un circuito resonante RC13. Debido a la influencia del objeto a detectar, y del cambio de capacitancia, la amplificación se incrementa haciendo entrar en oscilación el oscilador. 
+La señal de salida del oscilador alimenta otro amplificador, el cual, a su vez, pasa la señal a la etapa de salida. Cuando un objeto conductor se acerca a la cara activa del detector, el objeto actúa como un condensador. 
+El metal, vidrio o material plástico que irrumpe en la zona activa de conmutación depende de los parámetros siguientes: 
+Distancia de la substancia a la superficie sensible. 
+Dimensiones del material dieléctrico. 
+Constante dieléctrica de la substancia. 
+La sensibilidad14 de la mayoría de los sensores capacitivos, puede ajustarse por medio de un potenciómetro ajustable.   Ajustando la sensibilidad, es posible inhibir la detección de determinados materiales, al mismo tiempo que se permite la detección de otros.  Esto permite, por ejemplo, la detección del  nivel de líquidos dentro de una botella de plástico. 
+La distancia de conmutación del sensor se determina generalmente con una placa metálica puesta a tierra, actualmente se dispone de sensores con una distancia de detección máxima de 70 mm. 
+
+¿Qué es un sensor inductivo?
+Sensor inductivo
+Basa su funcionamiento en las variaciones de salida de un oscilador de alta frecuencia, es decir se diseñan para producir un campo magnético y detectando las pérdidas de corriente de dicho campo generadas al introducirse en él los objetos de detección férricos y no férricos.
+Los principales componentes del sensor incluyen un oscilador, un rectificador demodulador, un amplificador y una etapa de salida, el oscilador consiste en una bobina con núcleo de ferrita y un condensador. 
+La señal de alta frecuencia del campo magnético es directamente recogida por medio del núcleo de ferrita, el cual está expuesto parcialmente, este campo se extiende en la superficie sensible del sensor y se define como la zona activa de conmutación.
+Cuando se aplica tensión al sensor, el oscilador utiliza su bobina para generar el campo electromagnético de alta frecuencia. Al aproximarse un objeto conductor penetra a la zona de conmutación activa, absorbe la energía del oscilador a través de las corrientes parasitas resultantes. Esto causa una amortiguación de las oscilaciones y el cambio de intensidad resultante es evaluado electrónicamente, esta evaluación reconoce un cambio específico de amplitud de oscilación y genera una señal que conmuta la salida de estado sólido a la posición de encendido (ON), o de apagado (OFF). 
+Los sensores de proximidad inductivos solo pueden detectar materiales conductores de electricidad. 
+La distancia de conmutación de estos sensores se determina utilizando una placa estándar15 que permite realizar comparaciones diferentes entre este tipo de sensores. 
+El uso de placas con mayor superficie no provoca cambios en la distancia de detección, pero se puede reducir si se eligen placas más pequeñas. 
+
+¿Qué es un sensor fotoeléctrico?
+Sensor Fotoeléctrico. 
+Los sensores de proximidad fotoeléctricos también llamados ópticos utilizan métodos ópticos y electrónicos para el reconocimiento de objetos.  Existen tres tipos de sensores fotoeléctricos, los sensores por barrera de luz, reflexión sobre espejo o reflexión sobre objetos.
+Generalmente se utiliza luz roja o infrarroja, teniendo la luz roja la ventaja de permitir un ajuste visual del eje óptico del sensor durante el ajuste, la luz infrarroja que es invisible para muestra visión, se utiliza cuando se requiere una elevada luz de salida, por ejemplo, para cubrir largas distancias, además tiene la ventaja de que es menos sensible a interferencias.
+La luz que sale del emisor es modulada16 (pulsante), por el oscilador. La modulación del oscilador receptor es ajustada a la del emisor. Esto reduce la posibilidad de interferencias de la luz ambiental. 
+Los diodos semiconductores emisores de luz17 (LEDs), son fuentes adecuadas de luz roja e infrarroja. Son pequeños, fiables, tienen una larga vida útil y su luz es fácil de modular. 
+Los 	elementos 	semiconductores 	especializados 	(tales 	como 	los fotodiodos y fototransistores) cuyo gran espectro sensitivo se halla aproximadamente en la gama de los 800-950 nm (Nanómetro), de longitud de onda, son también buenos receptores por razones similares. 
+Emisor y receptor pueden montarse en el mismo cuerpo (como se hace con los sensores de reflexión directa y con los de retrorreflexion), o también en cuerpos separados (como las barreras fotoeléctricas). 
+El receptor de rayos infrarrojos suele ser un fototransistor o un fotodiodo. El circuito de salida utiliza la señal del receptor para amplificarla y adaptarla a una salida que el sistema pueda entender. 
+La señal enviada por el emisor puede ser codificada para distinguirla de otra y así identificar varios sensores a la vez esto es muy utilizado en la robótica en casos en que se necesita tener más de un emisor infrarrojo y solo se quiera tener un receptor.
+
+¿Qué es un sensor ultrasónico?
+Sensor ultrasónico. 
+El sensor ultrasónico es un detector de proximidad que puede trabajar sin roces mecánicos, ya que emite impulsos ultrasónicos que se reflejan en los objetos a detectar, el cual regresa un eco que el sensor recibe y lo convierte en una señal eléctrica que es analizada de acuerdo al tiempo de transcurso del eco, es decir se valora la distancia temporal entre el impulso de emisión y el impulso del eco.
+Este tipo de sensor tiene un rango de detección de hasta ocho metros, solo 
+pueden trabajar en el aire y son capaces de detectar materiales, formas, colores y superficies diferentes. 
+Su desventaja es el de presentar problemas de detección en las zonas ciegas y el problema de provocar falsas alarmas.
+
+¿Qué es un sensor magnético?
+Sensor magnético. 
+Basan su principio de funcionamiento en que, al acercarse un imán, el sensor detecta. Internamente, poseen un reed switch, que es el que provoca la detección
+Se caracterizan por poder conmutar a gran distancia, detectan objetos magnéticos (imanes generalmente permanentes) que se utilizan para accionar el proceso de la conmutación. 
+Este sensor tiene la ventaja a través del principio magnético de que este puede pasar a través de muchos materiales no magnéticos, el proceso de la conmutación se puede también accionar sin la necesidad de la exposición directa al objeto. 
+Usando los conductores magnéticos como el hierro, el campo magnético se puede transmitir sobre mayores distancias para, por ejemplo, poder llevar la señal atreves de áreas de alta temperatura. 
+
+¿Qué es un dispositivo de salida?
+Dispositivos de salida. 
+Los dispositivos de salida también llamados elementos finales de control o actuadores, son los encargados de realizar el trabajo del sistema de control, en otras palabras, son los que actúan sobre proceso, sistema ó máquina, modificando su funcionamiento, de acuerdo a las órdenes del controlador. El dispositivo de salida funciona recibe y ejecuta las órdenes para llevar el proceso al funcionamiento adecuado. 
+Los dispositivos de salida o actuadores se pueden clasificar de acuerdo con el medio en que actúan, así tenemos que.  En el medio eléctrico son los motores eléctricos y pueden ser en todas sus versiones.  En el medio electrónico nos encontramos elementos capaces de transformar las señales de corriente o voltaje en señales físicamente útiles, como pueden ser los monitores, los visualizadores o display , o una serie o sistema de luces que se encienda automáticamente cuando esté oscureciendo.   En el medio neumático e hidráulico son los llamados cilindros, también en todas sus versiones, y los llamados motores neumáticos e hidráulicos.
+
+¿Qué es un actuador eléctrico?
+Actuador eléctrico. 
+Como ya mencionamos un actuador eléctrico es un motor el cual solo requiere de energía eléctrica como fuente de poder, es altamente versátil y prácticamente no hay restricciones respecto a la distancia entre la fuente de poder y el actuador. 
+Los actuadores eléctricos más usados son los motores de inducción, de continua, sin escobillas y paso a paso., de cada uno de ellos existe una gran cantidad de modelos.  En la mayoría de los casos es necesario utilizar reductores, debido a que los motores son de operación continua.
+
+¿Qué es un actuador electrónico?
+Actuadores electrónicos.
+Como ya se mencionó los visualizadores son los elementos finales en los sistemas de control electrónico, pero estos actuadores también pueden ser los servomotores, los cuales son muy utilizados en los aparatos mecatrónicos, como, por ejemplo, en los robots. Los servomotores CA sin escobillas se utilizarán en el futuro como actuadores de posicionamiento preciso debido a la demanda de funcionamiento sin tantas horas de mantenimiento. 
+
+¿Qué es un actuador neumático?
+Actuadores neumáticos. 
+Todos los mecanismos que convierten la energía del aire comprimido en trabajo mecánico se les llama actuadores neumáticos. En esta clasificación aparecen los fuelles y diafragmas, que utilizan aire comprimido 	y 	también 	los 	músculos 	artificiales 	de 	hule, 	que últimamente han recibido mucha atención. 
+Los actuadores neumáticos los podemos clasificar en dos grandes grupos, los cilindros neumáticos y los motores neumáticos, dentro de los primeros encontramos a los cilindros de simple y doble efecto, así como a los rotativos.
+Dentro de los segundos encontramos a los motores que pueden ser, motores de aleta o motores de pistones. Estos elementos transforman la energía neumática en un movimiento de giro mecánico. Funcionan igual que los cilindros de giro, pero el ángulo de giro no está limitado. Estos actuadores por método de la presión introducida podemos obtener un movimiento rotativo. 
+Las ventajas que presentan son la de tener una construcción sencilla, de peso ligero, arranque y paro rápido, Insensibilidad al polvo, agua, calor y frio. 
+Logra alcanzar velocidades entre las 3000 y 8500 revoluciones por minuto. 
+
+¿Qué es un actuador hidráulico?
+Actuadores hidráulicos.
+Los actuadores hidráulicos, que son los de mayor antigüedad, pueden ser clasificados de acuerdo con la forma de operación, funcionan en base a fluidos a presión. Existen tres grandes grupos: 
+∙	Cilindro hidráulico. 
+∙	Motor hidráulico. 
+∙	Motor hidráulico de oscilación. 
+Cilindro hidráulico. 
+De acuerdo con su función podemos clasificar a los cilindros hidráulicos en 2 tipos: de Efecto simple y de acción doble. 
+En el primer tipo se utiliza fuerza hidráulica para empujar y una fuerza externa, diferente, para contraer.   El segundo tipo se emplea la fuerza hidráulica para efectuar ambas acciones. 
+
+¿Qué es un motor hidráulico?
+Motor hidráulico. 
+Estos motores los podemos clasificar en dos grandes grupos, el primero es el de tipo rotatorio en el que los engranes son accionados directamente por aceite a presión, y el segundo, de tipo oscilante, en donde el movimiento rotatorio es generado por la acción oscilatoria de un pistón o percutor; este tipo tiene mayor demanda debido a su mayor eficiencia.
+La tecnología de los actuadores hidráulicos permite conseguir un par elevado en un espacio reducido. Además, se pueden controlar de una forma extraordinariamente precisa y fácil. 
+
+¿Qué es un dispositivo de control?
+Dispositivos de control. 
+En un sistema de control automático, el dispositivo de control es el cerebro del sistema, es el que decide la acción a tomar en función de la información que le envía el sensor, esta información la procesa y envía las órdenes necesarias para que se active o desactive el elemento final de control ó actuador, la operación de este provoca que el sistema elimine el error y el sistema vuelva hacer estable, es decir, regresa a su estado inicial. 
+Los dispositivos de control también llamados controladores se pueden clasificar en dos formas que pueden ser de acuerdo con el ambiente de trabajo y de acuerdo a la forma en que eliminan al error y así tenemos que para los primeros se les conoce como: 
+Controlador Eléctrico-Electrónico. 
+Controlador Neumático. 
+Controlador Hidráulico. 
+Y para los segundos se les conoce como 
+Controlador Proporcional. 
+Controlador Derivativo. 
+Controlador Integral 
+Controlador Proporcional-Integral-Derivativo. 
+Cabe aclarar que puede existir una combinación de dos de ellos, pero en todo caso actualmente los controladores son fabricados con elementos electrónicos en la mayor parte de las veces. 
+
+¿Qué es un PLC?
+PLC
+Cada día es más común el uso del controlador lógico programable (PLC); y el microcontrolador, dispositivos de fácil dialogo hombre-máquina 
+Los controladores lógicos programables electrónicos son sistemas basados en los microprocesadores usados para control de máquinas y procesos industriales. 
+El primer controlador fue diseñado por la corporación Gould en 1968 para la empresa General Motor, con la finalidad de reemplazar la instalación eléctrica basada en relevadores usada para el control automático de líneas de transferencia. 
+La razón para esto fue permitir una técnica de operación de las máquinas por una reprogramación en lugar de re alambrar los relevadores
+El CPU contiene una memoria, un procesador y una fuente de poder, así el controlador programable corre sus programas al recibir señales de entrada por medio de su módulo de entrada desde fuentes externas, tales como botoneras o interruptores diversos, estas entradas son usadas por el programa para determinar que salidas son activadas 
+Las salidas son conectadas a diferentes dispositivos finales de control, tales como válvulas solenoides, Bobinas de arrancadores o lámparas, etc. 
+
+¿Cuáles son las ventajas de usar PLC?
+Ventajas
+Una ventaja del PLC sobre los relevadores es que estos son fácilmente reprogramables, pero existen otras ventajas que enumeramos a continuación 
+1)Bajo costo. - Los PLC tienden a ser baratos pues su costo es frecuentemente más bajo si se requirieran más de cuatro relevadores en el sistema 
+2)Tamaño pequeño. - El PLC solo requiere una pequeña fracción del espacio requerido por un gabinete de relevadores de control para hacer el mismo trabajo 
+3) Características avanzadas. - Su capacidad de memoria y su Software 
+4) Trabajo industrial. - Un PLC está diseñado para trabajar en 	ambiente industriales pesados, 	en donde hay altos niveles de 	ruido eléctrico y líquidos tales como agua o aceite 
+5) Facilidad de interfase. - 	La computadora trabaja con niveles 	bajos de señales eléctricas de DC,  a fin de tener un control 	mundial 	de los dispositivos de entrada y 	salida 
+6) Uso de diagramas de escalera. - 	El diagrama de escalera es la 	simbología usada por la industria para representar sistemas de 	control a base de relevadores eléctricos. 
+Originalmente el PLC fue diseñado para ejecutar solo el encendido y apagado del control de una maquina esto significa que se puede parar o arrancar motores eléctricos o energizar válvulas solenoides o electroválvulas 
+En el control de procesos, esto significa que se pueden controlar diferentes variables, tales como la presión, el nivel y la temperatura. 
+
+¿Cuáles son las aplicaciones de los PLC?
+Aplicaciones
+Las aplicaciones de los PLC son muy extensas dentro del control de los procesos continuos y en los servomecanismos, algunas de ellas son la que se mencionan a continuación 
+⮚En control de robot 
+⮚En procesos térmicos 
+⮚En líneas de transferencia automático ⮚En pesaje de productos 
+⮚En control ambiental en edificios. 
+
+¿Qué es un microcontrolador?
+Microcontroladores
+los microcontroladores, los cuales son también dispositivos electrónicos que se pueden programar al igual que un PLC. 
+Un microcontrolador (abreviado μC, UC o MCU) es un circuito integrado programable, capaz de realizar la tarea de enviar las instrucciones del programa desde la memoria, interpretarlas y hacer que se ejecuten, también incluye circuitos para realizar operaciones aritméticas y lógicas elementales en una unidad conocida como ALU, siglas de la palabra en Ingles Arithmetic Logic Unit (Unidad Lógica Aritmética). 
+Un microcontrolador incluye en su interior las tres principales unidades funcionales de una computadora: unidad central de procesamiento (CPU), memoria y periféricos de entrada/salida, además incluye módulos de oscilador, temporizador, control de interrupciones y perro guardián.
+Los 	microcontroladores 	tienen 	la 	capacidad 	para 	mantener 	la funcionalidad a la espera de un evento como pulsar un botón o de otra interrupción, pueden utilizar palabras de cuatro bits y funcionan con frecuencias desde 4 kHz hasta 20 kHz. 
+El consumo de energía durante el sueño (reloj de la CPU y los periféricos), puede ser sólo nanovatios, lo que los hace muy adecuados para aplicaciones con batería de larga duración. 
+Al ser fabricados, la memoria ROM del microcontrolador no posee datos, y para que pueda controlar algún proceso es necesario generar o crear y luego grabar en la EEPROM o equivalente del microcontrolador algún programa, el cual puede ser escrito en lenguaje ensamblador u otro lenguaje para microcontroladores; sin embargo, para que el programa pueda ser grabado en la memoria del microcontrolador, debe ser codificado en sistema numérico hexadecimal que es finalmente el sistema que hace trabajar al microcontrolador cuando éste es alimentado con el voltaje adecuado y asociado a dispositivos analógicos y discretos para su funcionamiento. 
+Los dispositivos mencionados son lo más actual, pero no hay que olvidar que cuando se habla de dispositivos de control, no debemos de olvidar que cualquier interruptor ya sea del tipo mecánico-eléctrico, eléctrico-magnético o electrónico, es un dispositivo de control.
+
+¿Cómo se aplican los dispositivos de entrada, salida y control en automatización?
+Aplica dispositivos de entrada, salida y control en sistemas automáticos.
+Dentro del ámbito de las operaciones de los sistemas y procesos industriales automatizados principalmente se requiere que las máquinas puedan arrancar o parar,  acelerar o desacelerar, avanzar o retroceder, o se requiere que los productos se puedan tomar o dejar, transferir o llevar, ensamblar o unir.
+
+¿Qué es la operación arranque y paro?
+Operación de arranque y paro. 
+Las operaciones de arrancar o parar al proceso requieren de circuitos eléctricos, electrónicos o neumáticos que permitan la operación con facilidad y seguridad.   Para tal efecto existen circuitos muy bien establecidos 	para 	lograr 	dicha 	operación, 	como 	el 	 
+Este circuito permite arrancar o parar mediante los botones BA y BP respectivamente una maquina accionada mediante un motor gobernado por la aplicación de energía o no a la bobina B que pertenece a un relevador, el cual, mediante la conexión o desconexión de sus contactos activa al motor. 
+
+¿Qué es la operación de acelerar o desacelerar?
+Operación de acelerar o desacelerar. 
+Muchos procesos requieren que las maquinas aceleren a desaceleren, para lo cual se tiene diversos circuitos que reciben el nombre de variadores de velocidad, es este campo se debe tener en cuenta si el motor es de CA o de CD, por lo que cada uno de ellos tendrá su propio circuito que permita cumplir con los conceptos, principios y leyes fundamentales de operación de los motores. 
+Los motores de CA más usados en la industria son los llamados asíncronos de jaula de ardilla y para variar su velocidad se requiere variar su frecuencia o aumentando o disminuyendo su número de polos, en el mercado existe una gran variedad de variadores de velocidad que cubren con la mayor parte de las condiciones de operación requeridas. 
+Los variadores de velocidad para motores de CA reciben el nombre de convertidores si son alimentados por una fuente trifásica y se dividen en Convertidores directos y convertidores indirectos. 
+
+¿Qué es la operación de avance o retroceso?
+Operación de avance o retroceso. 
+El circuito permite la activación de dos motores uno de ellos mueve al proceso hacia adelante, mientras el otro mueve al proceso en reversa. El paro es prioritario al arranque, los motores no pueden activarse al mismo tiempo ya que los contactos M2 y M1 trabajan en forma alternada es decir uno está abierto mientras el otro está cerrado, por otro lado, los interruptores de límite TD2 y TD1 no permiten la operación de los botones adelante y reversa al mismo tiempo. 
+En el ámbito de la electrónica se tienen diversos circuitos que nos permiten realizar las operaciones antes mencionadas, como el que se muestra, el cual permite realizar una inversión de giro a un motor de CD
+Los pulsos lentos generados por el circuito integrado LM 55528 son amplificados en corriente para excitar las bobinas de los relevadores los cuales forman una llave de cruce que alimenta el motor con una fuente de poder diferente a la del circuito de control. 
+Obviamente las bobinas de estos relevadores determinarán el voltaje del circuito oscilador; pero la capacidad de amperaje para manejar al motor la determinan la capacidad de los contactos del relevador, ya que esta es independiente de la parte de control. 
+
+¿Cuál es la operación de tomar o ensamblar?
+Operación de tomar, dejar, transferir o ensamblar. 
+Cuando en los procesos se requiere de tomar o dejar, transferir y/o ensamblar piezas, se pueden utilizar varias herramientas entre las que podemos mencionar: las tenazas, los magnetos o la succión.   Cada una de estas herramientas está asociada a diversos elementos y dispositivos de control que permiten su operación. 
+Las tenazas también llamadas pinzas o gripper en el idioma inglés, son usadas en la industria tanto en procesos manuales como en procesos automáticos, en estos, principalmente son los elementos finales de los robots industriales, es una herramienta que está unida a la muñeca, se utiliza para tomar y sujetar un objeto o una pieza de trabajo y llevarla de un punto a otro. 
+Otra forma de transferir materiales es mediante el uso de grúas, que se pueden clasificar en móviles y fijas; Dentro de las primeras las encontramos sobre cadenas u orugas y sobre ruedas o camión; Dentro de las segundas encontramos a las llamadas grúas puente o de pórtico, las de torre, la de horquilla la elevadora o montacargas. 
+A cada una de las grúas mencionadas, se le puede adaptar un electroimán en la polea inferior, por lo que reciben el nombre de grúas electromagnéticas o electroimán, las cuales utilizan la energía electromagnética en una gran varilla de metal que pose grandes espiras de cable conductor de alambre, conectadas a baterías u otras fuentes que generen energía eléctrica. 
+En este tipo de grúas el campo magnético puede ser manipulado en un amplio rango mediante el control de la corriente eléctrica.
+Otro medio utilizado para llevar de una estación de trabajo a otros materiales es el de la succión que en conjunto con el efecto R nos permite el transportar de dichos materiales. 
+
+¿Cuál es la aplicación de la operación de tomar o ensamblar?
+Apoyándonos en las maquetas de la empresa Astriane describiremos tanto las operaciones de transferencia de materiales, así como la aplicación de los elementos de entrada, salida y de control en un proceso automatizado el cual nos llevara al ensamble de un producto manufacturado. 
+El sistema Astriane está conformado por tres maquetas denominadas: 
+El sistema de succión tipo Venturi. 
+El sistema de transferencia Peleric. 
+El sistema de ensamble Majoric. 
+
+¿Qué es el sistema de succión tipo Venturi?
+Sistema de succión tipo Venturi. 
+Un Venturi se compone de un eyector que, alimentado con aire comprimido, 	causa una 	depresión 	en 	un 	orificio 	practicado perpendicularmente al conducto, asociado a un juego de ventosas, el Venturi permite aspirar todo tipo de piezas y es muy usado en las aplicaciones de ensamble automatizado.
+A continuación, describiremos brevemente la conexión y operación del sistema de succión tipo Venturi. 
+Su alimentación puede ser suministrada a través de válvulas distribuidores del tipo monoestables 5/2, dado que solo hay un único orificio que alimentar se utiliza una única vía del distribuidor tapándose.
+Cuando se acciona el botón pulsador la posición de la válvula 5/2 cambia de estado y permite la entrada del aire al generador de vació, lográndose una aspiración a través de la ventosa.
+Una aplicación del Venturi la podemos describir mediante la operación de la maqueta didáctica, la cual consta, además del generador de vació, de la válvula 5/2, la ventosa flexible, de un vacuostato que permite constatar que existe el vació, de dos cilindros neumáticos los cuales permiten el movimiento de desplazamiento accionadas con dos válvulas distribuidoras 5/2 y de un botón de control.
+La operación que se realiza consiste en tomar una pieza de la posición 1 y dejarla en la posición 2, para lo cual se requiere conectar todos los elementos a una alimentación neumática y eléctrica.
+El requerimiento de presión es de 6 bares de aire comprimido filtrado. 
+Para controlar la operación se utiliza un controlador, y la conexión
+El procedimiento por seguir es el siguiente. Al accionar el botón de inicio el programa del PLC previamente cargado ordena al cilindro A, avanzar a la posición 1, al llegar a esta se ordena al cilindro D bajar su embolo para tomar la pieza, una vez en posición se ordena al Venturi que succione para tomar la pieza, y luego se ordena que el cilindro D regrese, y después al cilindro A se colocara en la posición 2, se ordena que el cilindro D baje para dejar la pieza y luego sube para terminar el ciclo.
+
+¿Qué es el sistema de transferencia Peleric?
+Sistema de transferencia Peleric. 
+Las industrias de proceso son tal vez los lugares en donde se emplean con mayor frecuencia los sistemas de transferencia, ya que un producto puede necesitar desplazarse a diferentes estaciones de trabajo.  El desplazamiento puede ser realizado por medio de bandas ó cintas transportadoras operadas por motores paso a paso, por medio de brazos mecánicos o por medio de un sistema de transferencia a base de elementos neumáticos que acciona una placa porta objetos, como el sistema de transferencia de placa denominado Peleric, el cual describimos a continuación. 
+El sistema de transferencia Peleric muestra la operación de dos cilindros neumáticos operados por electroválvulas y controladas mediante un PLC que recibe información de un grupo de sensores fin de carrera. 
+La tarea se realiza cuando se acciona el cilindro T con un movimiento de su embolo positivo hacia la izquierda, el cual en su extremo exterior tiene colocado el cilindro I con un movimiento de su embolo positivo hacia bajo que se inserta en un orificio denominado barreno de registro.
+Una vez activado el cilindro T su embolo sale y llega al siguiente barreno de registro, en ese momento sale el embolo del cilindro e inserta en el barreno de registro
+Una vez realizado lo anterior el cilindro T regresa a su posición de reposo llevando consigo al cilindro I, y la placa porta objetos), en esa posición el embolo del cilindro I regresa a su posición de reposo, la alimentación eléctrica es mediante una fuente de 24 VDC, y la neumática mediante aire comprimido a una presión de 6 bares.
+La conexión neumática del sistema Peleric tiene dos formas de conexión, una es por medio de electroválvulas monoestables39 y la otra por medio de electroválvulas biestables
+El diagrama de la conexión visualiza a los cilindros T e I en estado de reposo al cilindro T tiene su vástago adentro y al cilindro I tiene su vástago fuera. 
+Si se usan las electroválvulas biestables se debe reposicionar el estado de los cilindros en forma manual. 
+Se pueden conectar los botones de mando de la consola de control directamente en paralelo sobre las bobinas de las electroválvulas. 
+El software permite generar un ciclo de avance ya sea por medio de un control manual o por medio de un control automático, este último se puede operar mediante un ciclo automático o por medio de una acción paso a paso. 
+
+¿Qué es el sistema de ensamble Majoric? 
+Sistema de ensamble Majoric. 
+En la industria el proceso es necesario ensamblar varias piezas para tener un producto terminado.   El ensamble se puede realizar por medio manual o por medio automático, pero ambos son la consecuencia de una serie de tareas realizadas dentro de una cadena de producción la cual tiene como finalidad entregar un producto de calidad. 
+El ensamble de una pieza en forma automática lo podemos realizar por medio de brazos mecánicos o por medio de sistemas eléctricos-neumáticos como el sistema de ensamble Majoric.
+El sistema de ensamble Majoric muestra la completa operación del ensamble y fijación de autos en miniatura mediante un sistema electroneumático y controlado por un PLC que recibe información de un grupo de sensores. 
+Su alimentación eléctrica es de 127 VCA, 60 Hz.  Y consume 50 W. 
+Su alimentación neumática es a través de un compresor que proporciona una Presión de 6 bares de aire comprimido filtrado, Con un consumo neumático 100 l/min42 en ciclo automático.  La duración del ciclo tarda 25seg.  Durante los cuales son ensamblados 5 coches. 
+El nivel sonoro de presión acústico es menor a 70 Decibeles (Db). 
+
+
+¿Cuántos subsistemas tiene el sistema de ensable Majoric?
+El sistema tiene cuatro subsistemas actuando en conjunto, siendo estos la parte operativa del sistema, es decir la parte operativa del sistema se forma de todos los complementos actuando sobre la materia prima para darle un valor agregado. 
+Los subsistemas realizan las siguientes tareas: 
+Subsistema 1 Realiza la tarea de transferencia que permite el desplazamiento de los elementos (carrocería y chasis en las distintas estaciones de trabajo 
+Subsistema 2 	Realiza la tarea de montaje de las ruedas 
+Subsistema 3 Realiza la tarea de montaje del chasis a las carrocerías y ruedas 
+Subsistema 4 Realiza la tarea reensamblar y fijar a base de presión el conjunto de carrocería y chasis 
+Cuando se habla de tarea debemos de entender que es un trabajo perfectamente definido, de corta duración, destinado a traer un valor añadido a la materia prima. 
+La suma de los valores añadidos de todas las tareas que fueron realizadas nos lleva a la creación de un producto final.   Todo esto es con el objetivo de optimizar el proceso de producción. 
+Ahora bien, toda tarea debe ejecutarse con la mayor calidad, a la brevedad posible y el en momento oportuno. 
+
+
+¿Cómo se conforma un sistema de control automático?
+Sistemas de control automático. 
+Todo sistema de control automático está formado por cuatro componentes básicos. 
+⮚El sensor. - 	Conocido como el elemento primario. 
+⮚El transmisor. -  Conocido como elemento secundario. 
+⮚El controlador. -  Considerado el cerebro del sistema de control. 
+⮚El actuador. - 	Conocido como el elemento final de control. 
+La representación mediante diagramas de bloques del sistema de control es la siguiente: 
+—------------------------> —--------------------------> —------------------------>
++--------+------------+-------------+----------+
+| Sensor | Transmisor | Controlador | Actuador |
++--------+------------+-------------+----------+
+
+¿Qué componente se utilizan para el control automático?
+Los componentes mencionados realizan tres operaciones básicas, siendo estas.
+a) Medición. - 	Se realiza a la variable que se controla y se 	hace mediante la combinación del sensor y 	transmisor. 
+b) Decisión. - La realiza el controlador en base a la medición, para mantener a la variable en el valor deseado. 
+c)Acción. - La realiza el elemento final de control en base a la decisión. 
+El objetivo del sistema de control automático es utilizar la variable manipulada para mantener a la variable controlada en el punto de control a pesar de las perturbaciones. 
+Con lo anterior mencionado nos podemos dar cuenta que cuando hablamos de dispositivos de control nos referimos a elementos de mando. 
+Mando tiene varias definiciones, Pero de acuerdo con la norma DIN 19226 
+Mando significa aquel suceso que ocurre en un sistema en el cual fluyen uno o varios parámetros de entrada y que permite dirigir sobre uno o varios parámetros de salida una lógica propia del sistema.
+La palabra mando está asociada a la palabra Control y este se ha hecho imprescindible en todas las ramas de la industria mediante los diversos sistemas de control automático. 
+Dichos sistemas integran varias disciplinas, como la neumática, la hidráulica, la electricidad y la electrónica. 
+
+¿Cuál es la clasificación del mando?
+El mando se puede clasificar mediante diversos criterios, así si pensamos en la forma de representar la información, el mando se clasifica en. 
+Mando Analógico. -  Es aquel que procesa las señales en forma 	análoga, es decir en forma continua. 
+Mando Digital. - 	Es aquel que actúa durante el acondicionamiento 	de las señales y procesa información numérica 	mediante dispositivos digitales como contadores memorias, unidades de cálculo etc. 
+Mando binario. - 
+Es aquel que procesa señales binarias, el control funciona como una unidad de enlace de tiempo y de memoria entre la señal de entrada binaria y la salida binaria. 
+Otra forma de clasificar al mando es si pensamos en la forma en que el control procesa las señales, y así tenemos. 
+Mando Sincronizado. -  Es aquel en que el 	acondicionamiento de las señales se produce de modo sincronizado con una señal temporizada. 
+Mando Asíncrono. - Es aquel que trabaja sin señal temporizada, las señales cambian si solo sí cambian las señales de entrada. 
+Mando Lógico. - Es aquel que mediante los efectos de las operaciones booleanas se coordinan los estados de las señales de salida con los estados de las señales de entrada. 
+Mando secuencial. - Es aquel que debe de cumplir con pasos 	obligatorios, la conmutación de un paso hacia el siguiente se efectúa en función de las condiciones para dicha conmutación. 
+El mando secuencial se clasifica a su vez en: 
+⮚Mando secuencial controlado por el tiempo. 
+⮚Mando secuencial controlado por el proceso. 
+En el primero las condiciones de conmutación dependen exclusivamente 
+del factor tiempo y esto se puede lograr con dispositivos temporizadores, contactores de tiempo o rodillos de giro continuo y constante. 
+En el segundo las condiciones de conmutación se producen exclusivamente en función de las señales que genera el proceso a controlar. 
+
+¿Cómo se clasifican los sistemas de control?
+Clasificación de los sistemas de control. 
+Las industrias de proceso son tal vez los lugares en donde se emplean 
+con mayor frecuencia los sistemas de control, ya que un producto 
+manufacturado debe tener dos aspectos fundamentales: 
+⮚ La calidad. 
+⮚ La cantidad. 
+Con el auge que adquiere el uso de las máquinas en la industria donde 
+se producen y se transforman las materias primas, la aplicación del 
+control cobra una nueva dimensión por que un control pronto y eficaz 
+mejora la calidad del producto, reduce desperdicios y permite que el 
+proceso sea operado con seguridad. 
+Los sistemas de control se pueden clasificar en: 
+Sistema de control de lazo abierto. 
+Sistema de control de laza cerrado. 
+
+¿Qué es el sistema de control de lazo abierto?
+Sistema de control de lazo abierto. 
+Es aquel que una vez activado este continuara operando hasta que se le 
+apague manual o automáticamente.  Los cambios en el sistema controlado (temperatura, presión, nivel. Etc.), no tendrán influencia sobre el flujo de energía.   Por ejemplo: 
+Un calefactor, el cual calentará una habitación sin tomar en cuenta la temperatura actual y lo hará hasta ser apagado. 
+Los aspersores de riego para jardín estarán en funcionamiento hasta que el operador cierre la llave. 
+La naturaleza del control de lazo abierto es que no se controla la operación del sistema. 
+Las ventajas de este sistema son su bajo costo, no necesitan mucho mantenimiento y son fáciles de operar. 
+La desventaja es que no toman en cuentas las condiciones y dependen del factor humano. 
+
+¿Qué es un sistema de control de lazo cerrado?
+Sistema de control de lazo cerrado. 
+En estos sistemas queremos hallar un modo de controlar el flujo de masa y/o energía hacia el sistema a controlar para ello tómanos la diferencia entre el valor deseado y el valor real medido en el proceso. 
+El sistema debe vigilar constantemente esta diferencia.  Si la diferencia es lo suficientemente grande el controlador automático realiza una acción correctora, Así podemos sobreponernos a las perturbaciones que sacan al sistema de su equilibrio. 
+Como podemos ver la ventaja del sistema es que es automático, puede corregir cualquier perturbación, no depende del ser humano. 
+Su desventaja es que puede caer en la inestabilidad si tiene que hacer muchas correcciones.  
+
+¿Qué son los robots industriales?
+Fundamentos y principios de los robots industriales. 
+Las limitaciones del ser humano combinadas a su fragilidad física y restricciones para trabajar en ambientes hostiles lo han motivado para desarrollar sistemas mecánicos y automáticos. 
+Los dispositivos que amplifican las fuerzas de los seres humanos toman la forma de máquinas y existen cinco principales que se mencionan a continuación. 
+⮚La palanca. 
+⮚La rueda y el eje. 
+⮚La polea. 
+⮚La cuña. 
+⮚El tornillo. 
+La máquina se puede definir como el intermediario entre la potencia motriz y aquellas partes que realmente llevan a cabo los movimientos necesarios para realizar el trabajo requerido. En otras palabras, la máquina es un transformador de energía, convirtiendo a esta en una forma que resulta adecuada para realizar una actividad. 
+La capacidad de transformación de la máquina no es infinita, es decir, las capacidades de los seres humanos para realizar un trabajo dado son un serio problema que las máquinas no pueden resolver por si solas por lo que es necesario que el poder muscular sea reemplazado por otras fuentes de energía que transformen un tipo de energía natural en otra energía con mayor uso directo, esto dio como resultado la invención de los motores de combustión, los molinos de viento, los motores eléctricos. 
+Con la invención de las máquinas mencionadas se entra a la era de la mecanización que se puede definir como el uso de las máquinas para llevar a cabo el trabajo de personas o animales, la siguiente etapa del progreso tecnológico es la automatización. 
+
+¿Cómo se divide el control automático?
+La automatización libra al ser humano de la guía, corrección y control de las máquinas, y es interesante este último concepto, el control y en particular el automático que actúa solo sin la intervención humana. 
+El control automático de divide en: 
+⮚Control del orden de los eventos. 
+⮚Control de la variable física. 
+Control del orden de los eventos. 
+La característica principal de este tipo de control es que se deben de programar para que puedan realizar una secuencia determinada de eventos, ahora bien, como cualquier sistema de control se debe tener un controlador, es decir un cerebro que decida qué hacer. 
+
+¿Cómo se clasifican los controladores?
+Los controladores se pueden clasificar en: 
+⮚Controladores basados en tiempos. 
+⮚Controladores basados en movimientos o eventos. 
+La programación de los controladores basados en tiempos se puede realizar mediante: 
+Árboles de levas. - Gira a una velocidad constante como las manecillas de un reloj, la    sincronización de cada movimiento está determinada por la posición angular relativa de las bielas. 
+Selector unitario y Tableros de conexiones. - El selector unitario avanza a 	una velocidad constante de contacto a contacto, cuando 	se 	cierra 	un 	contacto 	se 	activa 	la 	columna 	correspondiente del tablero de conexiones. 
+Cintas perforadas. - La cinta puede hacerse pasar a través de la cabeza lectora a una velocidad constante o a intervalos de tiempo espaciados en forma regular. 
+
+¿Qué es la programación de controladores?
+La programación de los controladores basada en eventos utiliza la terminación de uno como señal para iniciar el siguiente, su ventaja principal es la de saber que tan bien se está llevando a cabo una actividad en particular, el programa se detiene cuando sus sensores dejan de indicar la conclusión satisfactoria de cualquier parte de la secuencia.   La información se retroalimenta de la actividad al controlador y este es el primer paso hacia la maquina inteligente. 
+
+¿Qué es el control de la variable física?
+Control de la variable física. 
+Cuando un controlador no tiene conocimiento de los resultados de sus propias acciones, se conoce como un controlador de malla abierta. 
+Cuando la información relacionada con sus acciones se retroalimenta de la actividad al controlador, se conoce como controlador de malla cerrada. 
+Basado en esta información se puede decir que los controladores basados en tiempos son de malla abierta y los controladores basados en movimientos son de malla cerrada. 
+Volviendo a muestro tema de control de la variable física esta se refiere al control de las principales variables que intervienen en un proceso como puede ser: 
+⮚La velocidad. 
+⮚La temperatura. 
+⮚La presión. 
+⮚La intensidad de luz. 
+⮚El flujo, etc. 
+
+¿Qué es un sistema de retroalimentación negativa?
+Un sistema de control de malla cerrada debe realizar tres operaciones principales la medición, la detección de errores y el accionamiento, la detección de errores requiere que la salida se esté comparando constantemente y esto se logra mediante la realimentación negativa. 
+Los sistemas realimentados negativamente se pueden clasificar en tres grandes grupos. 
+Servomecanismos. - Se usan para el control de la variable cinemática. 
+Controles de proceso. - Se usan para el control de las variables físicas. 
+Reguladores. - Se usan en sistemas que tienen sus entradas fijas. 
+
+¿Qué es Automatización?
+Automatización. 
+La palabra automatización proviene de la contracción de los términos en ingles Automatic Motivación (Motivación Automática), y fue usada por primera vez en la década de los cuarenta por la compañía Ford Motor Company para describir la operación colectiva de muchas máquinas interconectadas, 	el 	esfuerzo 	humano 	solo 	era 	requerido 	para supervisión. 
+La automatización la podemos definir como el Desempeño de operaciones automáticas dirigidas por medio de comandos programados con una medición automática de la acción, retroalimentación y toma de decisiones. 
+Lo anterior quiere decir que la automatización consiste en un programa para determinar el orden de los eventos, así como para instruir al sistema de cómo debe llevarse a cabo cada uno de los pasos de la operación. 
+
+¿Qué es la robótica?
+Robótica.
+Los robots industriales surgen en 1954 cuando se patenta la transferencia automática de artículos por parte de George Devol en 1954, más tarde en 1962 la compañía Unimation Inc. produjo el primer robot industrial. 
+Se puede definir al robot industrial como un manipulador reprogramable con funciones múltiples, diseñado para mover materiales, partes, herramientas o dispositivos especializados a través de movimientos programados variables para el desempeño de diversas tareas. 
+Manipulación es el acto de sujetar, cambiar su posición y orientar a un objeto en el espacio, llevar a cabo lo anterior significa realizar seis movimientos independientes, tres son coordenadas ortogonales de referencia fijas y las otras tres son las rotaciones angulares alrededor de cada uno de los ejes de referencia. 
+Un robot requiere cuando menos de seis actuadores para cumplir lo mencionado, es decir que el robot es un manipulador y en la mayoría de los casos parecen brazos humanos, por lo que se les conocen como el brazo, la muñeca y la mano del robot, este último llamado “efector final”. 
+El brazo. - El brazo del robot (o manipulador) es la parte que se mueve. 
+La mano. - Elemento final se usa para asir partes o herramientas. La mano normalmente se le llama tenazas (Gripper en el idioma inglés). 
+El controlador -Es una computadora especializada que coordina los movimientos del robot. 
+Los manejadores - Estos consisten en una serie de circuitos electrónica que proporciona el poder a los motores del brazo del robot. 
+ El control manual. - Es el dispositivo usado para programar y supervisar los movimientos y funciones del robot. 
+
+¿Qué son los ejes de un robot?
+Los ejes del robot. 
+El brazo de un robot puede moverse a varias posiciones porque tiene junturas que permiten a su brazo doblarse como el brazo de una persona. Estas junturas también se llaman ejes. El movimiento de una juntura de un robot puede ser en línea recta o rotatoria. 
+La mayoría de los robots tiene de 3 a 6 ejes. Y pueden ser clasificados en dos grandes grupos: 
+▪Los ejes del cuerpo y 
+▪Los ejes de la muñeca. 
+Los ejes del cuerpo permiten al robot mover su mano hacia una cierta posición. Estos ejes son frecuentemente llamados la cintura, el hombro, y el codo. 
+Los ejes de la muñeca se llaman pitch, roll, y yaw, que traducidos al español pueden significar literalmente: 
+Para pitch, lanzar, tirar o grado de inclinación. Para roll, rodar, enrollar, bobina o carrete. Para yaw, guiñar o guiñada. 
+Las definiciones mencionadas no representan realmente una explicación de los ejes de la muñeca por lo que consideraremos que a la muñeca de un manipulador le corresponden los siguientes movimientos o grados de libertad: giro (hand rotate), elevación (wrist flex) y desviación (wrist rotate).
+Las tenazas (Gripper en el idioma inglés), no es considerado un eje oficialmente. 	Aunque 	algunos 	fabricantes 	mencionan 	al 	gripper incorrectamente como un eje en sus folletos. 
+Los tipos del robot son clasificados según el número de ejes, el tipo de mando, El tipo de manejador, y por su geometría45, tema del que empezaremos a describir. 
+
+¿Qué es la geometría del robot?
+La geometría del robot. 
+Es la forma en que pueden combinarse o articularse los ejes de un robot, frecuentemente son llamadas las coordenadas geométricas, porque son las que describen los movimientos de los ejes del robot. 
+Las principales geometrías del robot son: 
+⮚Cartesiano. 
+⮚Cilíndrico. 
+⮚Polar (o esférico). 
+⮚Revolución (revolute). 
+El robot de coordenadas Cartesianas (a) tiene la libertad para moverse en línea recta. Con movimientos horizontales y verticales. 
+El robot de coordenadas Cilíndricas (b), combina los movimientos en línea rectos con los movimientos rotatorios. Normalmente, esta máquina tiene un movimiento rotatorio (la cintura) y dos en línea recta o movimientos lineales. El movimiento de estas coordenadas describe a un cilindro. 
+El robot de coordenadas polares (c), tiene dos movimientos rotatorios (la cintura y hombro) y un movimiento lineal. Estos tres movimientos describen a una esfera. 
+El robot de coordenadas de revolución (d) coordina sus movimientos de tal forma que parecen los movimientos de un ser humano. Articulado es otro término para el robot de coordenadas de revolución. 
+
+¿Cómo se manejan los ejes de brazo de un robot?
+Los ejes del brazo de un robot son manejados por actuadores. Un actuador convierte energía de algún tipo en un movimiento mecánico. Los robots de hoy usan uno de los siguientes tres tipos de energía para manejar sus actuadores: 
+∙La energía Neumática. 
+∙La energía Eléctrica. 
+∙La energía Hidráulica. 
+
+¿Cómo se controla un robot?
+Controles. 
+El mando de los actuadores de un robot puede ser logrado por dos métodos: 
+Servos controlados. - 
+Son robots que usan sensores en cada eje para decirle al controlador qué posición exactamente esta. 
+
+No-servo controlados. - Es aquel robot que usa interruptores de límite a los extremos del viaje de cada eje para que el controlador sepa cuando un actuador está en una o dos posiciones, siendo estas cuando se arranca o cuando termina su movimiento. 
+Con las herramientas apropiadas, este robot puede ocuparse de trabajos como el ensamble de partes, carga y descarga, la inspección, y muchos otros. 
+Las herramientas pueden ser una tenaza (gripper), una sonda, un taladro u otro dispositivo conveniente. 
+
+¿Cuáles son las consideraciones de seguridad de un robot?
+La seguridad alrededor de los robots. 
+La seguridad juega un papel importante en la sociedad moderna de hoy. Los semáforos, los cinturones de los asientos de los autos, la ropa y equipo de protección, nos hacen trabajar o adiestrar con seguridad. 
+Las reglas de seguridad son otra manera de evitar la lesión. Y esto es especialmente importante al trabajar alrededor de los robots. 
+Los robots son máquinas muy diferentes. Tradicionalmente, las máquinas automatizadas duras tienden a repetir una cierta serie de movimientos una y otra vez. Pero los robots pueden programarse para realizar muchas tareas diferentes y pueden cambiar rápidamente de una tarea a otra. 
+Por ejemplo, cuando obsérvanos a un robot se le puede ver repetir una serie de movimientos y puede uno sentirse seguro, ya que se puede predecir su próximo movimiento. 
+Entonces de repente una condición cambia, como cuando el robot encuentra una parte de desecho. Esto podría activar una nueva serie de movimientos para quitar la parte de desecho del área de trabajo. Cualquier persona que este cerca del robot podría dañarse, aunque aparentemente su posición sea segura. 
+Esta flexibilidad hace una máquina útil al robot en la industria de hoy. Pero esta misma flexibilidad debe hacer a cualquiera persona trabajando alrededor de los robots mucho más cuidadosa y deben seguir los procedimientos de seguridad para evitar la lesión. 
+Para resumir la seguridad en un robot, sea consciente de sus ambientes y nunca asuma que un robot está apagado y no se moverá. 
+
+¿Que medidas de seguridad se toma en robots?
+La seguridad en la célula de trabajo 
+Como muchas otras máquinas automatizadas, los robots no trabajan solos, trabajan con herramientas, con alimentadores de partes, e incluso con otras máquinas, por lo que el robot y el equipo dentro de él debe estar destinado dentro de un área de trabajo. A esta área de trabajo se le llama célula de trabajo. 
+La célula de trabajo debe diseñarse para que las personas no puedan entrar en ella mientras el robot está operando. 
+Dependiendo del tipo de aplicación, uno o más de los dispositivos siguientes se usan para proteger a las personas de la lesión alrededor de las células de trabajo de un robot. 
+La parada de emergencia. - 	Los operadores que trabajan con un robot 	deben tener el acceso a un dispositivo llamado Botón 	de Parada de Emergencia. Este dispositivo debe 	interrumpir la energía del robot en todos los aspectos. 
+Los botones de parada de emergencia siempre deben estar al alcance de cualquier persona que está cercana o en el trabajo del área celular. 
+El botón de parada de emergencia localizado en el control manual no debe ser un suplente para lo mencionado anteriormente. Se usa para detener sólo al robot. 
+Barricadas. - 	las barreras Físicas también pueden proteger a las 	personas del robot, pueden usarse cadenas o paredes 	alrededor del área de trabajo del robot para restringir 	el acceso al robot. 
+Cortinas de luz. -  Algunas fábricas limitan el acceso a la célula de trabajo mediante sensores fotoeléctricos de luz, cuando se interrumpe la luz por una persona que entra en el área defendida, la cortina de luz actúa como un botón de parada de emergencia y detiene el robot. 
+Esfera de seguridad. -  Otra medida de seguridad popular es la esfera de seguridad eléctrica, estas esferas se diseñan con interruptores de piso, cuando alguien camina sobre ellos manda una señal al controlador y este detiene el funcionamiento inmediatamente. 
+Cintas y señales. -  las señales deben ponerse alrededor de la célula de trabajo de robot. . 
+deben seguirse ciertas precauciones para evitar la posible lesión. Éstas incluyen: 
+⮚Nunca use la ropa suelta, o lazos alrededor del robot. 
+⮚El pelo largo debe atarse al trabajar. 
+⮚Conozca donde se localiza la parada de la emergencia y como se 	debe usar. 
+⮚Evite introducir dedos y manos en el robot cuando el  controlador este encendido. 
+⮚No opere el robot a menos que usted está familiarizado con su 	funcionamiento, o tenga el un instructor. 
+⮚Use gafas seguridad en todo momento cuando usted este cerca de la célula de trabajo del robot. 
+⮚Separe la mesa donde está el robot de la pared. 
+⮚Verifique que no hay ningún obstáculo que interfiera con el movimiento del robot. 

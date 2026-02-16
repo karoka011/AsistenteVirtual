@@ -1,0 +1,93 @@
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca del concepto de microprocesador, elementos básicos de un microprocesador, buses de direcciones, de datos y de control, programación del microprocesador, pipelining, operaciones de un microprocesador, arquitectura del microprocesador ocho mil ochenta y seis, empresa líder de microprocesador, progreso tecnológico del microprocesador.
+
+¿Qué es el microprocesador?
+El microprocesador.
+Es un circuito integrado digital que puede programarse con una serie de instrucciones para que realice diversas operaciones con los datos. Un microprocesador es la CPU de una computadora. Pueden llevar a cabo operaciones aritméticas y lógicas, desplazar datos de un lugar a otro y tomar decisiones basándose en ciertas instrucciones.
+
+¿Cuáles son los elementos básicos de un microprocesador?
+Elementos básicos.
+Un microprocesador está compuesto por varias unidades diseñadas cada una de ellas para realizar un trabajo específico. Las unidades específicas, junto con su diseño y organización se denominan arquitectura del microprocesador. La arquitectura determina el conjunto de instrucciones y el procedimiento que se sigue para ejecutar esas instrucciones. 4 unidades básicas que son comunes a todos los microprocesadores son las siguientes:
+La unidad aritmética Lógica ALU
+El decodificador de Instrucciones
+La matriz de registros.
+La unidad de control
+
+¿Qué es la Unidad Aritmética Lógica ALU?
+La ALU
+es el componente de procesamiento encargado de realizar operaciones aritméticas y lógicas por medio de la microunidad de control. Estas operaciones incluyen suma, resta, multiplicación, y divisón, así como operaciones lógicas como AND, OR, NOT, entre otras. Además, puede realizar muchos otros tipos de operaciones. Los datos con los que trabaja la ALU provienen de la matriz de registros.
+
+¿Qué es el decodificador de instrucciones
+El decodificador de instrucciones
+Puede considerarse parte de la ALU, ya que las instrucciones y su decodificación son cruciales para la operación de un microprocesador. El microprocesador lleva a cabo una determinada tarea bajo el control de una serie de programas que están compuestos por instrucciones almacenadas en memoria. El decodificador de instrucciones toma cada instrucción binaria en el orden en el que aparece en la memoria y la decodifica.
+¿Qué es la matriz de registros?
+La matriz de registros 
+Es una colección de registros contenidos en el microprocesador durante la ejecución de un programa. En ella se almacenan temporalmente los datos y las direcciones de memoria. Los registros que forman esta matriz almacenan los valores necesarios para la operación del procesador. La ALU puede acceder a los registros muy rápidamente, lo que permite que el programa se ejecute de forma más eficiente.
+
+¿Qué es la unidad de control?
+La unidad de control
+Está a cargo del procesamiento de las instrucciones una vez que se han decodificado, proporcionan las señales de temporización y de control para introducir y extraer datos en el microprocesador y para sincronizar la ejecución de las instrucciones
+
+¿Qué son los buses de direcciones?
+Buses de direcciones
+Los buses son las conexiones son las conexiones utilizadas en los microprocesadores para transferir datos, direcciones e instrucciones.
+El bus de direcciones es una “calle de una sola dirección” a través de la cual el microprocesador envía un código de dirección a la memoria u otro dispositivo externo. El tamaño o ancho del bus está especificado por el número de hilos conductores o pines. Los primeros microprocesadores tenían 16 líneas de direcciones que permitían seleccionar 65536 posiciones distintas de memoria.
+Cuantos mas bits compongan la dirección, mayor será el número de posiciones de memoria a las que se podrá acceder. El número de bits de direcciones ha aumentado hasta el punto de que “Pentium” dispone de 36 bits de direcciones y puede acceder a más de 68 gigas de posiciones de memoria.
+
+¿Qué es el bus de datos?
+El bus de datos
+Es “una calle de dos direcciones” a través de la cual se transfieren datos o códigos de instrucción hacia el microprocesador o se envían hacia el exterior los resultados de las operaciones o cálculos. Los microprocesadores originales tenían buses de datos de 8 bits, mientras que los microprocesadores actuales tienen buses de datos de hasta 64 bits.
+
+¿Qué es el bus de control?
+El bus de control
+Es utilizado por el microprocesador para coordinar sus operaciones y para comunicarse con los dispositivos externos. El bus de control dispone de señales que permiten leer y escribir datos en memoria o realizar una operación de entrada o salida en el instante adecuado. Las líneas de bus de control también se usan para insertar estados de espera especiales con el fin de adaptar a dispositivos más lentos y evitar la contienda de bus, una contienda puede producirse si hay 2 o más dispositivos intentando comunicarse a un mismo tiempo.
+
+¿En que consiste la programación de un microprocesador?
+Programación
+Todos los microprocesadores funcionan con un conjunto de operaciones básicas que implementan. Por ejemplo, el Pentium tiene centenares de instrucciones, las cuales pueden dividirse en variantes dentro de su conjunto general, organizándose en 7 grupos básicos que son:
+- Transferencia de datos
+- Aritméticas y lógicas
+- Manipulación de bits
+- Bucles y saltos
+- Manipulación de cadenas
+- Subrutinas e interrupciones
+- Control
+
+Cada instrucción consta de un grupo de bits que el microprocesador decodifica antes de ejecutar la instrucción. Estas instrucciones en código binario se denominan lenguaje máquina, y es el único tipo de lenguaje que el microprocesador reconoce. Las primeras computadoras se programaban escribiendo esas instrucciones directamente en lenguaje máquina, lo que era un trabajo muy tedioso y propenso a errores. Este método primitivo de programación en código binario ha evolucionado hasta convertirse en una forma mucho más elaborada en la que las instrucciones codificadas se representan mediante palabras similares a las del idioma inglés, con el fin de formar lo que se conoce como lenguaje ensamblador.
+
+
+
+¿Cuál ha sido el progreso del microcontrolador?
+Progreso Tecnológico
+El primer microprocesador fue el Intel 4004, presentado en 1971. Básicamente, lo único que podía hacer era sumar y restar en bloques de 4 bits.
+En 1974, el Intel 8080 contaba con 6,000 transistores, un bus de datos de 8 bits y funcionaba con una frecuencia de reloj de 2 MHz. Este microprocesador podía ejecutar hasta 64 MIPS (Millones de Instrucciones por Segundo).
+La familia Intel ha evolucionado desde el 8080 pasando por varias generaciones de procesadores distintos, hasta llegar al Pentium 4. Este último microprocesador contiene 42 millones de transistores, un bus de datos de 64 bits y funcionaba con una frecuencia de hasta 3 GHz o más. Podía ejecutar hasta 1,700 MIPS.
+El número de transistores disponibles en un microprocesador tiene un impacto importante sobre sus prestaciones y sobre el tipo de tareas que puede llevar a cabo.
+Por ejemplo, el gran número de transistores que pueden incorporarse en un solo chip ha hecho posible el desarrollo de una tecnología denominada System on Chip (SoC), que permite integrar múltiples funciones en un solo componente.
+
+¿Qué es el Pipelining?
+Pipelining.
+Básicamente, esta tecnología permite que en un momento determinado haya más de una instrucción en proceso de ejecución. Así mismo los microprocesadores modernos disponen de múltiples decodificadores de instrucciones cada uno con su propia Pipelining. Esto permite procesar simultáneamente varios flujos de instrucciones.
+
+¿Cuál es la empresa mas avanzada en microprocesadores?
+Una familia específica de microprocesadores.
+La empresa Intel a experimentado enormes cambios a lo largo de los años, evolucionando y manifestándose esa evolución tanto en términos de velocidad como de complejidad. A lo largo de este proceso evolutivo todos los procesadores más modernos responden a las mismas instrucciones que los dispositivos originales.
+
+
+
+
+¿Cuáles son las operaciones básicas de un microprocesador?
+Operación Básica.
+En microprocesador ejecuta un programa pasando repetidamente los 3 pasos siguientes.
+1.- Extrae una instrucción de la memoria y la coloca en la CPU.
+2.- Decodifica la instrucción, la instrucción requiere alguna otra información. En el paso de decodificación, se actualiza el contador de programa para que apunte a la instrucción siguiente
+3.- Ejecuta la instrucción. Los resultados se devuelven a los registros y a la memoria
+
+¿Cuál es la arquitectura del microprocesador ocho mil ochenta y seis?
+Microprocesador 8086/8088
+La arquitectura del microprocesador 8086/8088 proporciona dos unidades internas separadas:
+La unidad de ejecución (EU) ejecuta las instrucciones, realiza operaciones aritméticas y lógicas, y maneja los registros internos.
+La unidad de interfaz de bus (BIU, Bus Interface Unit) implementa la interfaz con los buses del sistema, se encarga de extraer las instrucciones, obtener los operandos y escribir los resultados.
+La BIU realiza todas las operaciones de bus bajo control de la unidad de ejecución. Por ejemplo, gestiona las transferencias de datos desde o hacia la memoria, así como las operaciones de entrada y salida.
+Mientras la EU está ejecutando instrucciones, la BIU se anticipa y extrae más instrucciones de la memoria. Esta acción se denomina precarga y permite al procesador ejecutar instrucciones al mismo tiempo que se están extrayendo las siguientes, eliminando así los tiempos de inactividad.
+Las instrucciones precargadas se almacenan en una memoria interna de alta velocidad denominada cola de instrucciones, la cual permite a la BIU mantener el suministro de instrucciones constante, sin necesidad de esperar a que la EU termine de operar.

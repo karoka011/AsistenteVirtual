@@ -1,0 +1,159 @@
+PLC’s
+La automatización como medio para lograr mayor productividad
+Vivimos en una era de profundas transformaciones, industrial y profesional están sufriendo cambios y evoluciones día con día, los términos utilizados en nuestro vocabulario están aumentando y enriqueciéndose constantemente palabras tales como: internet, inteligencia artificial, redes sociales, software, hardware y muchas más se han vuelto no sólo más familiares, sino más tangibles. La segunda mitad del siglo XX se ha caracterizado por el paso acelerado del avance tecnológico.
+
+Sin embargo toda evolución tecnológica y del conocimiento que pudiese tener el hombre no tendría ninguna trascendencia sino se hubiera puesto al servicio del hombre.
+Desde el inicio de la mecanización a principios del siglo XIX la gente en general aceptaba que el bajón era el símbolo de poder y representaba el primer paso del paradigma que tendría la electricidad y la energía atómica sobre generaciones posteriores. La fuerza del vapor liberaba al hombre amplificando su fuerza y contribuyendo con él para realizar tareas necesarias que requieran un esfuerzo físico mayor.
+
+Sin embargo cuando charles Babbage diseñó una máquina movida por vapor que según el mecanizará el pensamiento, mucha gente consideró que era raras sus propuestas, no obstante que él perseguía la idea de liberar al hombre de los aspectos más tediosos del pensamiento; la segunda era industrial, se inició a fines del siglo XIX y principios del siglo XX con el descubrimiento de la electricidad, se impulsaron motores eléctricos, se movieron máquinas y aparatos, se extendió el uso de alumbrado y transporte eléctrico. Se aumentó la capacidad de manipulación de la energía eléctrica y el confort en la vida del hombre, de la misma manera se inició la era electrónica con el descubrimiento del efecto transistor en los semiconductores y como resultado se desató, lo que se conoce como la tercera ola ó la era posindustrial caracterizada por una sucesión vertiginosa de desarrollos tecnológicos aplicados en todos los ámbitos de nuestra vida.
+
+A raíz de ello se han transformado radicalmente Concepción del mundo y el curso de nuestro desarrollo existencial; nuestro concepto del bienestar, del trabajo e incluso de diversión, han adquirido el tinte inconfundible de la modernización y aún nuestras tradiciones, nuestros valores culturales, así como del medio ambiente han sufrido un cambio drástico como resultado, se desató lo que se conoce como la tercera ola o la era posindustrial considerada, por una sucesión vertiginosa de desarrollos tecnológicos, implicados en todos los ámbitos de nuestra vida.
+
+Definición de un PLC
+Es un programador lógico que controla los procesos industriales
+es un dispositivo programable lógico que se encarga de grabar la información para decodificar en algún dispositivo
+es un dispositivo electrónico encargado de automatizar las máquinas
+es un elemento de control que puede ser programable
+es la parte que recibe la orden y se encarga de mandarla a realizar para un objetivo
+
+Evolución al presente
+A mediados de la década de los 60 s la empresa general motors preocupada por los costos elevados qué implicaban los sistemas de control a base de relevadores, debido a los tiempos de palada por averías y la poca flexibilidad para adaptarse a las necesidades de producción de nuevos, estaban trabajando con la empresa digital corporation para obtener un sistema de control que respondiera a los siguientes requerimientos:
+Tenían que emplear electrónica estática
+adaptación al medio industrial es decir a las condiciones ambientales del lugar de producción
+debía ser programables en un lenguaje accesible para el operador y de fácil mantenimiento
+debían ser reutilizables
+
+según R.E Moseley considerado el padre de los autómatas programables, fue una casualidad que ellos la firman Bedolfrt Associated desarrollarán un producto qué respondiera a las especificaciones anteriores ya que no habría tenido contacto con general motors que posteriormente sería su primer cliente.
+
+De hecho, la colaboración entre general motors y digital dio lugar a un equipo denominado PDP-14. Para qué en definitiva resultó un sistema programado, en el cual el programa se desarrollaba en un ordenador que proporcionaba el esquema del cableado, por qué se componía la memoria.
+El primer autómata programable trabajaba con una memoria de ferrita por tanto fácilmente programable y superaba las exigencias de general motors y no tardó en extenderse su empleo a otras industrias.
+
+El PLC nació como sustituto de los sistemas de control a base de relevadores y se mostró particularmente adaptado al control de las cadenas de montaje.
+
+La evolución seguida por el PLC se puede sintetizar en las siguientes etapas:
+los primeros equipos aparecen en 1968 emplean memoria de ferrita un procesador a base de circuitos integrados para constituir la unidad central su aplicación se centraba en la sustitución de circuitos a base de relevadores que controlaban máquinas o procesos, típicamente secuenciales.
+En la mitad de la década de los 70s incorporan la tecnología de microprocesador lo que permite aumentar sus prestaciones tales como:
+incorporación de elementos de interconexión hombre máquina
+manipulación de datos
+operaciones aritméticas
+comunicación de ordenadores
+la segunda mitad de la década de los 70s se caracterizan por una constante mejora de prestaciones y el desarrollo de elementos especializados:
+Incremento de la capacidad de memoria
+hay posibilidad de entregas y salidas remotas
+entradas y salidas analógicas y numéricas
+mejoras en el lenguaje de programación
+el desarrollo de las comunicaciones con periféricos
+
+La robótica, equipo de automatización y toda clase de computadoras incluyendo los PLC, alcanzaron muchos adelantos. Los programas del PLC llegaron a ser accesibles y comprensibles
+En la década de los 80s se han incorporado masivamente los avances de micro controladores consiguiendo:
+alta velocidad de respuesta
+reducción de las dimensiones por la mayoría de densidades en las agrupaciones de circuitos de entrada y salida
+entradas y salidas servocontroladas
+mayor capacidad de diagnósticos de funcionamiento
+capacidad de almacenaje de grandes cantidades de datos
+mejoras en el lenguaje: instrucciones de bloque, instrucciones de circuito matemático con datos de notación de forma flotante
+lenguajes alternativos: lenguajes de bloques, lenguaje de diagnóstico de fases o grafeet y lenguaje de alto nivel
+
+Componentes y operación interna de los PLC
+
+Se compone esencialmente de:
+Unidad Central de Procesamiento CPU
+módulo de entradas
+módulo de salidas
+
+El CPU
+es por decirlo así, la inteligencia del sistema ya que mediante la interpretación de las instrucciones del programa del usuario y en función de los valores de las entradas, activa las salidas deseadas.
+
+Módulo de entradas
+mediante el interfaz adapta y codifica de forma completamente por la CPU las señales procedentes de los dispositivos de entrada o captadores también tienen una misión de protección de los circuitos electrónicos internos del autómata, realizando una separación eléctrica captadores.
+
+Módulos de salida
+mediante el interfaz, que trabaja de manera inversa al módulo de entradas, es decir, decodifica las señales, procedentes del CPU, las amplifica y las manda a los dispositivos de salida o actuadores.
+Para que el PLC sea operativo son necesarios otros elementos tales como:
+fuente de alimentación
+terminal de programación
+periféricos
+interfaces
+
+La fuente de alimentación
+adapta la atención de la red a la de funcionamiento de los circuitos electrónicos internos del PLC, así como a los dispositivos de entrada.
+
+La terminal de programación
+el usuario utiliza para cargar en la memoria su programa.
+
+Los periféricos
+son aquellos elementos auxiliares físicamente independientes del PLC que se conectan al mismo para realizar una función específica.
+
+Las interfaces
+son aquellos circuitos o dispositivos electrónicos que permiten la conexión del PLC a los dispositivos periférico.
+
+Unidad de procesamiento o CPU
+está constituida por los siguientes elementos:
+procesador
+memoria
+circuitos auxiliares
+
+Procesador
+está constituido por el microprocesador, un generador de impulsos de onda cuadrada o de reloj, un chip auxiliar. Se monta sobre una placa de circuito impreso y junto al microprocesador todos aquellos circuitos integrados que lo componen, principalmente memorias RAM del sistema.
+
+Microprocesador
+es un circuito integrado a gran escala de integración LSI, que realiza una gran cantidad de operaciones que podemos agrupar:
+operaciones de tipo lógico
+operaciones de tipo aritmético
+operaciones de control de transferencia de la información dentro del PLC
+
+Los circuitos internos del microprocesador de 3 tipos:
+circuito de la ALU
+circuitos de la mitad de control
+buses
+
+Circuito de la ALU
+es la parte del microprocesador donde se realizan los cálculo funciones lógicas para controlar el PLC.
+
+Circuitos de la unidad de control UC
+organiza todas las tareas del microprocesador, por ejemplo: codifican la instrucción en código máquina (1,0), la UC sabe qué mediante una pequeña memoria que secuencia de señales tiene que emitir para que se ejecute la instrucción. Son memorias en las que se almacenan temporalmente datos, instrucciones o direcciones mientras necesitan ser utilizados.
+
+Buses
+son zonas conductoras que transmiten datos, direcciones, instrucciones y señales de control entre las diferentes partes del microprocesador.
+
+Tipos de memoria
+llamamos memoria a cualquier dispositivo que nos permita almacenar información en forma de bits:
+Memoria RAM (Random Access Memory)
+memoria de acceso aleatorio áreas de lectura y escritura. En este tipo de memoria se pueden realizar los procesos de lectura y escritura por procedimiento eléctrico, pero la información desaparece al faltar la energía eléctrica.
+Memoria ROM (Reed Only Memory)
+Memoria de solo lectura. Se puede leer su contenido, pero no se puede escribir en ellas, los datos e instrucciones los grava el fabricante y el usuario no puede alterar su contenido, la información se mantiene ante la falta de energía eléctrica.
+
+Módulos de entrada y salida
+
+Funciones de los módulos de E/S
+las funciones principales son el adaptar atenciones e ciudades de trabajo de los captadores y actuadores a las de trabajo de los circuitos electrónicos de PLC. Realizar una separación eléctrica entre los circuitos lógicos de los de potencia.
+
+Entrada
+Las entradas son fácilmente identificables, ya que se caracterizan fácilmente por sus bornes o terminales para acoplar los dispositivos de entrada, por su numeración y por su identificación, llevan a además un LED que se activa.
+
+Salidas
+la identificación se realiza igual que las entradas, en medio de una leyenda la salida y por medio la salida al transistor se utiliza cuando los actuadores son a corriente continua, Los relevadores y los triae se utilizan cuando los actuadores son a corriente alterna.
+
+
+Fundamentos de programación
+
+Introducción a los lenguajes de programación
+Como se ha mencionado un PLC es una computadora industrial y como tal requiere ser programada a través de lenguajes de programación específicos, dónde los más comunes son:
+lenguaje booleano
+lenguaje Ladder
+lenguaje grafcet
+Cada uno de ellos tiene sus particularidades y deben cumplir ciertas reglas para su correcto funcionamiento.
+
+El lenguaje booleano
+Reciben el nombre de booleanos ya que proporcionan un medio literal para la transcripción directa de las ecuaciones de Boole o funciones lógicas que definen una secuencia de control.
+El lenguaje booleano se denomina también Mnemónico o lista de instrucciones.
+Es necesario tener algunas consideraciones que nos facilitarán la programación y que son las siguientes:
+la programación en cada bloque de contacto se realizará de izquierda a derecha
+el sentido de programación de los bloques de contactos se ejecutará en el sentido de arriba hacia abajo
+el número de contactos que se pueden colocar en un bloque desde el comienzo de la línea principal hasta la salida out es ilimitado
+no se puede conectar una salida directamente a la línea principal
+después de una salida no se puede colocar contacto alguno en serie o en paralelo
+el número de contactos abiertos o cerrados se pueden utilizar en un programa es ilimitado pero no se puede repetir el mismo número de contacto
+el número de salidas es fijo por lo que no se puede repetir el mismo número de salida
+Relevadores internos
+o contactos de marcas. Aunque no son salidas exteriores, las marcas qué representan y programan de la misma manera que los relevadores de control, entiendo su utilización más común cómo relevadores auxiliares.

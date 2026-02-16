@@ -1,0 +1,454 @@
+CIRCUITOS RECTIFICADORES 
+
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca del procedimiento para soldar con cautín, elaboración de una PCB, medición con multímetro digital, ley de ohm, ley de watt, ley de Kirchhoff, circuitos en serie y paralelo, diodos y leds, transistores, puentes rectificadores., circuito integrado 555, capacitores y resistores.
+
+¿Cómo soldar con cautín?
+Procedimientos para soldar con cautin:
+limpiar la mesa de trabajo, unicamente con los componentes electronicos y herramientas.
+verificar que tengas todos los componentes electronicos.
+Opcional, dependiendo del cautín: se lija la punta del cautin en caso de ser nuevo.
+Para estañar la punta del cautin se necesita soldadura 60/40 y pasta para soldar.
+Para estañar la punta del cautin hay que hacer lo siguiente 
+Conectar el cautin a una fuente de 127 v.c.a y esperar que se caliente.
+Para ver que esta el cautin ya esta caliente toma un poco de pasta para soldar y colocala cuidadosamente en la punta del cautin y si ya esta en la temperatura correcta la pasta para soldar se derretira.
+En este paso necesitamos el estaño 60/40 el cual se acerca a la punta del cautin que esta en forma vertical (con la punta de cautin casi hacia arriba) el estaño comenzara a derretirse apegandose a la punta del cautin y se sabra que ya esta listo el cautin cuando su punta este de un tono plata iniforme.
+Para empezar a soldar con el cautin, ten tus componentes a mano y con la ayuda de cables de calibre 22.
+Une un componente con el cable y con la otra mano tomas el cautin junto con el estaño.
+Acerca el cautin y el estaño a la union de el componente y el cable.
+Coloca el cautin lo mas cerca que puedas en la union y comieza a acerca el estaño a la punta para que la soldadura se caliente y enetre en contacto con la union.
+No soples y no toques la soldadura mientras esta caliente.
+Listo ya aprendiste a preparar un cautin nueve y a soldar.
+
+
+¿Cómo hacer una PCB?
+Procedimientos para realizar una pcb
+Preparación del Área de Trabajo
+Limpieza: Retira cualquier objeto ajeno a la práctica (como dispositivos electrónicos personales, comida o herramientas no necesarias).
+Herramientas y materiales que se necesitaran:
+Placa fenólica virgen (con capa de cobre).
+Lijas de grano 400, 600 y 1000.
+Recipiente con agua (para el lijado y remojo).
+Papel couché (para impresión del circuito).
+Plancha doméstica (para transferencia térmica).
+Cloruro férrico (para el revelado químico).
+Taladro manual o mini drill con brocas de 0.8 mm y 1.0 mm.
+Soldador, estaño, multímetro y marcador permanente.
+Guantes de protección y franela para manipular la placa caliente.
+Documentación: Tener a la mano el manual de prácticas para registrar observaciones.
+Proceso Paso a Paso
+Lijado y Pulido de la Placa Fenólica
+Lija de grano 400:
+Humedecer la lija y la placa en agua.
+Lijar en movimientos lineales (horizontales y verticales) hasta que la superficie quede uniforme.
+Lija de grano 600:
+Repetir el proceso para un pulido más fino.
+Lija de grano 1000:
+Lograr un acabado "tipo espejo" (sin sombras o rayas visibles).
+Preparación del Diseño del Circuito
+Impresión:
+Usa papel couché (brillante) e impresora láser.
+Asegurate que el diseño esté en escala 1:1 y en espejo.
+               Recorte:
+Deja un margen de 1 cm alrededor del diseño para facilitar la manipulación.
+Transferencia Térmica con Plancha
+Calentamiento:
+Precalentar la plancha a temperatura máxima durante 5–10 minutos.
+Transferencia:
+Coloca el papel couché (tinta hacia el cobre) sobre la placa.
+Presiona firmemente con la plancha durante 3 minutos sin moverla.
+Plancha adicionalmente de centro a bordes por 2–3 minutos más, usando la franela para evitar quemaduras.
+Verificación:
+Levanta una esquina con cuidado: si la tinta se transfirió, sumergir la placa en agua fría para fijar.
+Si el papel no se despega fácilmente, remojar más tiempo hasta que se vuelva translúcido.
+Retoque Manual del Circuito
+Usa un marcador permanente para reparar líneas dañadas o áreas con poca tinta.
+Elimina residuos de papel frotando suavemente con los dedos bajo agua.
+Revelado con Cloruro Férrico
+Proceso:
+Sumerge la placa en un recipiente con cloruro férrico (cubriendo completamente la superficie).
+Agita suavemente (con guantes) hasta que el cobre no protegido por la tinta se disuelva.
+Finalización:
+Cuando solo quede el cobre bajo el diseño del circuito, enjuaga con agua abundante.
+El cloruro ferrico sobrate vacialo de nuevo en el recipiente de almacenamiento.
+Perforación de Componentes
+Usa un mini drill con brocas adecuadas:
+0.8 mm: Para componentes pequeños (resistores, diodos).
+1.0 mm: Para pines más gruesos (conectores, capacitores electrolíticos).
+Colocación de Componentes
+Imprime la serigrafía (indicaciones de componentes) como guía visual.
+Inserta temporalmente los componentes para confirmar que los orificios son correctos.
+Soldadura y Prueba Funcional
+Soldadura:
+Aplica estaño en cada pad/pista, asegurando conexiones sólidas y sin puentes.
+No cortar terminales hasta verificar el funcionamiento.
+Prueba:
+Alimentar el circuito y medir la continuidad con el multímetro.
+Si falla:
+Revisar continuidad en pistas.
+Corregir soldaduras o cortocircuitos.
+
+
+
+¿Cómo Medir con multímetro digital?
+Procedimiento de conexión y lectura del multimetro digital
+Configuracion inicial del multímetro. 
+Conecta la terminal negatiVa (cable negro), en el comun (COM) del multímetro.
+Conecta la terminal positiva (cable rojo), en la linea del multimetro indicada como VΩHz°C.La otra linea del multímetro indicada tambien como roja no se conecta a menos que se utilice a corrientes de hasta 10ª.
+Enciende tu multímetro, si está en la posición OFF mueve la perilla al lado izquierdo o al lado derecho. Si tu multímetro tiene botón de encendido ON presiónalo, y mueve la perilla a la izquierda o derecha. Si tu multimetro es de auto rango solo presione el botón de encendido hasta que se indique en la pantalla del mismo. Verifica que el botón de HOLD no este presionado.
+Selecciona el modo de medición.
+Gira la perilla a la función deseada:
+Voltaje (V~ o V=): Para corriente alterna (AC) o directa (DC).
+Corriente (A~ o A=): Para amperaje (usar con precaución).
+Resistencia (Ω): Para medir ohmios.
+Continuidad (⏚ o símbolo de sonido): Para verificar conexiones.
+Capacitancia (F), Frecuencia (Hz): Según el modelo.
+Procedimientos de medición.
+Medición de voltaje (AC/DC)
+Selecciona V~ (AC) o V= (DC) según la fuente.
+Escoge un rango mayor al esperado.
+Conecta las puntas
+Negro (COM): Terminal negativo o tierra.
+Rojo (VΩHz°C): Terminal positivo.
+En la pantalla se mostrara el valor del voltaje, en caso        de aparecer un signo invertido las puntas del multimetro estan invertidas.
+Medición de corriente (A)
+Selecciona A~ (AC) o A=(DC).
+Si la corriente es alta (>200mA), usa el puerto "10A".
+El multímetro debe colocarse en serie (no en paralelo     como en voltaje).
+Desconecta un cable del circuito y conecta las puntas para completar el camino de la corriente.
+En la pantalla se mostrara el valor de la corriente en amperios
+Medición de resistencia (Ω).
+Selecciona Ω (ohms)
+Desenergiza el circuito: Asegurate que no haya voltaje aplicado al componente.
+Conecta las puntas del multimetro en las terminales del componente.
+Si aparece "OL" (Overload) en la pantalla, la resistencia es muy alta o hay un circuito abierto.
+Prueba de continuidad (⏚)
+Selecciona el modo de continuidad (⏚).
+Toca ambos extremos del cable o conexión a verificar.
+Si el multimetro genera un sonido significa que hay continuidad, en caso de que el multimetro no emita ningun sentido significa que el circuito esta abierto (no hay continuidad).
+
+
+
+¿Qué es la ley de Ohm?
+Ley de ohm.
+
+El postulado de la ley de Ohm establece que la corriente eléctrica que circula por un conductor es directamente proporcional al voltaje aplicado, e inversamente proporcional a la resistencia del conductor.
+
+Fórmula básica: V=I × R.
+Variantes de la formula: I = V ÷ R, R = V ÷ I.
+V= Voltaje (en voltios, V): Es la "fuerza" que empuja la electricidad.
+I= Corriente (en amperios, A): Es la cantidad de electricidad que fluye.
+R= Resistencia (en ohmios, Ω): Es lo que se opone al paso de la corriente
+No funciona en todos los componentes (como diodos o transistores, que no siguen esta ley).
+Solo aplica en circuitos de corriente continua (DC).
+
+
+¿Qué es la Ley de Watt?
+Ley de watt
+
+La ley de Watt establece que la potencia eléctrica es directamente proporcional al voltaje y a la corriente de un circuito.
+
+Fórmula básica: P=V × I.
+Variantes de la formula: P= V² ÷ R (si conoces el voltaje y la resistencia), 
+P = I² × R (si conoces la corriente y la resistencia).
+P= Potencia (en watts, W): Es la cantidad de energía que un dispositivo eléctrico consume o produce por segundo.
+I= Corriente (en amperios, A): Es la cantidad de electricidad que fluye.
+V= Voltaje (en voltios, V): Es la "fuerza" que empuja la electricidad
+No funciona en todos los componentes (como diodos o transistores, LEDS, motores, transformadores, fuentes conmutadas, etc.)
+
+
+
+¿Qué son los circuitos en serie y paralelo?
+Circuitos en serie, paralelo y mixto.
+Circuito en serie.
+Las resistencias están conectadas una tras otra. Rt​=R1​+R2​​+Rn…
+La misma corriente (I) fluye por todas.
+El voltaje se divide entre las resistencias. VR1​​=(Rt/R1​​)×Vtotal​
+
+Circuito en paralelo.
+Las resistencias están conectadas en ramas separadas. 1/RT= 1/R1+1/R2+1/ R3…+1/ Rn
+El mismo voltaje (V) en todas.
+La corriente se divide entre las resistencias. It=V/Rt
+
+Circuito mixto.
+Mezcla serie y paralelo en un mismo circuito.
+Se resuelve por pasos, simplificando desde adentro hacia afuera.
+Como recomendación inicia primero por los componentes en paralelo y despues en serie.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+¿Qué es la ley de Kirchhoff?
+Leyes de kirchhoff
+1. Ley de Corrientes de Kirchhoff (LCK)
+
+También llamada Ley de Nodos.
+Establece que:
+"La suma algebraica de las corrientes que entran y salen de un nodo (unión de componentes) en un circuito es igual a cero."
+Fórmula:
+∑Ientran​=∑Isalen​                         o  ∑I=0
+Interpretación:
+Las corrientes que entran al nodo se consideran positivas (+).
+Las corrientes que salen del nodo se consideran negativas (–).
+
+2. Ley de Voltajes de Kirchhoff (LVK)
+
+También llamada Ley de Mallas.
+Establece que:
+"La suma algebraica de las diferencias de potencial (voltajes) alrededor de cualquier malla (camino cerrado) en un circuito es igual a cero."
+Fórmula:
+∑Vfuentes​=∑Vcaıdas​   o ∑V=0
+Interpretación:
+Los voltajes se asignan como positivos o negativos según la dirección de recorrido de la malla y la polaridad de las fuentes/caídas de tensión.
+
+
+
+
+
+
+
+
+
+
+
+
+
+¿Qué es el divisor de tensión?
+Divisor de tension 
+El divisor de tensión es un circuito simple que permite obtener un voltaje de salida (Vout​) proporcional al voltaje de entrada (Vin​), utilizando dos resistencias en serie.
+Fórmula del Divisor de Tensión
+
+Vout​=Vin​⋅
+
+Donde:
+Vin​:Voltaje de entrada.
+R1​: Resistencia conectada a tierra.
+R2​: Resistencia conectada a la salida.
+
+Cómo Funciona
+Las resistencias R1 y R2​ están en serie, por lo que la corriente I es la misma en ambas.
+El voltaje se divide proporcionalmente según el valor de las resistencias.
+La tensión de salida Vout​ se mide en R2​.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+¿Qué son los resistores y capacitores?
+Resistores y capacitadores
+Resistores (R)
+Función: Limitan la corriente (II) según la Ley de Ohm: V=I⋅R
+Asociaciones:
+Serie: Rtotal=R1+R2+…
+Paralelo: 1/RT= 1/R1+1/R2+1/ R3…
+
+Capacitores (C)
+Función: Almacenan carga (Q) y energía en un campo eléctrico: Q=C⋅V
+Comportamiento:
+CC: Circuito abierto en estado estable.
+CA: Dejan pasar señales variables (depende de la frecuencia).
+Asociaciones:
+Serie: 1/CTotal=1/C1+1/C2+…
+Paralelo: CTotal=C1+C2+…
+
+Circuitos Combinados (RC)
+Constante de tiempo (τ): τ=R⋅Cτ
+Define la velocidad de carga/descarga de un capacitor.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+¿Qué es el circuito integrado 555?
+Circuito integrado 555
+El NE555 es un temporizador (timer) analógico muy versátil usado en aplicaciones de temporización, osciladores y generación de pulsos. 
+Configuración de Pines
+El 555 tiene 8 pines:
+GND (Tierra)
+TRIG (Disparo) – Activa el temporizador cuando el voltaje cae bajo 1/3 VCC.
+OUT (Salida) – Entrega una señal alta (+VCC) o baja (0V).
+RESET (Reinicio) – Si se pone a 0V, detiene la salida.
+CTRL (Control de voltaje) – Permite ajustar el umbral de comparación.
+THR (Umbral) – Si supera 2/3 VCC ​, desactiva la salida.
+DIS (Descarga) – Conectado a tierra cuando el temporizador termina.
+VCC (Alimentación) – Voltaje de entrada (4.5V a 15V).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+¿Qué es un diodo?
+Diodo rectificador y diodo emisor de luz (LED)
+Diodo Rectificador
+Función principal:
+Convertir corriente alterna (AC) en corriente continua (DC) permitiendo el flujo de corriente en una sola dirección.
+Características clave:
+Polarización directa: Conduce corriente (≈0.7V en silicio).
+Polarización inversa: Bloquea la corriente (hasta su voltaje de ruptura).
+Tipos comunes:
+Diodos de silicio (1N4001 - 1N4007 para bajas frecuencias).
+Diodos Schottky (Menor caída de voltaje, rápido para alta frecuencia).
+Aplicaciones:
+Fuentes de alimentación (rectificadores de media onda, onda completa).
+Protección contra polaridad inversa.
+
+Diodo Emisor de Luz (LED)
+Función principal:
+Emitir luz cuando se polariza directamente, convirtiendo energía eléctrica en luminosa.
+Características clave:
+Polarización directa: Requiere un voltaje umbral (Vf) que varía por color:
+Rojo: ≈1.8V - 2.2V
+Verde/Azul: ≈2.8V - 3.6V
+Blanco: ≈3.0V - 3.6V
+Corriente típica: 5mA - 30mA (dependiendo del brillo deseado).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+¿Qué es un transitor?
+Identificacion de terminales de un transistor
+Los transistores más comunes son los BJT (Bipolar Junction Transistor) y los MOSFET.
+Transistor BJT (NPN o PNP)
+Tiene 3 terminales: Colector (C), Base (B) y Emisor (E).
+Métodos de Identificación
+           Por el Código del Transistor
+Ejemplo: BC547 (NPN) / BC557 (PNP).
+Busca el datasheet en internet para ver su diagrama de pines.
+   Por la Forma Física (TO-92, común en protoboard)
+Transistor NPN (ej. BC547, 2N3904):
+Con la parte plana hacia adelante: Orden: C-B-E (de izquierda a derecha).
+En Transistores de Potencia (TO-220, como TIP31)
+Orden típico: B - C - E (de izquierda a derecha).
+Usando un Multímetro (Modo Diodo)
+Identifica la Base (B):
+Conecta el multímetro en modo diodo.
+Busca el pin que conduce hacia los otros dos (en un sentido para NPN, inverso para PNP).
+Diferenciar Colector (C) y Emisor (E):
+El Colector suele tener menor resistencia en polarización directa que el Emisor.
+Transistor MOSFET
+Tiene 3 terminales: Puerta (G), Drenador (D) y Fuente (S).
+ Identificación
+MOSFET de Potencia (TO-220, ej. IRFZ44N):
+Orden típico: G - D - S (de izquierda a derecha).
+MOSFET SMD (ej. AO3400):
+Consulta el datasheet, ya que varía según el encapsulado.
+
+
+
+
+
+¿Qué son los puentes rectificadores?
+Puentes rectificadores de media onda y onda completa 
+Rectificador de Media Onda
+¿Qué hace?
+Convierte solo la mitad de la corriente alterna (AC) en continua (DC).
+Partes necesarias:
+1 diodo (solo deja pasar lo positivo o lo negativo).
+Problema:
+Pierde la mitad de la energía (ineficiente).
+Rectificador de Onda Completa
+¿Qué hace?
+Convierte toda la corriente AC en DC (usa ambos lados de la onda).
+Partes necesarias:
+4 diodos (puente de diodos) 
+2 diodos + transformador especial.
+Ventaja:
+Aprovecha toda la energía (más eficiente).
+¿Cuál usar?
+Media onda: Para cosas simples (ej.: un LED con transformador).
+Onda completa: Para proyectos serios (ej.: fuentes de alimentación).
+

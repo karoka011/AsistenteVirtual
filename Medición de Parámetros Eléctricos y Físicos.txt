@@ -1,0 +1,114 @@
+Medición de parámetros físicos y eléctricos.
+
+¿Qué puede responder esta unidad de aprendizaje?
+En esta unidad de aprendizaje, puede responder preguntas acerca de los tipos de instrumentos de medición eléctrica, neumática e hidráulica, así como la creación y generación de corriente alterna y directa.
+
+GENERACIÓN DE ENERGÍA
+
+¿Qué es la corriente alterna?
+Corriente Alterna (CA)
+La corriente alterna cambia de dirección periódicamente. Es la que se usa en la mayoría de los hogares y empresas.
+Formas de generarla:
+Generadores síncronos
+Utilizan campos magnéticos rotativos.
+Común en centrales hidroeléctricas, térmicas y nucleares.
+Alternadores
+Tipo específico de generador para automóviles y maquinaria.
+Turbinas eólicas
+El rotor acciona un generador CA, normalmente síncrono o asíncrono.
+Plantas termoeléctricas
+Vapor acciona turbinas que mueven generadores CA.
+Energía mareomotriz y undimotriz
+Movimiento del agua genera CA con generadores.
+
+¿Qué es la corriente directa?
+Corriente Directa (CD)
+La corriente directa mantiene siempre la misma dirección. Se usa en baterías, dispositivos electrónicos y sistemas de transmisión especiales (HVDC).
+Formas de generarla:
+Baterías y pilas
+Reacciones químicas internas generan CD.
+Celdas solares (fotovoltaicas)
+La luz solar libera electrones que fluyen como CD.
+Dínamos
+Generadores electromecánicos que usan un conmutador para producir CD.
+Rectificadores
+Transforman CA en CD usando diodos o tiristores.
+Generadores de CD industriales
+
+¿Qué son los instrumentos de medición eléctrica?
+INSTRUMENTOS DE MEDICIÓN ELÉCTRICA Y ELECTRÓNICA
+Los instrumentos de medición eléctrica son herramientas indispensables para profesionales de la electricidad y electrónica, permitiendo diagnosticar, mantener y reparar circuitos con precisión. Estos dispositivos varían desde equipos básicos hasta sofisticados sistemas de análisis, cada uno diseñado para funciones específicas.
+
+Los instrumentos de medición eléctrica más comunes son: multímetro, amperímetro, voltímetro, osciloscopio, megóhmetro, óhmetro, vatímetro, frecuenciometro, analizador de calidad de energía, LCR-metro, luxómetro y cámara termográfica.
+
+Así mismo, los instrumentos de medición presentes en el área de automatización también consideran a los de medición neumática e hidráulica, como: manómetro, medidor de caudal, viscosímetro, analizador de aceite, detector de fugas, probador de válvulas, calibrador de presión y sensor de nivel.
+
+¿Qué es un multímetro?
+Multímetro: ambién denominado polímetro[1]​ (o tester en inglés), es un instrumento eléctrico portátil capaz de medir directamente magnitudes eléctricas activas, como corrientes y potenciales (tensiones), o pasivas, como resistencias, capacidades y otras. 
+Las medidas pueden realizarse para corriente continua o alterna y en varios márgenes de medida cada una.
+
+¿Qué es un amperímetro? 
+Amperímetro: El amperímetro es un instrumento que sirve para medir la intensidad de la corriente eléctrica. Existen amperímetros para corrientes continuas y alternas y otros que solo miden un tipo de corriente. En el caso de los coches, los amperímetros sólo miden corrientes continuas que lleven alternador. En él, la corriente es rectificada por un puente de diodos.
+
+¿Qué es un voltímetro?
+Voltímetro: El voltímetro es un instrumento de medición de la diferencia de potencial o tensión entre dos puntos de un circuito eléctrico. Para tal fin ha de colocarse en paralelo, es decir, en derivación sobre los puntos entre los que se realiza la medida.
+
+¿Qué es un osciloscopio?
+Osciloscopio: Es un instrumento que visualiza señales eléctricas, típicamente voltaje, en función del tiempo. Sirve para medir y analizar la forma de onda, frecuencia y otros parámetros de una señal. Esto permite identificar problemas en circuitos electrónicos, analizar señales y comprender su comportamiento.
+
+¿Qué es un megóhmetro?
+Megóhmetro: También conocido como megger o medidor de aislamiento, es un instrumento de medición esencial en el ámbito eléctrico. Su función principal radica en medir la resistencia de aislamiento en cables eléctricos y equipos como motores o generadores. Esto se realiza con el propósito de garantizar que estos componentes estén en óptimas condiciones de funcionamiento o determinar si es necesario llevar a cabo algún tipo de mantenimiento preventivo.
+¿Qué es un óhmetro?
+Óhmetro: Instrumento de medición que sirve para determinar la resistencia eléctrica de un elemento o circuito. Esta resistencia se expresa en ohmios (Ω).
+
+¿Qué es un vatímetro?
+Vatímetro: Mide la potencia eléctrica real (en vatios, W) consumida por un dispositivo.
+
+¿Qué es un Frecuenciometro?
+Frecuencímetro: Instrumento de medición que determina la frecuencia de una señal, generalmente eléctrica, midiendo el número de ciclos por segundo. Este valor se expresa en Hertz (Hz).
+
+¿Qué es un analizador de Calidad de energía?
+Analizador de Calidad de Energía: Mide y analiza varios parámetros eléctricos en un sistema de suministro eléctrico, como voltaje, corriente, frecuencia y factor de potencia, para garantizar que la energía sea de alta calidad y cumpla con los estándares y regulaciones.
+
+¿Qué es un LCR-Metro?
+LCR-Metro: instrumento de medición que mide la inductancia, capacitancia y resistencia de un componente electrónico. Es utilizado en electrónica para caracterizar componentes pasivos como resistencias, condensadores e inductores. El medidor LCR puede medir parámetros como la impedancia, el factor de calidad (Q) y el factor de disipación (D).
+
+¿Qué es un Luxómetro?
+Luxómetro: Un luxómetro es un dispositivo de medición diseñado para cuantificar la intensidad de la luz en un determinado entorno. Esta medida se expresa en lux, una unidad que representa la iluminación percibida por el ojo humano. En pocas palabras, el luxómetro permite evaluar la cantidad de luz que llega a una superficie específica en función de su área.
+
+¿Qué es una Cámara Termográfica?
+Cámara Termográfica: Técnica que permite medir las temperaturas a distancia de un objeto sin tener que tocarlo. Ésta capta la intensidad de la radiación y permite observar si un sistema eléctrico está emitiendo calor invisible a nuestros ojos y que puede ocasionar un problema mayor.
+
+INSTRUMENTOS DE MEDICIÓN NEUMÁTICA E HIDRÁULICA
+
+¿Qué es un manómetro?
+INSTRUMENTOS DE MEDICIÓN NEUMÁTICA E HIDRÁULICA
+Manómetro:Es un instrumento que mide la presión de un fluido, ya sea gas o líquido, en sistemas cerrados
+
+¿Qué es un medidor de Caudal?
+INSTRUMENTOS DE MEDICIÓN NEUMÁTICA E HIDRÁULICA
+Medidores de Caudal: Un medidor de caudal (o caudalímetro) es un instrumento que mide cuánto fluido (líquido o gas) pasa por una tubería en un tiempo determinado.
+
+¿Qué es un viscosímetro?
+INSTRUMENTOS DE MEDICIÓN NEUMÁTICA E HIDRÁULICA
+Viscosímetros Portátiles: Es un dispositivo de medición que determina la ductilidad y la viscosidad de diferentes fluidos.
+
+¿Qué es un analizador de Aceite?
+INSTRUMENTOS DE MEDICIÓN NEUMÁTICA E HIDRÁULICA
+Analizadores de Aceite: Instrumento que permite evaluar la calidad y condición de un lubricante, detectando problemas como contaminación, degradación y desgaste.
+
+¿Qué es un detector de fugas?
+INSTRUMENTOS DE MEDICIÓN NEUMÁTICA E HIDRÁULICA
+Detectores de Fugas: Sirve para la localización de fugas, vías de aguas o escapes de gas.
+
+¿Qué es un probador de válvulas?
+INSTRUMENTOS DE MEDICIÓN NEUMÁTICA E HIDRÁULICA
+Probadores de Válvulas: Herramientas utilizadas para verificar el correcto funcionamiento de las válvulas en diferentes aplicaciones, desde sistemas hidráulicos hasta motores de vehículos y equipos electrónicos.
+
+¿Qué es un calibrador de presión?
+INSTRUMENTOS DE MEDICIÓN NEUMÁTICA E HIDRÁULICA
+Calibradores de Presión: Instrumento de medición de alta precisión utilizado para verificar y calibrar la lectura de presión de otros instrumentos de medición de presión, como manómetros o transmisores.
+
+¿Qué es un sensor de Nivel?
+INSTRUMENTOS DE MEDICIÓN NEUMÁTICA E HIDRÁULICA
+Sensores de Nivel: Dispositivo electrónico que mide y monitorea la altura de un material, generalmente líquido, dentro de un recipiente, como un tanque.
